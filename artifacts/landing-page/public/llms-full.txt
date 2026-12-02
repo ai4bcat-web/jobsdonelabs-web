@@ -16307,7 +16307,7 @@ Cut Insurance Verification Time in Half: A Front Desk Workflow That Doesn't Cost
 
 Ryne Bandolik
 
-· Jobs Done Labs · August 10, 2026
+· Jobs Done Labs · August 10, 2026 · Updated December 2, 2026
 
 Key takeaways
 
@@ -16617,6 +16617,464 @@ Our recommendation for most small practices (1-5 providers):
 
 Start with the batch-and-blitz method. Run it for 60 days. Track your actual time per verification using the spreadsheet. At the end of 60 days, if you're averaging 20+ verifications per day and spending more than 75 minutes on them, the API math starts to close. But many practices find that the batch method alone brings them under 60 minutes — and at that point, the API cost isn't justified.
 
+Payer-by-Payer Quick-Reference Cheat Sheets: The Missing Piece
+
+The batch-and-blitz method and 3-strike rule above cut verification time by 40-50%. But they still depend on your front desk knowing
+
+where
+
+to look for each payer — the right portal URL, the right phone number, and which services require authorization from which payer.
+
+That knowledge usually lives in one person's head — the front desk lead who's been there 8 years. When she takes a sick day or quits, verification times triple overnight because nobody knows that Blue Cross of Illinois eligibility is at bcbsil.com/provider, not the member portal. Or that UnitedHealthcare eligibility is on UHCprovider.com, not uhc.com. Or that Cigna has completely separate portals for medical and dental with different logins and different phone numbers.
+
+The five payer-specific cheat sheets below turn tribal knowledge into documented process. They cover the 5 payers that account for roughly 85% of commercially insured patients at a typical small practice. Print these. Laminate them. Keep them at every front desk station.
+
+The cheat sheet ROI
+
+The average front desk person spends 3-5 minutes per verification just
+
+finding
+
+the right portal or phone number. With payer cheat sheets, that drops to under 30 seconds. Across 15 verifications per day, that's 45-75 minutes saved daily — roughly $3,900-$6,500/year in recovered labor at $18-22/hour. Plus: cheat sheets prevent the errors that happen when someone guesses the wrong portal and gets incorrect benefit information that causes a claim denial 30 days later.
+
+UnitedHealthcare (UHC) — Cheat Sheet
+
+Provider Portal
+
+UHCprovider.com
+
+— NOT uhc.com (that's the member portal). Navigate to Sign In → Eligibility & Benefits.
+
+Provider Phone
+
+Provider Services:
+
+877-842-3210
+
+. For eligibility specifically, say "eligibility and benefits" at the prompt to skip the main menu. Hours: Mon-Fri 7am-7pm CT.
+
+What You Need
+
+Member ID (on card) + patient DOB. Provider NPI optional for portal — required for phone.
+
+Auth Required For
+
+MRI/CT/PET scans (redirected to
+
+eviCore
+
+— portal: evicore.com/provider), most surgeries, DME over $500, specialty referrals for some plans. Check the specific plan — UHC commercial vs UHC Medicare Advantage have different auth lists.
+
+Common Denial Codes
+
+CO-50 (not covered — often means auth missing), CO-16 (missing info — typically group number), CO-29 (timely filing — UHC is 90 days from DOS for commercial).
+
+Pro Tips
+
+UHC portal shows real-time deductible and OOP accumulators — more current than phone reps. Portal also shows whether a referral is required for that specific plan. For UHC Community Plan (Medicaid), use the state-specific portal, not UHCprovider.com.
+
+Blue Cross Blue Shield (BCBS) — Cheat Sheet
+
+CRITICAL:
+
+BCBS is not one company. It's 34 independent, locally operated BCBS companies. A patient with "Blue Cross Blue Shield of Illinois" has a COMPLETELY different portal, phone number, and auth requirements from a patient with "Blue Cross Blue Shield of Texas." You MUST look up the specific BCBS plan by the 3-letter prefix on the member ID card.
+
+Provider Portal
+
+Depends on the BCBS plan. Common portals:
+
+bcbsil.com/provider
+
+(Illinois),
+
+bcbstx.com/provider
+
+(Texas),
+
+anthem.com/provider
+
+(Anthem BCBS states). For out-of-state BCBS patients, use
+
+BlueCard
+
+: call 800-676-BLUE (2583) and provide the 3-letter prefix.
+
+Provider Phone
+
+Varies by BCBS company. Anthem BCBS:
+
+800-533-0367
+
+. BCBS IL:
+
+800-972-8081
+
+. BCBS TX:
+
+800-451-0287
+
+. BlueCard:
+
+800-676-BLUE
+
+. Hours: typically Mon-Fri 8am-6pm.
+
+What You Need
+
+Member ID WITH the 3-letter prefix (e.g., "XYZ123456789"). Patient DOB. For portal: member ID + DOB. For phone: member ID + patient name + DOB + provider NPI.
+
+Auth Required For
+
+MRI/CT/PET (redirected to
+
+AIM Specialty Health
+
+— portal: aimproviders.com), most surgeries, DME, specialty referrals (varies by plan). Anthem BCBS plans require auth through AIM. Non-Anthem plans may use their own auth systems.
+
+Common Denial Codes
+
+CO-109 (not covered — service not a covered benefit), CO-16 (missing info — BCBS frequently needs group number), CO-27 (coverage terminated).
+
+Pro Tips
+
+The 3-letter prefix on the BCBS card is the master key. Enter it at bcbs.com to identify the issuing BCBS company. For BCBS Federal Employee Program (FEP), use fepblue.org/provider — completely separate system.
+
+Aetna — Cheat Sheet
+
+Provider Portal
+
+aetna.com/provider
+
+→ Sign In → Eligibility & Claims. Or use Availity (availity.com) — Aetna routes through Availity for many plans.
+
+Provider Phone
+
+Provider Service Center:
+
+888-632-3862
+
+(888-MDAETNA). Say "eligibility" at the prompt. Hours: Mon-Fri 8am-6pm local. Aetna Medicare:
+
+800-624-0756
+
+What You Need
+
+Member ID (on card, typically starts with "W" followed by numbers). Patient DOB. Provider NPI recommended for phone.
+
+Auth Required For
+
+MRI/CT/PET (redirected to
+
+National Imaging Associates (NIA)
+
+— portal: radmd.com), most inpatient/outpatient surgeries, DME over $500, home health, some specialty medications. Commercial vs Medicare plans have different auth lists.
+
+Common Denial Codes
+
+CO-50 (not covered — often auth missing), CO-97 (benefit max reached — PT/OT/chiro visits), CO-204 (place-of-service mismatch — Aetna is strict about POS codes).
+
+Pro Tips
+
+Aetna distinguishes "institutional" vs "professional" claims more strictly than other payers. For Aetna Better Health (Medicaid), use the state-specific portal — NOT the main Aetna provider portal.
+
+Cigna — Cheat Sheet
+
+Provider Portal
+
+cigna.com/provider
+
+(CignaforHCP.com). IMPORTANT: Medical and dental have SEPARATE portals. Dental:
+
+cigna.com/dental-provider
+
+. Cigna also integrates through Availity for some plans.
+
+Provider Phone
+
+Provider Service:
+
+800-882-4462
+
+(800-88CIGNA). Press 1 for eligibility and benefits. Hours: Mon-Fri 8am-8pm ET. Dental:
+
+800-564-7642
+
+What You Need
+
+Member ID (on card) + patient DOB. Cigna member IDs typically start with letter + 8-9 digits. Provider NPI + Tax ID for portal registration.
+
+Auth Required For
+
+VARIES WIDELY by plan type. Cigna OAP: fewer auth requirements. Cigna LocalPlus: narrower network, stricter auth. Cigna PPO: moderate. Generally: MRI/CT, most surgeries, DME, home health. Cigna 360 (global) plans have COMPLETELY different auth — verify on Cigna Global portal.
+
+Common Denial Codes
+
+CO-50 (auth missing — Cigna is aggressive on enforcement), CO-29 (timely filing — 180 days for most commercial plans), CO-109 (not covered — plans vary dramatically).
+
+Pro Tips
+
+Cigna's portal is faster than their phone line (2-3 min vs 12-18 min). Cigna Dental is a completely separate system with separate provider enrollment. For Cigna + Oscar plans, verify through Oscar portal first.
+
+Medicare & Medicaid — Cheat Sheet
+
+Provider Portal
+
+Medicare (Original):
+
+Depends on your MAC. Noridian: noridianmedicareportal.com. Palmetto GBA: palmettogba.com/eServices. Novitas: novitas-solutions.com. NGS: ngsmedicare.com. Find your MAC at cms.gov.
+
+Medicare Advantage:
+
+Verify through the PRIVATE insurer's portal (UHC, Aetna, Humana, BCBS) — NOT medicare.gov.
+
+Medicaid:
+
+State-specific portal.
+
+Provider Phone
+
+Medicare:
+
+Your MAC's provider line (varies by region). General:
+
+800-MEDICARE
+
+(800-633-4227) — but MAC direct lines are faster.
+
+Medicaid:
+
+State-specific provider assistance line.
+
+What You Need
+
+Medicare:
+
+MBI (11-character ID on red/white/blue card) + DOB.
+
+Medicare Advantage:
+
+Private insurer member ID + DOB.
+
+Medicaid:
+
+State Medicaid ID + DOB.
+
+Auth Required For
+
+Original Medicare:
+
+Few auth requirements — but LCDs function as de facto auth. DME requires Written Order Prior to Delivery.
+
+Medicare Advantage:
+
+Follows private insurer rules — typically MORE restrictive.
+
+Medicaid:
+
+Varies by state. Most require auth for non-emergency transport, DME, home health, specialty referrals.
+
+Common Denial Codes
+
+CO-50 (LCD criteria not met), CO-16 (MBI mismatch), CO-22 (coordination of benefits — secondary may be primary), CO-109 (not covered — routine vision, hearing, dental).
+
+Pro Tips
+
+Dual-eligible (Medicare + Medicaid):
+
+Medicare ALWAYS primary. Bill Medicare first, then Medicaid for remaining copay/deductible.
+
+QMB status:
+
+Cannot bill QMB patients for Medicare deductibles/copays — illegal. Verify QMB at every visit.
+
+Authorization Quick-Lookup Grid: What Requires Prior Auth?
+
+This grid covers the 10 most commonly authorized services across the 5 major payers. Use it at the front desk to answer "does this need auth?" in 10 seconds.
+
+Always verify against the specific plan
+
+— self-funded employer plans can opt out of standard requirements.
+
+Service
+
+UHC
+
+BCBS
+
+Aetna
+
+Cigna
+
+Medicare
+
+MRI / CT / PET
+
+YES — eviCore
+
+YES — AIM
+
+YES — NIA
+
+YES — eviCore/AIM
+
+NO (LCDs apply)
+
+Outpatient Surgery
+
+YES (most)
+
+YES (most)
+
+YES (most)
+
+VARIES by plan
+
+NO (LCDs apply)
+
+Inpatient Admission
+
+YES
+
+YES
+
+YES
+
+YES — 24h notice
+
+NO (2-midnight rule)
+
+Physical / OT
+
+NO (visits capped)
+
+VARIES by plan
+
+After 12 visits
+
+VARIES by plan
+
+After $2,330 threshold
+
+DME over $500
+
+YES
+
+YES
+
+YES
+
+YES
+
+YES (Written Order)
+
+Specialist Referral
+
+Plan-dependent
+
+Plan-dependent
+
+Plan-dependent
+
+Plan-dependent
+
+NO (Original)
+
+Home Health
+
+YES
+
+YES
+
+YES
+
+YES
+
+YES (Face-to-face)
+
+Pain Mgmt Injections
+
+YES — eviCore
+
+YES — AIM
+
+VARIES
+
+VARIES
+
+NO (LCDs apply)
+
+Sleep Study
+
+YES — eviCore
+
+YES — AIM
+
+YES — NIA
+
+YES
+
+NO (LCDs apply)
+
+Bariatric Surgery
+
+YES
+
+YES
+
+YES
+
+YES
+
+YES (incl. psych eval)
+
+LCD = Local Coverage Determination.
+
+Medicare doesn't require "prior authorization" for most services, but LCDs specify required clinical criteria. If you don't meet the LCD, the claim denies — same result as a missed auth. Always check your MAC's LCD database.
+
+Verify the plan, not the payer
+
+The grid above is a starting point. Self-funded employer plans can opt out of standard auth requirements. Always run the specific plan through the payer portal — the extra 60 seconds saves a $250 denied claim rework.
+
+Insurance Verification Time Calculator: What You'll Save
+
+Most practice managers know verification takes too long but have never put a dollar amount on it. Here's the quick math:
+
+Calculate Your Current Verification Cost
+
+Average verifications per day:
+
+Count tomorrow's schedule. Include existing patients if last verification is over 30 days old.
+
+Average time per verification:
+
+Time 10 verifications. Include lookup, actual verification, and documentation. Typical: 8-15 minutes without a batched system.
+
+Staff hourly rate:
+
+Front desk wage + 20% burden. $18-22/hr typical.
+
+Formula:
+
+(Verifications/day × minutes per verification ÷ 60) × hourly rate × 22 days/month = monthly labor cost.
+
+Calculate Your Savings With Batch-and-Blitz + Cheat Sheets
+
+Expected time reduction:
+
+40-60%. Use 50% as conservative estimate.
+
+New time per verification:
+
+Current time × 0.5. Example: 12 min → 6 min.
+
+Monthly savings:
+
+Old monthly cost - new monthly cost. Example: 15 verifications/day × 12 min = 3 hrs/day at $20/hr = $1,320/month. After: 1.5 hrs/day = $660/month. Savings: $660/month or $7,920/year — per front desk person.
+
+Labor is only 60% of the savings
+
+Faster verification also means: fewer patients waiting 20+ minutes, fewer provider idle minutes at $2-4/min, and fewer claim denials from missed auth requirements. The other 40% of savings comes from avoided denials, reduced rework, and improved patient throughput.
+
 Frequently asked questions
 
 How long does insurance verification actually take at a small medical practice?
@@ -16640,6 +17098,18 @@ How does insurance verification relate to prior authorization and denial prevent
 Insurance verification and prior authorization are the two biggest pre-visit administrative bottlenecks in a medical practice — and they feed each other. If verification misses that a service requires prior authorization, the claim gets denied. If verification captures the wrong plan details, the PA is filed against the wrong payer. An estimated 25-35% of claim denials trace back to insurance verification gaps. Getting verification right reduces PA rework, speeds up patient check-in, and prevents the revenue-cycle fire drills that start 30 days after the visit when the claim bounces. For the complete prior authorization workflow that pairs with this verification system, see
 
 our manual PA workflow guide
+
+Do you have payer-specific insurance verification cheat sheets for my front desk?
+
+Yes — the free payer cheat sheets above cover the 5 major payers (UnitedHealthcare, Blue Cross Blue Shield, Aetna, Cigna, and Medicare/Medicaid) with portal URLs, phone numbers, hours, and common denial codes for each. Print and laminate them for every front desk station. Practices that use payer cheat sheets report saving 3-5 minutes per verification just by eliminating the "where do I look this up?" loop — which adds up to roughly $3,900-$6,500/year in recovered labor for a single front desk person.
+
+How much time do payer-specific cheat sheets actually save per verification?
+
+The average front desk person spends 3-5 minutes per verification just finding the right payer portal URL or phone number — especially for BCBS (which has 34 different state portals) and Medicare (fragmented across multiple MAC regions). With a printed payer cheat sheet at the desk, that lookup time drops to under 30 seconds. Across 15 verifications per day, that's 45-75 minutes saved daily — roughly $3,900-$6,500 per year in recovered labor at $18-22/hour. The cheat sheets also prevent the errors that happen when someone guesses the wrong portal and gets incorrect benefit information that causes a claim denial 30 days later.
+
+Which services require prior authorization for each major payer?
+
+Authorization requirements vary significantly by payer. The Authorization Quick-Lookup Grid in the cheat sheets section above maps 10 common services (MRI/CT, surgery, physical therapy, DME, specialist referrals, and more) against the 5 major payers. Key example: MRIs require authorization through eviCore for UnitedHealthcare, AIM for BCBS, and National Imaging Associates for Aetna — all different portals with different requirements. Medicare typically doesn't require prior authorization for most services but enforces Local Coverage Determinations (LCDs) that function similarly. Having this grid at the desk prevents the most common denial type: services performed without required authorization.
 
 Related posts
 
