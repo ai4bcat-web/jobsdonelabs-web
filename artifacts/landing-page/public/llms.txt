@@ -45,6 +45,7 @@
 - [Your PODs Go Missing Before Billing — Here's the Fix](https://www.jobsdonelabs.ai/blog/trucking-pod-tracking-without-tms/): Most small carriers lose $93K+/year to missing PODs and delayed billing. A POD tracking spreadsheet cuts billing delay from 11 days to 2. Free template.
 - [Truck Accident FMCSA Compliance: The 7-Day System](https://www.jobsdonelabs.ai/blog/trucking-post-accident-fmcsa-compliance-system/): After a truck accident, 8 hours for drug test decisions, 24 hours for insurance, 30 days for state reports. Free FMCSA compliance checklist for small carriers.
 - [Pick/Pack Errors Cost You $54,000 Last Year — The $0](https://www.jobsdonelabs.ai/blog/warehouse-pick-pack-error-reduction-system/): Your pickers made 270 errors last month and it cost you $5,400. Here's the free phone-camera and scale system that cuts errors in half by Friday — no WMS...
+- [Warehouse Picking Errors: Fix Without Barcodes](https://www.jobsdonelabs.ai/blog/warehouse-picking-errors-no-barcode-system-free/): Shipping wrong items to 30+ customers/week with no barcode system? Fix picking errors with 5 zero-cost process changes & a free error tracking spreadsheet.
 
 ## Manufacturing
 - [Amazon FBA Stranded Inventory? Free Tracker to Fix It](https://www.jobsdonelabs.ai/blog/amazon-fba-stranded-inventory-resolver-spreadsheet-free/): Amazon charges storage fees on FBA inventory you cannot sell. Free stranded inventory tracker: find every unsellable ASIN, fix listings, stop the bleed.
