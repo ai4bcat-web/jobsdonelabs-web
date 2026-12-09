@@ -14078,6 +14078,8 @@ If you found this useful, you'll want these too:
 
 You are Tracking 30 Loads Across 15 Carriers in a Notepad — Free Freight Broker Load Tracking Spreadsheet
 
+How to Find Loads Without a Dispatcher: Self-Dispatch System for Owner-Operators (Free Tracker)
+
 Dispatcher Overwhelmed? How Small Fleets Handle 50+ Loads Without Hiring
 
 How to Organize Load Confirmations Without a TMS: The $0 Filing System for Small Fleets
@@ -35081,6 +35083,355 @@ URL: https://www.jobsdonelabs.ai/blog/scope-creep-tracker-fixed-fee-consulting-c
 
 ---
 
+# Self-Dispatch Truck Loads: No Dispatcher Needed
+
+Logistics & Trucking
+
+How to Find Loads Without a Dispatcher: Self-Dispatch System for Owner-Operators (Free Tracker)
+
+Ryne Bandolik
+
+· Jobs Done Labs · December 9, 2026
+
+Key takeaways
+
+You're paying your dispatcher $8,000 this month — 8% of $100,000 in freight. Over a year, that's $96,000 you're handing to someone to search load boards, make phone calls, and send rate confirmations. Self-dispatching replaces that cost with 1-2 hours of your own time per day — a trade-off that puts $60,000-120,000/year back in your pocket. This guide covers every step: which load boards actually produce loads (DAT vs Truckstop vs Direct Freight vs 123Loadboard — real pricing and which one to start with), a broker vetting system that takes 5 minutes per broker (MC number check, credit score, days-to-pay history), rate negotiation scripts built on actual lane data, and a backhaul planning strategy that eliminates deadheading home. Plus a free Self-Dispatch Load Pipeline Tracker spreadsheet with tabs for your load board directory, active loads, broker vetting log, and rate history. Everything you need to stop paying a dispatcher and start booking your own freight — starting today.
+
+Here's a number that should make every owner-operator uncomfortable: $96,000. That's what 8% on $100,000/month in freight costs you per year — paid to a dispatcher who is, in most cases, running the same DAT searches you could run yourself. And 8% is conservative — many dispatchers charge 10%, pushing the annual cost to $120,000. For a single truck.
+
+The dispatcher model made sense 15 years ago, when load boards were desktop software, broker relationships were phone-only, and rate data lived in printed directories. Today, every load board has a mobile app. Every broker's MC number, credit score, and payment history is searchable from your phone. Rate data updates in real time. The tools that used to require a dispatcher now fit in your pocket — and the only thing standing between you and $96,000 in saved dispatch fees is knowing how to use them.
+
+This guide isn't a list of "10 best load boards of 2026." It's a complete self-dispatch system — from load board selection to broker vetting to rate negotiation to backhaul planning — built for owner-operators who are ready to keep the 8%.
+
+The Real Cost of a Dispatcher — Do the Math on Your Own Numbers
+
+Before you commit to self-dispatching, put a real dollar figure on what you're paying now. Here's the formula:
+
+Monthly Freight Revenue × Dispatcher % × 12 Months = Annual Dispatch Cost
+
+$60,000/month in freight at 8%:
+
+$4,800/month →
+
+$57,600/year
+
+$100,000/month in freight at 8%:
+
+$8,000/month →
+
+$96,000/year
+
+$150,000/month in freight at 10%:
+
+$15,000/month →
+
+$180,000/year
+
+Now compare that to the time investment of self-dispatching: 1-2 hours per day spent searching loads, vetting brokers, making calls, and confirming bookings. At 2 hours/day × 250 working days = 500 hours/year. If self-dispatching saves you $96,000, you're effectively paying yourself $192/hour for that time. Even at a conservative $60,000/month freight volume and 8% dispatch fee, you're paying yourself $115/hour to learn and run the system.
+
+The real question isn't "can I self-dispatch?"
+
+— it's "can I afford not to?" The dispatcher you're paying $8,000/month is almost certainly running the same load boards, the same broker checks, and the same phone calls you'd be running yourself. The only difference is experience and relationships — both of which you build over 90 days of consistent self-dispatching.
+
+Load Boards Compared: Which One Actually Produces Loads for Owner-Operators
+
+The load board market has consolidated around four major players. Here's what each one actually delivers — pricing, load quality, and who it's best for — based on real self-dispatched owner-operator usage, not vendor marketing pages.
+
+Load Board
+
+Monthly Cost
+
+Best For
+
+Standout Feature
+
+DAT One
+
+$45-125
+
+Dry van, reefer, flatbed — all equipment types
+
+Largest load volume; RateView for lane pricing data; broker credit scores built in
+
+Truckstop.com
+
+$39-125
+
+Dry van, reefer; strong in western US lanes
+
+Broker credit scores and days-to-pay integrated into every load posting; Rate Insight for negotiation
+
+Direct Freight
+
+$35
+
+Smaller brokers, regional lanes, direct shipper freight
+
+Lower broker competition per load; good for building direct relationships with smaller brokers
+
+123Loadboard
+
+$0-35
+
+New self-dispatchers testing the workflow
+
+Free tier with limited searches — viable for learning the system before committing to paid boards
+
+The recommended starting stack for a new self-dispatcher:
+
+DAT One mid-tier ($65/month) as your primary board — it has the volume, the rate data, and the broker vetting tools in one place. Add 123Loadboard's free tier as a secondary search when DAT feels thin. Total: $65/month. Once you've built broker relationships over 3-6 months, add Direct Freight ($35/month) to access the smaller-broker market with less competition per load. Total: $100/month — roughly 1% of what you were paying a dispatcher.
+
+One critical point:
+
+do not subscribe to 4 load boards on day one.
+
+The volume will overwhelm you. One board, well-searched, produces better results than four boards skimmed. Master DAT One first — when you can find, vet, and book 3-5 loads per week consistently from DAT alone, then consider adding Truckstop or Direct Freight for specific lanes where DAT has gaps.
+
+The Self-Dispatch Workflow: Morning Routine to Rate Confirmation
+
+Self-dispatching isn't chaos — it's a repeatable 5-step workflow that takes 60-90 minutes per day once you've built the muscle. Here's the system:
+
+Step 1: Morning Load Search (20-30 minutes)
+
+Open your primary load board. Filter by: your equipment type (van/reefer/flatbed), your current location (within 50-100 deadhead miles), lanes you know pay well, and pickup windows for the next 24-48 hours. Sort by rate per mile descending — but don't just grab the highest number. Pull 10-15 loads that match your equipment and preferred lanes. Copy the load ID, broker name, MC number, lane, and posted rate into your Load Pipeline Tracker (free spreadsheet linked below).
+
+Step 2: Broker Vetting — The 5-Minute Check (10-15 minutes)
+
+For each broker on your list, run the 3-point vet before you call:
+
+MC number authority check:
+
+Go to
+
+FMCSA SAFER
+
+, enter the MC number. Confirm the broker has ACTIVE authority, a surety bond on file, and no recent revocations. If the authority shows "INACTIVE" or was reinstated in the last 90 days — pass.
+
+Credit score and days-to-pay:
+
+DAT One and Truckstop both show broker credit scores and average days-to-pay directly in the load posting. Anything below 70 on credit score or above 45 days average payment is a red flag.
+
+Carrier reviews:
+
+Scroll recent carrier reviews on DAT or Truckstop. Look for patterns: multiple carriers reporting "slow pay," "disputed invoice," or "broker doesn't answer phone after load delivers" within the last 6 months. One complaint is noise; three identical complaints is a pattern — pass on the broker.
+
+Log the MC number, credit score, days-to-pay, and any red flags in your Broker Vetting Log tab. Over 30 days, you'll build a personal database of which brokers pay on time and which ones don't — data that's more valuable than any load board rating.
+
+Step 3: Rate Negotiation — Data Over Opinion (10-15 minutes per call)
+
+Before you call a broker, pull the 30-day average rate per mile for that lane from DAT RateView or Truckstop Rate Insight. This is your negotiation anchor — not what the broker posted, but what the lane actually pays.
+
+The script:
+
+"Hi, I'm calling about load # [number] — [origin] to [destination]. I see the lane average is $2.40/mile. Your posting shows $2.10. I can do it at $2.35 with pickup tomorrow at 0700. I've got a [year] [truck model] with a clean inspection record and I'm available for a return load if you've got anything coming back."
+
+Three things this script does that most carrier calls don't: (1) Anchors on data, not opinion — the broker can't argue with RateView. (2) Positions you as a professional with a specific truck and availability, not a desperate carrier calling for anything. (3) Opens the return-load conversation immediately — brokers love carriers who solve the backhaul problem for them, and you'll often get priority on loads because of it.
+
+If the broker won't budge beyond $2.20, you now have a decision: take it at $2.20 if it's a lane you need for positioning, or pass and call the next broker on your list. Having 10-15 loads in your pipeline means you're never negotiating from desperation.
+
+Step 4: Booking Confirmation and Rate Con Review (5 minutes)
+
+Once you agree on a rate, the broker sends a rate confirmation. Before you hang up or confirm via the app, check these five items on every rate con:
+
+Pickup and delivery addresses match
+
+what was posted — not a different city 40 miles away
+
+Rate, fuel surcharge, and accessorials
+
+are in writing and match the agreed number
+
+Detention rate and free time
+
+are stated — if they're blank, request they be added before you accept
+
+Pickup and delivery windows
+
+are realistic for your HOS and distance
+
+Broker contact name and phone
+
+are on the rate con — you need a real person, not just an email
+
+Move the load from "Searched" to "Booked" in your Pipeline Tracker. Add the rate con to your digital filing system (or the free load confirmation organizer linked below).
+
+Step 5: Post-Delivery Paperwork and Payment Follow-Up (10 minutes per load)
+
+After delivery, submit your POD and invoice within 24 hours. Log the submission date in your Pipeline Tracker. Set a reminder: if payment hasn't arrived by day 45, send a polite follow-up email. If by day 60 it's still unpaid, call the broker's AP department. The carriers who get paid fastest are the ones who follow up
+
+systematically
+
+— not the ones with the best relationships.
+
+Free Self-Dispatch Load Pipeline Tracker
+
+Every step above runs through a single spreadsheet — your command center for self-dispatching. Here's what's in it:
+
+The 4-Tab Self-Dispatch Pipeline Tracker
+
+Load Board Directory:
+
+Your login credentials (so you don't lose them), monthly cost, notes on which boards produce for which lanes, and a "last used" date so you know which subscriptions are worth renewing.
+
+Active Loads Pipeline:
+
+Every load you're working: load ID, broker, MC#, lane, posted rate, negotiated rate, pickup window, delivery window, status (Searched → Called → Negotiating → Booked → In Transit → Delivered → Invoiced → Paid), and the rate con/POD attachment links.
+
+Broker Vetting Log:
+
+MC#, broker name, credit score, average days-to-pay, carrier review notes, red flags, and a "Would Book Again?" column that builds your personal broker reliability database over time.
+
+Rate History:
+
+Lane, rate per mile, date, season, and notes — so you know what each lane actually pays across seasons. After 90 days, you'll have better lane data than most dispatchers.
+
+This spreadsheet is the system. Populate it consistently for 30 days and you'll have more actionable dispatch data than the dispatcher you're paying $8,000/month. Available as a free Google Sheets template — make a copy, rename it, and start filling in your first 10 loads today.
+
+Backhaul Planning: How to Stop Deadheading Home
+
+The single biggest fear owner-operators have about self-dispatching is: "What if I can't find a load home?" It's a legitimate concern — deadheading 500 miles home burns fuel, adds wear, and turns a profitable outbound load into a break-even trip. But backhaul planning is a system, not luck. Here's the method:
+
+Start searching for return loads 24-48 hours before delivery.
+
+As soon as you know your delivery window is firm, open your load board and search lanes originating within 100 miles of your delivery city, heading toward your home base. The carriers who deadhead are the ones who start searching the morning of delivery — by then, the good return loads are already booked.
+
+Lane stacking strategy:
+
+Don't search for one perfect return load. Search for 3-5 return loads across overlapping lanes. Example: you're delivering to Dallas and need to get back to Chicago. Search: Dallas→Chicago, Dallas→St. Louis, Dallas→Indianapolis, Dallas→Memphis. The St. Louis load at $1.90/mile that positions you 300 miles closer to home is better than 500 deadhead miles at $0/mile.
+
+Broker relationship building for dedicated lanes:
+
+When you find a broker who consistently posts loads on a lane you run regularly (e.g., Dallas→Chicago), call them after the load delivers and say: "I run this lane every 2-3 weeks. If you've got regular freight on it, I'd rather book direct with you than fight the load board every time." Most brokers will give you first look at new postings on that lane — because a reliable carrier who calls ahead is worth more than a random carrier who bids lowest.
+
+The "bidirectional broker" tactic:
+
+When you call a broker about an outbound load, ask: "Do you have anything coming back from [destination city] to [home]?" Even if they don't today, they'll remember you asked. Over 60-90 days, 3-5 brokers will start flagging return loads for you before posting them publicly.
+
+Real numbers:
+
+A self-dispatched owner-operator running Midwest→Southeast lanes reduced deadhead from 22% to 9% over 4 months using this backhaul system. At 100,000 miles/year, that's 13,000 fewer empty miles at $1.50/mile operating cost = $19,500/year saved in fuel, maintenance, and depreciation — on top of the dispatch fee savings.
+
+When to Keep a Dispatcher Anyway
+
+Self-dispatching isn't right for every owner-operator. Here's when keeping a dispatcher still makes financial sense:
+
+You're running 8+ trucks.
+
+At that volume, the time required to self-dispatch across multiple trucks exceeds what one person can do while also driving. A dispatcher managing 8 trucks at 8% on $800,000/month costs $64,000/year — and the time you'd spend self-dispatching 8 trucks is better spent managing the business.
+
+Specialized freight:
+
+Oversized loads, hazmat with complex routing requirements, government freight, or high-value cargo with security protocols. These lanes require broker relationships and compliance knowledge that takes years to build — a good specialized dispatcher earns their percentage.
+
+You genuinely hate the phone and the paperwork.
+
+Some owner-operators want to drive and nothing else. If negotiating rates and vetting brokers makes you miserable, the dispatch fee is buying you peace of mind — and that's a valid trade-off. Just make sure you've actually calculated what that peace of mind costs per year.
+
+For everyone else — the owner-operator running 1-3 trucks, hauling dry van/reefer/flatbed on regional or OTR lanes, who's comfortable with a smartphone and isn't afraid of a negotiation — self-dispatching is the single highest-ROI change you can make in your trucking business. The math is not close.
+
+Self-Dispatch Timeline: Your First 90 Days
+
+Self-dispatching is a skill, and like any skill, there's a learning curve. Here's what to expect:
+
+Month 1: Building the System
+
+Week 1: Set up your primary load board, build your Pipeline Tracker spreadsheet, search and vet 10-15 loads (don't book yet — just practice the workflow).
+
+Week 2: Book your first 2-3 self-dispatched loads. Expect to spend 2-3 hours/day. The broker vetting and rate negotiation will feel slow.
+
+Week 3-4: You're booking 3-5 self-dispatched loads per week. Time per day drops to 90 minutes. You've identified 2-3 reliable brokers you'll call first.
+
+Month 2: Building Relationships
+
+You've got 10-15 brokers in your Vetting Log with "Would Book Again" ratings. You're calling those brokers first — not searching the full board.
+
+Time per day: 60 minutes. You're negotiating with data, not guessing.
+
+Your backhaul planning is proactive — you start searching for return loads 48 hours before delivery.
+
+Month 3: The System Runs Itself
+
+Time per day: 45-60 minutes. Your Pipeline Tracker has 90 days of rate history across your core lanes — you know exactly what each lane pays in each season.
+
+Your Broker Vetting Log has 30+ brokers rated — you've blacklisted 5 and prioritized 10. You never take a load from an unvetted broker.
+
+Deadhead is down 30-40% from your dispatched baseline.
+
+At this point, you've saved roughly $24,000 in dispatch fees (3 months × $8,000/month). The system has paid for itself 240 times over.
+
+What If You Want the Self-Dispatch System Built For You?
+
+The manual system above works — and costs $0-100/month in load board subscriptions. But if your time is better spent driving and you want the pipeline automated (load board monitoring → broker vetting → rate comparison → booking workflow — all in one dashboard), we build it.
+
+Our approach: we audit your current dispatch costs and lanes, build the automated pipeline (load board API integration, broker vetting automation, rate comparison engine, booking confirmation workflow, and the Pipeline Tracker — all connected), and train you on it. The cost is scoped per engagement against a hard ROI target, and every build is covered by our $30K-recovered-in-90-days guarantee: if documented savings from self-dispatching don't reach $30K, you pay nothing.
+
+Frequently asked questions
+
+How much does a truck dispatcher cost and is self-dispatching worth it?
+
+A truck dispatcher typically charges 5-10% of each load's gross revenue. For an owner-operator grossing $100,000/month in freight, that's $5,000-10,000/month — or $60,000-120,000/year — paid to a dispatcher. Self-dispatching replaces that cost with your own time investment: roughly 1-2 hours per day searching load boards, vetting brokers, negotiating rates, and confirming bookings. The trade-off is straightforward: is 1-2 hours of your day worth $60,000-120,000/year? For most owner-operators, the answer is yes — especially since the load boards, broker check tools, and rate data are all accessible from your phone or laptop. The break-even point where keeping a dispatcher makes sense is roughly 8-10 trucks or specialized freight (oversized, hazmat, government) where broker relationships and lane expertise are harder to replicate.
+
+Which load board is best for owner-operators self-dispatching?
+
+For self-dispatching owner-operators, the load board choice depends on your equipment type and lanes. DAT One (formerly DAT Power) is the industry standard with the largest load volume — $45-125/month depending on features — and is the best starting point for dry van and reefer operators. Truckstop.com has comparable volume at similar pricing and stronger broker credit-score integration. Direct Freight is more affordable ($35/month) and popular with smaller brokers, making it good for building direct relationships. 123Loadboard offers a free tier with limited searches — viable for testing the self-dispatch workflow before committing. The most effective strategy for a new self-dispatcher: start with DAT One's mid-tier plan ($65/month), supplement with the free 123Loadboard tier for overflow searches, and add Direct Freight if you want access to the smaller-broker market. Total monthly cost: $65-100.
+
+How do I vet a freight broker before accepting a load?
+
+Vet every broker on three dimensions before accepting a load: (1) MC number authority check — look up the broker's MC number on the FMCSA SAFER website to verify active authority, check for recent revocations or reinstatements, and confirm the broker has a surety bond on file. (2) Credit and payment history — DAT Directory and Truckstop both show broker credit scores, average days-to-pay, and any reported payment issues. Anything over 45 days average or a credit score below 70 is a red flag. (3) Days-to-pay and dispute history — check carrier reviews on DAT and Truckstop for patterns: do multiple carriers report slow payment or disputed invoices from this broker? Cross-reference on freightguard.com (carrier-to-carrier reviews). The 5-minute vet: MC# lookup, credit score check, and scan of the last 3 carrier reviews. If any of the three comes back questionable, pass on the load — a non-paying broker costs more than an empty truck.
+
+How do I negotiate rates as a self-dispatched owner-operator?
+
+Rate negotiation as a self-dispatched owner-operator starts with knowing the lane average before you call. Use DAT RateView or Truckstop Rate Insight to pull the 30-day average rate per mile for that lane — this is your baseline. When you call or message the broker, don't start with "what's the rate?" Start with: "I see lane X to Y is averaging $2.40/mile over the last 30 days. Your posting shows $2.10 — I can do it at $2.35 with pickup tomorrow morning." This anchors the negotiation on data rather than opinion. Three key tactics: (1) Always negotiate from the posted rate up — never accept the first number. (2) Bundle your value: mention your on-time percentage, equipment condition, and availability for a return load to make yourself the easier choice. (3) Build a short list of 5-10 brokers who pay well and on time, then prioritize their loads even at slightly lower rates — the reliability is worth 5-10 cents per mile in saved headaches.
+
+How does the Jobs Done Labs $30K guarantee work for trucking automation?
+
+Every Jobs Done Labs engagement is backed by a written guarantee: if the automation system we build doesn't recover or save at least $30,000 in documented bottom-line impact within 90 days of deployment, you pay nothing. For trucking, this applies to self-dispatch automation (automated load board monitoring, broker vetting, rate comparison, and booking workflow), detention pay tracking, dispatch paperwork automation, IFTA prep, and fleet maintenance systems. We measure against your actual pre-build baseline — we audit current numbers together before writing code. The $30K can come from recovered dispatch fees (8% you stop paying), recovered detention pay, labor savings, or error reduction. If the documented number at 90 days is below $30K, the engagement is free. We only take on work where the ROI math clearly exceeds $30K before we start.
+
+How does Jobs Done Labs pricing work for a self-dispatch automation build?
+
+Jobs Done Labs prices every automation build — including self-dispatch systems — against a hard ROI target measured against your actual numbers before we write a line of code. A typical self-dispatch automation (load board monitoring → broker vetting → rate comparison → booking confirmation → pipeline tracker) is scoped as a fixed-price project. Because our $30K-recovered-in-90-days guarantee applies, the project cost is always a fraction of the provable savings: if you're paying a dispatcher 8% on $100K/month ($96,000/year), even a partial self-dispatch shift that saves $30K-50K/year pays for the build in months. We audit your current dispatch costs during the free 30-minute consultation and give you a fixed project price before you commit — no hourly billing, no surprise invoices.
+
+How long does it take to get good at self-dispatching?
+
+Most owner-operators reach competency in 30 days and full proficiency in 90 days. The first two weeks are the hardest — you'll spend 2-3 hours/day learning load boards, vetting brokers, and negotiating rates. By week 3, you're booking 3-5 loads/week and the daily time drops to 90 minutes. By month 3, you've built a personal database of reliable brokers, know your lane rates by season, and can complete the full workflow — search → vet → negotiate → book — in 45-60 minutes per day. The key accelerator: use the Pipeline Tracker spreadsheet consistently from day one. Owners who track every load, broker, and rate in the spreadsheet progress 2-3x faster than those who keep it in their head, because the spreadsheet builds the institutional knowledge that a dispatched carrier would accumulate over years.
+
+Related posts
+
+Logistics & Trucking
+
+Free Load-Matching System: Find $56,000 Hiding on Your Whiteboard
+
+Logistics & Trucking
+
+Cut Empty Miles: Free Deadhead Tracker for Fleets
+
+Logistics & Trucking
+
+Dispatcher Overwhelmed? How Small Fleets Handle 50+ Loads Without Hiring
+
+Related reading
+
+If you found this useful, you'll want these too:
+
+Your Cold Calls Aren't Working: A Freight Broker's Guide to Finding Leads That Actually Close
+
+Free Load-to-Truck Matching Spreadsheet — Stop Losing $56K on Suboptimal Assignments
+
+Cut Empty Miles: Free Deadhead Tracker for Fleets
+
+Free Trucking Dispatch Spreadsheet for Small Fleets — Load Board, Driver Assignment, and Daily P&L
+
+Stop paying 8% for something you can do yourself
+
+Book a free 30-minute automation audit. We'll map your current dispatch costs, show you exactly what self-dispatching would save, and — if you want the automated version — scope a build that pays for itself in months. No pitch, no pressure. You keep the savings math either way.
+
+Book your free audit →
+
+
+URL: https://www.jobsdonelabs.ai/blog/self-dispatch-truck-loads-owner-operator-guide/
+
+---
+
 # How to Never Lose a Review When Your Tech Is Late
 
 Home Services & Trades
@@ -43489,6 +43840,8 @@ If you found this useful, you will want these too:
 
 Load Cancellation Tracker: Stop Broker Rate Cuts — Free Spreadsheet to Expose Repeat Offenders
 
+How to Find Loads Without a Dispatcher: Self-Dispatch System for Owner-Operators (Free Tracker)
+
 Free Trucking Dispatch Spreadsheet for Small Fleets — Load Board, Driver Assignment, Deadhead, and Daily P&L
 
 Your Trucks Sat Idle for 3,780 Hours? Free Fleet Utilization Tracker — Shows Where Every Hour Goes
@@ -44471,6 +44824,8 @@ Related reading
 If you found this useful, you will want these too:
 
 You are Tracking 30 Loads Across 15 Carriers in a Notepad — Free Freight Broker Load Tracking Spreadsheet
+
+How to Find Loads Without a Dispatcher: Self-Dispatch System for Owner-Operators (Free Tracker)
 
 You Matched a Load Into Dallas at $2.10 a Mile While Another Truck Deadheaded Empty Out of Dallas — Here Is the Free Load-Matching System That Finds $56,000 Hiding on Your Whiteboard
 
@@ -48254,6 +48609,8 @@ Related reading
 If you found this useful, you will want these too:
 
 You are Tracking 30 Loads Across 15 Carriers in a Notepad — Free Freight Broker Load Tracking Spreadsheet
+
+How to Find Loads Without a Dispatcher: Self-Dispatch System for Owner-Operators (Free Tracker)
 
 Free Drop-and-Hook Trailer Tracking Spreadsheet for Small Fleets
 
