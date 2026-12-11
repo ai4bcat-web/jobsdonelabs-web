@@ -9056,6 +9056,8 @@ Related reading
 
 If you found this useful, you'll want these too:
 
+Your Landscaping Business Dies for 4 Months Every Year — Here Is How to Fix It
+
 You Drove 240 Miles to Give 7 Free Estimates — The Tire-Kicker Filter System
 
 Your Field Crews Know Exactly How Much They Lost — 3 Weeks After the Job Closed
@@ -15219,6 +15221,8 @@ Book your free audit →
 Related reading
 
 If you found this useful, you will want these too:
+
+Your Landscaping Business Dies for 4 Months Every Year — Here Is How to Fix It
 
 Free Google Sheets Dispatch Board for 5-Truck Crews — Stop Screenshot-Texting Your Schedule
 
@@ -33908,6 +33912,8 @@ Related reading
 
 If you found this useful, you will want these too:
 
+Your Landscaping Business Dies for 4 Months Every Year — Here Is How to Fix It
+
 You Paid a Tech to Sit in Traffic for an Appointment Nobody Kept — The Free No-Show Prevention System
 
 Your Best Customer Only Calls When It Is Broken — The Free Maintenance Plan Tracker That Turns Emergencies Into Renewing Revenue
@@ -35294,6 +35300,365 @@ Your Agency Spends 40+ Hours a Month Hand-Building Client Reports — Here's the
 
 
 URL: https://www.jobsdonelabs.ai/blog/scope-creep-tracker-fixed-fee-consulting-change-order/
+
+---
+
+# Your Landscaping Business Dies for 4 Months Every Year
+
+Home Services & Trades
+
+Your Landscaping Business Dies for 4 Months Every Year — Here's How to Fix It
+
+Ryne Bandolik
+
+· Jobs Done Labs · December 11, 2026
+
+Key takeaways
+
+Every November, a landscaping business owner lays off 4 crew members who have worked for them all year. By March, 2 have found jobs with a competitor down the road. Between recruiting fees, job board ads, and 3 weeks of training per new hire, that is roughly $8,000 in replacement costs — every single year. This guide delivers a 4-tier seasonal revenue diversification system, a free seasonal planning spreadsheet with monthly revenue projections and a cash reserve calculator, and a no-layoff retention model. The goal is not to survive the slow season — it is to make it irrelevant.
+
+The seasonal revenue cliff: by the numbers
+
+Seasonal revenue collapse is not a landscaping problem. It is a home services problem. Here is what the revenue curve looks like for five major trades:
+
+Trade
+
+Peak Months
+
+Slow Months
+
+Slow-Season Revenue (% of Peak)
+
+Typical Slow-Season Duration
+
+Landscaping
+
+Apr–Oct
+
+Dec–Feb
+
+15–25%
+
+3–4 months
+
+HVAC
+
+Jun–Aug, Dec–Feb
+
+Apr–May, Sep–Oct
+
+50–60%
+
+4 months (shoulder seasons)
+
+Roofing
+
+May–Oct
+
+Nov–Feb (cold climates)
+
+10–20%
+
+4 months
+
+Pool Service
+
+May–Sep
+
+Oct–Mar
+
+20–30%
+
+5–6 months
+
+Pest Control
+
+Apr–Sep
+
+Nov–Feb
+
+30–40%
+
+4 months
+
+For a landscaping business grossing $40,000 per month in July, a 20 percent slow-season floor means $8,000 per month in January. Fixed costs — the shop lease, truck payments, insurance, software subscriptions, and the owner's salary — do not drop to 20 percent. They stay at roughly 70 to 85 percent of peak. The business bleeds cash for 3 to 4 months, and every year the owner either drains savings, takes on debt, or lays off crew members they spent all year training.
+
+The hidden cost no one calculates:
+
+Replacing one trained crew member costs $4,000 to $8,000 in recruiting, onboarding, and lost productivity during the learning curve. A landscaping business that lays off 4 people every November and rehires in March burns $16,000 to $32,000 per year on churn alone — before accounting for the quality loss from a rotating, inexperienced crew. Keep your people year-round and you eliminate the single largest hidden expense in seasonal home services.
+
+The 4-tier seasonal diversification strategy
+
+Most seasonal business advice stops at "offer snow removal." That is Tier 1 — and it is the least reliable tier because snow is inconsistent, equipment is expensive, and every other landscaper has the same idea. The full system has four tiers, each with different capital requirements, skill overlap, and revenue reliability. The businesses that survive slow seasons without layoffs combine two or three tiers so that a snowless winter does not bankrupt them.
+
+Tier 1: Complementary services — same equipment, same crew
+
+These services use the trucks, trailers, and tools you already own, deployed by the crew you already employ. Revenue per service is moderate but startup cost is near zero.
+
+Snow removal and ice management.
+
+Margin: 35 to 50 percent. Risk: weather-dependent. A snowless winter produces near-zero revenue. Mitigation: sell seasonal contracts with a guaranteed minimum, not per-push pricing.
+
+Leaf cleanup and seasonal yard maintenance.
+
+Margin: 30 to 40 percent. The fall leaf season bridges the gap between mowing and snow. Every landscaping client needs it; most do not get it because nobody asks.
+
+Holiday lighting installation and takedown.
+
+Margin: 40 to 55 percent. Installation in November, takedown in January — two billable events from one sale. Requires a $500 to $2,000 initial investment in lights and clips, plus basic ladder safety training.
+
+Firewood delivery.
+
+Margin: 50 to 60 percent if you have a wholesale wood source. High labor, sharp seasonal demand spikes, but uses the same trucks and trailers.
+
+Tier 2: Indoor pivots — same skills, different environment
+
+Your crew already has construction-adjacent skills. Pivoting those skills indoors during the slow months captures revenue your competitors are ignoring. Startup cost is low — mostly marketing and maybe a few new tools.
+
+Painting and drywall repair.
+
+Every homeowner has a room they meant to paint. A 3-person crew can complete a 2,000-square-foot interior paint job in 3 to 4 days at $3,500 to $6,000. Training time: 1 day for technique, 1 day for practice.
+
+Flooring installation.
+
+LVP and laminate flooring are low-skill, high-demand winter projects. A crew that can cut and lay pavers can cut and lay flooring planks. Job size: $2,000 to $8,000.
+
+Basement finishing and handyman services.
+
+Framing, drywall, trim work — all indoor, all weather-independent. Market these to your existing landscaping client list: "You trust us with your yard. Let us finish the basement while the ground is frozen."
+
+Tier 3: Commercial contracts — annualized, recurring revenue
+
+Commercial contracts pay monthly, regardless of season. They require sales effort to land but deliver predictable revenue that covers your fixed costs every month of the year.
+
+Office park and apartment complex grounds maintenance.
+
+Snow removal in winter, mowing and landscaping in summer — one contract, 12 monthly payments. Typical contract: $2,000 to $8,000 per month for a mid-size complex.
+
+Municipal snow and ice contracts.
+
+Competitive bidding, but once won, these contracts pay regardless of snowfall. Bid in August for the following winter season.
+
+Interior plant maintenance for offices and restaurants.
+
+Low barrier to entry, recurring monthly billing, indoor work. A $500/month contract takes 2 hours per week. Ten contracts equals $5,000 per month in dead-of-winter revenue.
+
+Tier 4: Digital and recurring revenue — no crew required
+
+These revenue streams require zero crew, zero trucks, and zero weather dependency. They scale with your expertise, not your headcount.
+
+Landscape design consultations.
+
+Charge $150 to $500 for a 90-minute on-site consultation with a written plan. Market to homeowners planning spring projects. Ten consultations per winter month at $300 each equals $3,000 in revenue with zero material cost.
+
+Irrigation system audits and winterization.
+
+Charge $75 to $150 per property to inspect, flag issues, and provide a repair estimate for spring. This builds a pipeline of booked spring work while generating cash now.
+
+Property maintenance plan subscriptions.
+
+Sell annual maintenance plans that include seasonal services (spring cleanup, summer mowing, fall leaf removal, winter snow checks) for a flat monthly fee. A $250/month plan across 30 properties generates $7,500 per month — every month — regardless of what the crew is doing that week.
+
+The no-layoff retention model: keep your best crew year-round
+
+Laying off your crew every November and rehiring in March is the default in seasonal trades. It is also the most expensive way to run a seasonal business. Here is the math on keeping people:
+
+Cost Category
+
+Layoff Model (Annual)
+
+Retention Model (Annual)
+
+Recruiting (job boards, screening)
+
+$1,200 per hire × 4 hires = $4,800
+
+$0 (no spring hiring)
+
+Training and ramp-up (3 weeks at reduced productivity)
+
+$3,000 per hire × 4 hires = $12,000
+
+$0 (crew is already trained)
+
+Quality and rework from inexperienced crew
+
+$2,000–$5,000 per season
+
+$0 (experienced crew, fewer callbacks)
+
+Slow-season payroll (retained crew, reduced hours)
+
+$0 (laid off)
+
+$18,000–$25,000 for 3–4 months at 30 hrs/wk
+
+Total annual cost
+
+$18,800–$21,800
+
+$18,000–$25,000
+
+The retention model costs roughly the same as the layoff model — but produces a trained, loyal, efficient crew in March instead of four strangers who do not know where the tools are stored. The three mechanics that make retention work:
+
+1. Cross-training for winter services.
+
+Every crew member learns at least two winter revenue skills. A mowing crew lead learns snow plow operation (1 day) and holiday light installation (1 day). A hardscaping specialist learns interior painting (2 days) and basic drywall repair (1 day). Cross-training is cheap — one day of paid training per skill, per person. The alternative — losing them to a competitor who cross-trains — is expensive.
+
+2. Reduced-hours guarantee with a floor.
+
+Guarantee 30 hours per week minimum during the 3 to 4 slow months. The crew knows they have a paycheck. You know you have a crew. During peak season, they work 50 to 60 hours — the annual average balances out. Put the guarantee in writing. It is the single sentence that stops your best people from interviewing in October.
+
+3. Annualized salary with a profit-share bonus.
+
+Calculate a crew member's total annual earnings at 40 hours per week for 8 peak months plus 30 hours per week for 4 slow months. Divide by 26 pay periods. Pay that amount every two weeks, year-round. Add a year-end bonus of 3 to 5 percent of company net profit, split across the crew. The bonus gives everyone a reason to care about winter revenue instead of treating December through February as paid vacation.
+
+Free seasonal revenue planning spreadsheet
+
+The spreadsheet is built in Google Sheets (free) and designed for a seasonal home service business with 3 to 15 crew members. Four tabs, roughly 2 hours to set up with your actual numbers:
+
+Tab 1: Monthly Revenue by Service Line
+
+A 12-month projection grid. Rows: each service line (lawn maintenance, hardscaping, snow removal, holiday lighting, indoor painting, commercial contracts, design consultations, etc.). Columns: January through December. Enter projected monthly revenue for each line. The spreadsheet auto-calculates total monthly revenue, revenue mix by service line, and the slow-season-to-peak ratio. This is the tab that shows you, in one view, whether your winter revenue plan actually closes the gap — or whether you are hoping for snow.
+
+Tab 2: Crew Allocation Calendar
+
+A month-by-month assignment matrix. Rows: each crew member. Columns: each month, with a dropdown of available work types. Assign every person to a revenue-generating activity for all 12 months. If you have 4 crew members and December only has assignments for 2 of them, the spreadsheet flags it in red. The goal is zero red cells — every person has billable work every month.
+
+Tab 3: Cash Reserve Calculator
+
+Enter your fixed monthly costs (shop lease, truck payments, insurance, software, owner salary, retained crew payroll). Enter the number of slow months. The calculator tells you the total reserve needed and the monthly savings target during peak months. It also tracks month-by-month progress toward the reserve as you set aside cash. A separate alert column turns red when actual reserves fall below 2 months of fixed costs — your trigger to cut non-essential spending or push harder on commercial contract sales.
+
+Tab 4: Seasonal Service Profitability Comparison
+
+For each potential winter service, enter: average job revenue, labor hours per job, labor cost per hour, material cost per job, equipment cost allocation, and estimated jobs per slow month. The spreadsheet calculates gross margin per job, total seasonal revenue, and total seasonal profit. Compare snow removal versus holiday lighting versus indoor painting versus commercial contracts — with your actual local pricing and labor costs, not national averages. The highest-margin service in Minneapolis might be snow removal; in Atlanta, it might be indoor renovations. This tab tells you which one applies to your business.
+
+Setup time:
+
+roughly 2 hours to enter your service lines, crew names, fixed costs, and local pricing.
+
+Monthly maintenance:
+
+30 minutes. Update actual revenue and expense numbers at month-end. Review the cash reserve tracker. Adjust next month's crew assignments and marketing priorities based on what is actually working.
+
+How to market seasonal services BEFORE the season starts
+
+The mistake most seasonal businesses make: they start marketing snow removal in November, after the first frost. By then, every homeowner who wants snow removal already has a contract. The marketing needs to start 90 days before the season begins:
+
+September (90 days before winter)
+
+Snow removal and holiday lighting.
+
+Email your existing customer list with a winter services menu. Subject line: "Want us to handle snow this year? Early-signing discount inside."
+
+Offer 10 percent off snow removal contracts signed by October 15.
+
+Post last year's holiday lighting photos on Instagram and Facebook. Tag the neighborhoods. "Taking holiday lighting bookings for 2026 — 15 spots available."
+
+October (60 days before winter)
+
+Indoor renovation and handyman services.
+
+Send a direct mail postcard to every home within a 5-mile radius of your shop. Front: photo of a finished basement or freshly painted living room. Back: "Winter is project season. Painting, flooring, drywall — your crew, indoors, all winter. Call for a free estimate."
+
+Add an "Indoor Services" page to your website with before-and-after photos of winter renovation work.
+
+Ask every current landscaping client: "Is there anything inside the house you have been meaning to get done? We have a crew available starting in December."
+
+November (30 days before winter)
+
+Final push — close the pipeline.
+
+Send a "winter readiness" email to your full list: snow removal, ice management, indoor handyman, and holiday lighting — one email, four services.
+
+Text every landscaping client who has not yet signed a snow contract: "Hey [Name], we are finalizing our winter routes this week. Want me to add your driveway to the plow schedule? $X for the season — I can lock it in today."
+
+December–February (during winter)
+
+Social proof while the work is happening.
+
+Post weekly project photos of indoor work — basement finishing, painting, flooring — to Instagram and Facebook. Tag the neighborhoods. The message: "We are not hibernating. We are building."
+
+If a customer is thrilled with their indoor renovation, ask for a video testimonial on your phone. Post it. Nothing sells "we work all winter" like a homeowner saying "they completely finished my basement in January."
+
+When to automate the seasonal planning
+
+The free spreadsheet handles seasonal planning for a business with up to 15 crew members and 8 service lines. Here is when to consider upgrading:
+
+Business Size
+
+Best Tool
+
+Cost
+
+Setup Time
+
+1–15 crew, 3–8 service lines
+
+Free Google Sheets (this guide)
+
+Zero dollars
+
+2 hours
+
+15–40 crew, multiple locations
+
+CRM with resource planning (Jobber, ServiceTitan, Housecall Pro)
+
+$100–$400/month
+
+2–4 weeks
+
+40+ crew, multi-trade, multi-location
+
+Custom automation (Jobs Done Labs builds this)
+
+$5,000–$12,000 one-time
+
+3–6 weeks to deploy
+
+The custom automation path connects your scheduling software, CRM, and QuickBooks into a single seasonal planning dashboard: auto-projects monthly revenue by service line, tracks crew utilization in real time, monitors cash reserves against the target, and alerts you 90 days before each seasonal pivot to begin marketing the next service tier. For a multi-trade business running landscaping, snow, and indoor renovation across 20-plus crew, this eliminates the monthly spreadsheet scramble and surfaces problems — like under-booked December crews — while there is still time to sell, not after the month ends.
+
+Frequently asked questions
+
+What do landscapers do in the winter to make money?
+
+Landscapers can generate winter revenue through four tiers of diversification. Tier 1 — complementary services using existing equipment and crew: snow removal, leaf cleanup, holiday lighting installation, and firewood delivery. Tier 2 — indoor pivots using the same skills: painting, drywall repair, flooring, and handyman services. Tier 3 — commercial contracts for annualized revenue: office plant maintenance, municipal snow contracts, and apartment complex groundskeeping. Tier 4 — digital and recurring revenue that requires no crew: landscape design consultations, irrigation system audits, and property maintenance plan subscriptions. The most successful landscapers combine 2 to 3 tiers so that no single slow season wipes out revenue. The free seasonal planning spreadsheet in this guide helps you model each tier's revenue potential against your specific market.
+
+How do I keep my crew employed during the slow season?
+
+The no-layoff retention model uses three strategies to keep your best crew members year-round. First, cross-train your crew for winter services: a mowing crew can learn snow removal, holiday light installation, and basic handyman work — each takes 1 to 3 days to train. Second, offer a reduced-hours guarantee: guarantee 30 hours per week minimum during the slow season, with the understanding that peak season may require 50 to 60 hours. Third, implement an annualized salary with a bonus structure: pay a base salary spread evenly across 12 months, with a year-end bonus tied to company profitability. This costs more in the slow months but eliminates the $4,000 to $8,000 per person cost of recruiting, hiring, and training replacements every spring. The free spreadsheet includes a crew allocation calendar that maps each employee to revenue-generating activities across all 12 months.
+
+How much should I save during peak season to cover slow months?
+
+The cash reserve rule for seasonal home service businesses: calculate your total fixed monthly expenses — payroll for retained crew, rent, insurance, loan payments, utilities, software subscriptions — and multiply by the number of slow months. For a landscaping business with $18,000 in monthly fixed costs and a 4-month slow season, the target reserve is $72,000. Build this reserve during the 8 peak months by setting aside roughly $9,000 per month. The free spreadsheet includes a Cash Reserve Calculator tab that automates this: enter your fixed costs, number of slow months, and current peak-month net profit, and it calculates your monthly savings target, tracks progress month by month, and flags if you are falling behind. Most seasonal businesses need 3 to 4 months of fixed costs in reserve — businesses that maintain this buffer never take on predatory off-season loans or lay off their best people out of cash-flow panic.
+
+How do I market winter services before the season starts?
+
+Use a 90-day advance marketing calendar organized by service type. September — 90 days before winter: begin promoting snow removal contracts to existing landscaping customers via email and SMS, and offer a 10 percent early-signing discount for contracts signed by October 15. October — 60 days before winter: launch holiday lighting installation promotions with before-and-after photos of previous work on social media, plus a direct mail postcard to homes in your service area advertising indoor renovation services. November — 30 days before winter: send a winter readiness email to your full customer list covering snow removal, ice management, and indoor handyman services. December through February — during winter: post weekly project photos of indoor work to social media to demonstrate year-round capability. The free spreadsheet includes a marketing calendar tab with pre-built 90-day timelines for four seasonal pivots.
+
+What seasonal services are most profitable for home service businesses?
+
+Profitability varies by trade and market, but benchmark data from seasonal service businesses shows consistent patterns. Snow removal: 35 to 50 percent gross margin when you already own plows and salt spreaders, but highly weather-dependent — a snowless winter wipes out revenue. Holiday lighting: 40 to 55 percent margin, with the advantage that installation and takedown are two separate billable events. Indoor handyman and renovation work: 30 to 40 percent margin — lower than specialty trades but highly reliable because it is weather-independent. Firewood delivery: 50 to 60 percent margin if you have a woodlot or wholesale source, but it is labor-intensive and seasonal demand spikes are sharp. Commercial groundskeeping contracts: 25 to 35 percent margin but provide annualized recurring revenue with 12-month payment schedules. The free spreadsheet includes a Seasonal Service Profitability Comparison tab where you enter local pricing, labor costs, and material costs to see which winter services would actually make money in your specific market — not generic national averages.
+
+Want us to build the seasonal planning automation for you?
+
+If you are running 15-plus crew across multiple trades and the manual spreadsheet is not keeping up, we build custom seasonal planning automation that connects to your existing tools — CRM, scheduling, QuickBooks — and gives you a single dashboard showing revenue projections, crew utilization, and cash reserves in real time. No more guessing whether you can afford to keep your crew through February. You will know by October.
+
+Book your free audit →
+
+Related reading
+
+If you found this useful, you will want these too:
+
+You Run a 3-Tech Shop on a Whiteboard — the Free Home Service Admin Spreadsheet That Combines Scheduling, Invoicing, Estimate Follow-Up, and Payment Tracking Into One Workflow
+
+You Have 80 Weekly Lawn Accounts and 40 Biweekly Cleaning Clients — Here Is the Free Recurring Service Scheduler
+
+You Are Spending $3,200/Month on Marketing and Have No Idea Which Half Is Working — The Free ROI Tracker
+
+
+URL: https://www.jobsdonelabs.ai/blog/seasonal-slow-season-revenue-planning-home-services/
 
 ---
 
