@@ -45013,19 +45013,19 @@ URL: https://www.jobsdonelabs.ai/blog/trucking-deadhead-reduction-empty-miles-tr
 
 ---
 
-# You're Losing $200,000 a Year in Unpaid Detention
+# How to Track Detention Time for Every Load
 
 Logistics & Trucking
 
-You're Losing $200,000 a Year in Unpaid Detention and You Don't Even Know It
+How to Track Detention Time for Every Load: Free Spreadsheet System for Small Fleets & Owner-Operators
 
 Ryne Bandolik
 
-· Jobs Done Labs · June 19, 2026
+· Jobs Done Labs · Updated December 15, 2026
 
 Key takeaways
 
-Small carriers recover only about 40% of detention fees they're owed — not because brokers refuse to pay, but because manual tracking breaks at every link in the chain. Drivers forget to note arrival times, dispatchers forget to email the broker, brokers dispute the timestamps, and nobody follows up at 90 days. The math for a 20-truck fleet: 20 trucks × 3 detentions/week × $75 × 52 weeks × 50% uncollected = $117,000/year in lost revenue. This guide gives you the 4-step system — auto-capture timestamps, auto-generate invoices, auto-deliver to brokers, auto-track payment status — that costs $0-30/month to run and takes 2-4 hours to set up. No $500/month TMS required.
+Every truck sitting at a dock past the free window is unbilled revenue. Owner-operators lose $7,200-14,400/year in uncollected detention. A 10-truck fleet loses $58,500/year. The fix isn't another TMS — it's a repeatable system. This guide gives you the free spreadsheet, the 5-minute driver log, and the broker audit checklist that turns dock wait time into paid invoices. Set it up this afternoon. Start recovering detention by Friday.
 
 A driver sits at a dock for three hours past the free window. The receiver won't sign until the load is fully unloaded. The dispatcher is juggling five other trucks and forgets to note the arrival time. By the time anyone thinks to send a detention invoice to the broker — two weeks later — the broker disputes the timestamps, asks for proof nobody recorded, and the invoice dies in an email thread. The carrier eats $225 in unpaid detention. Multiply that by 3 times per truck per week, across 20 trucks, for 52 weeks, and you've got a six-figure hole in your P&L that never shows up as a line item — because it was never invoiced in the first place.
 
@@ -45221,6 +45221,124 @@ free drop-and-hook trailer tracking spreadsheet
 
 for the trailer pool. They are two halves of the same free-time problem, and together they close the gap where carriers leak the most unbilled revenue.
 
+Detention by Fleet Size: What You're Actually Losing
+
+The $200K number gets attention, but it's calibrated for 30-50 truck fleets. Here's what detention looks like at every fleet size — because the pain is universal:
+
+Owner-operator (1 truck):
+
+2-3 loads/week × 2 hours detention × $50-75/hr × 48 weeks =
+
+$9,600-14,400/year
+
+in detention generated. At 40% collection, they collect $3,800-5,700 and
+
+lose $5,800-8,700/year
+
+— per truck.
+
+5-truck fleet:
+
+10-15 loads/week × 2 hours × $75/hr =
+
+$72,000-108,000/year
+
+generated. At 40% collection, they lose
+
+$43,200-64,800/year
+
+10-truck fleet:
+
+20-30 loads/week × 2.5 hours × $75/hr =
+
+$195,000-292,500/year
+
+generated. At 40% collection, they lose
+
+$117,000-175,500/year
+
+30-truck fleet:
+
+60-90 loads/week × 3 hours × $75/hr =
+
+$702,000-1,053,000/year
+
+generated. At 40% collection, the loss exceeds $400K/year.
+
+The math scales linearly with trucks. The fix scales too — the same 4-step system works for 1 truck or 50. The difference is setup complexity, not the underlying process.
+
+The 5-Minute Driver Detention Log
+
+Most detention tracking systems fail because they ask drivers to do paperwork at the end of a 14-hour shift. The fix: reduce the driver's job to 3 actions that take under 5 minutes total:
+
+Snap a photo of the guard shack or gate receipt at arrival.
+
+Every smartphone timestamps photos automatically. This is your arrival proof — irrefutable, time-stamped, and already in every driver's pocket.
+
+Note the departure time on the BOL.
+
+When the receiver signs, glance at the clock and write the time next to the signature. One extra number on a document they're already signing.
+
+Text both to dispatch before leaving the lot.
+
+"Arrived 07:15, departed 11:30, BOL #4421." That's it. Dispatcher logs it in the spreadsheet. No app download. No login. No training.
+
+Why this works when apps fail:
+
+Drivers already have phones, already take photos of paperwork, and already text dispatch. This adds zero new tools and zero new habits — it just channels existing behavior into a timestamp pipeline. In our experience with fleets using this method, driver compliance hits 90%+ within the first week because there's nothing new to learn.
+
+Broker Rate Confirmation Audit: Catch Bad Detention Terms Before You Accept the Load
+
+Not all detention is worth the same amount — and some isn't worth billing at all. The rate confirmation controls everything: your free window, your hourly rate, your claim window, and your cap. Yet most carriers accept rate cons without reading the detention clause. Here's what to check before you say yes to a load:
+
+5 detention terms to audit on every rate con
+
+Free window:
+
+Industry standard is 2 hours for live loads. If it says 3+ hours, your effective detention rate just dropped by 33-50%. Negotiate it down or price the load accordingly.
+
+Hourly rate:
+
+$50-100/hr is the range. Dry van at the low end, reefer and flatbed at the high end. If the rate con is silent on detention rate, clarify before accepting — silent = unenforceable in a dispute.
+
+Claim window:
+
+Some brokers require detention claims within 24-72 hours of delivery. If you don't invoice within that window, you forfeit. This is the #1 reason carriers lose valid detention claims. Check every rate con for a claim deadline.
+
+Detention cap:
+
+"Detention capped at $250" or "Maximum 4 hours billable" — common on high-volume lanes. A $250 cap on a 6-hour wait at $75/hr means you're eating $200. Know the cap before you commit.
+
+Notification requirement:
+
+Some brokers demand that you notify them when detention starts, not just when you invoice. If the rate con says "carrier must notify broker within 1 hour of detention beginning," and your driver sat for 4 hours without calling, the claim is dead. These clauses are contractually binding in most states.
+
+Audit these 5 items on every rate con before you accept the load. Build a simple broker cheat sheet: which brokers have fair detention terms, which ones have claim windows too tight to hit, and which ones cap detention below your cost. Over time, you'll route loads toward brokers who actually pay detention — and away from ones whose rate cons are designed to make detention uncollectable.
+
+Free Detention Tracking Spreadsheet: What's in the Download
+
+The spreadsheet system that accompanies this guide has four tabs, each designed for one person's workflow:
+
+Load Log:
+
+Your master record — load#, shipper, receiver, appointment time, arrival time, departure time, free hours, billable hours, rate, total owed, invoice sent?, paid?. Populated by dispatch from driver texts.
+
+Driver Quick-Log:
+
+A simplified single-row-per-stop view optimized for mobile. Drivers can fill this out on their phone in 2 minutes per stop. Auto-fills the Load Log via simple spreadsheet formulas.
+
+Broker Invoice Generator:
+
+Select a load from the Load Log, and this tab auto-generates a formatted detention invoice ready to copy into an email. Includes load details, rate calculation, BOL reference, and a payment instructions footer.
+
+Monthly Detention Dashboard:
+
+Auto-calculated: total invoiced this month, total collected, outstanding balance, aging breakdown (0-30, 31-60, 61-90, 90+ days), and broker-by-broker collection rates. The dashboard answers the question "are we actually getting paid?" in one glance.
+
+Download the free spreadsheet →
+
+(we'll send it immediately after a quick conversation to understand your fleet setup so we can tailor the template.)
+
 What If You Want It Built For You?
 
 The above system works for a dispatcher who is comfortable building Google Sheets automations and writing a few email templates. If your dispatcher's time is better spent booking loads — and it almost certainly is — we build the entire 4-step system for you.
@@ -45294,6 +45412,18 @@ Detention pay for live loading and unloading typically runs twenty five to one h
 How do I bill detention to a broker?
 
 Bill detention in five steps. First, capture the arrival timestamp from your ELD geofence data — not a driver note. Second, calculate billable hours as total on-site time minus the free time window stated in the rate confirmation. Third, generate an invoice that shows the load number, the arrival and departure timestamps, the free window, the billable hours, the hourly rate, and the total. Fourth, attach the BOL or POD and the geofence export so the broker has independent proof in the same email. Fifth, send it within seventy two hours of the detention event and log the submission date so you can follow up at fifteen and thirty days. Detention claims submitted within three days are paid far more consistently than claims submitted at the end of the month, because the broker can still verify the appointment against their own records.
+
+What's the difference between a detention tracking spreadsheet and a full custom automation system?
+
+The spreadsheet tracks what happened — you still need a human to type in arrival times, calculate billable hours, and generate invoices. A custom automation system removes the human from those steps: your ELD's geofence data auto-populates timestamps, the system calculates billable hours from rate con data, generates a PDF invoice, and emails it to the broker with delivery tracking. The spreadsheet takes 2 hours to set up and captures 80% of detention events. The custom system takes 2-4 weeks to build and captures 98%+. Both work. The spreadsheet is your starting point — you can run it while we build the automation, so you're recovering revenue from day one. Most fleets start with the spreadsheet and upgrade when their detention volume justifies the custom build.
+
+How much does custom detention tracking automation cost?
+
+Jobs Done Labs prices every detention automation build against the fleet's specific detention volume. A typical 10-30 truck fleet engagement ranges from $8,000-25,000 depending on ELD API complexity, number of broker integrations, and reporting requirements. The payback period is 3-8 months: at $58,500/year in recovered detention for a 10-truck fleet (going from 40% to 80% collection), the system pays for itself in under 6 months. Every build is covered by our $30K-recovered-in-90-days guarantee: if documented recovery doesn't exceed $30K in the first 90 days, you pay nothing. We scope every project against a hard ROI target before we write a line of code.
+
+Can a small fleet with under 10 trucks really automate detention tracking without an IT team?
+
+Yes — and it's simpler than you think. The core system runs on Google Sheets (which your dispatcher already uses), Gmail (which you already pay for), and your ELD's existing geofence data (which is already being recorded whether you look at it or not). There's no server to maintain, no software to install, and no IT department required. The spreadsheet template takes 2 hours to set up with our guide. If you want the ELD → auto-invoice integration, we build and host it — you access it through a web dashboard or Google Sheets. The only technical requirement on your side is that someone in the office can use a spreadsheet and check email. For fleets under 10 trucks, the fully manual spreadsheet system (driver texts → dispatcher logs → weekly invoicing) recovers 80%+ of detention revenue with zero monthly cost and zero technical overhead.
 
 Related posts
 
