@@ -24597,8 +24597,271 @@ Insurance Verification Takes Your Front Desk 6 Hours a Week — Here's the Free,
 
 Prior Auths Are Eating 12 Hours of Your Week — Here's the Workflow That Reclaims Them, Template Included
 
+Losing Money to Missed Charges? How to Audit Charge Capture and Stop Revenue Leakage (Free Spreadsheet)
+
 
 URL: https://www.jobsdonelabs.ai/blog/medical-billing-claim-denials-prevention-workflow-small-practice/
+
+---
+
+# Losing Money to Missed Charges? Free Audit Tool
+
+/ Medical Charge Capture Audit
+
+Healthcare & Medical Practices
+
+Losing Money to Missed Charges? How to Audit Charge Capture and Stop Revenue Leakage (Free Spreadsheet)
+
+Ryne Bandolik
+
+, Founder — December 16, 2026
+
+Your biller submits 400 claims a month. Every week, they work through the denial stack — CO-16, CO-22, CO-50 — researching, correcting, and resubmitting. The denial rate hovers at 10-12%. Your AR aging looks manageable. From the billing dashboard, everything seems fine.
+
+But here's the question your billing dashboard can't answer: how many services were actually performed that never made it onto a claim at all?
+
+If your answer is "I don't know," you're losing 5-15% of your revenue — silently. That's $15,000-$45,000 a month for a practice billing $300,000 monthly. The money disappears between the exam room and the billing system, and since no claim is ever created, no denial ever arrives. You don't know what you don't bill.
+
+What charge capture failure actually costs you
+
+At a
+
+5% charge capture failure rate
+
+— the low end of the industry range — here's the math for a typical practice:
+
+$15,000 – $45,000 / month
+
+in invisible revenue loss for a practice billing $300K-$900K monthly. Annualized: $180K-$540K in services performed, documented in the EHR, and never billed. Not denied. Not underpaid. Just…
+
+never submitted
+
+Charge capture failure vs. coding errors: why this matters
+
+There's a critical distinction most practice managers miss:
+
+Coding errors produce denials.
+
+The claim is submitted. The payer processes it. Something's wrong — wrong modifier, unbundled codes, missing auth — and the payer sends a rejection letter. Denials are visible, fixable, and trackable. You know they exist because your billing team opens the clearinghouse portal on Monday morning and there they are.
+
+Charge capture failures produce nothing.
+
+A service is performed and documented in the EHR narrative, but the charge was never created. No claim is submitted. No denial is sent. No AR entry is created. The only way to find these lost charges is to proactively audit — comparing what was scheduled and performed against what was actually billed.
+
+This is why practices lose 5-15% of revenue annually without realizing it. Denial management focuses on the claims you
+
+did
+
+submit. Charge capture audit finds the claims you
+
+should have
+
+submitted.
+
+The silent villain of medical billing
+
+If a patient comes in for an office visit and the provider also performs an EKG during that visit, the E&M code (99213) gets billed. But the EKG charge (93000) — documented in the provider's note but missed on the superbill — never makes it onto a claim. No denial arrives. No one follows up. The $95 EKG charge simply… vanishes. Multiply that by 30 encounters a day, 22 business days a month, and 5% of encounters having a missed add-on charge. That's 33 missed charges per month, each worth $50-$200. The practice never knows.
+
+The 5 most common charge capture failure points
+
+In our work with small-to-mid-size practices, we've identified five recurring failure points where charges fall through the cracks. Each one is invisible to your billing software but visible in your EHR documentation — if you know where to look.
+
+Provider forgets to check superbill items during the visit
+
+The provider sees 28 patients in a day. For patient 17 — a complex visit with medication review, a minor procedure, and a referral — they document everything in the EHR narrative but rush through the superbill, checking only the E&M code. The procedure code, the injection administration code, the supply code — all documented in the note, all missed on the superbill.
+
+Lost per occurrence: $50-$300.
+
+Fix: End-of-day superbill review protocol — billing staff compare each provider's completed superbills against the EHR encounter documentation for the same day. Takes 15 minutes. Catches 70% of missed charges from this failure point.
+
+Service documented in EHR narrative but not coded
+
+The provider's note says: "Patient presents with acute bronchitis. Performed pulse oximetry (SpO2 94%), administered nebulizer treatment with albuterol, provided patient education on inhaler technique." The biller codes the E&M (99213) and the nebulizer admin (94640). But the pulse oximetry (94760) and the patient education code — buried in the narrative, never flagged — go unbilled.
+
+Lost per occurrence: $25-$125 per missed line item.
+
+Fix: Provider charge capture checklist — a one-page reference of the 12 most commonly missed add-on codes, posted at each workstation. Providers review their own documentation for these codes before signing the note. Monthly audit catches the rest.
+
+Injection/infusion: drug administration coded, drug product code missed
+
+This one is absurdly common. The nurse administers a Rocephin injection (J0696). The biller codes the administration (96372) — but the drug product code itself (J0696, often $15-$150 depending on dosage) is never billed. The injection was given, the drug was used, the administration was billed… but the drug was free, apparently.
+
+Lost per occurrence: $15-$150 per injection missed.
+
+For a practice giving 15 injections a day with a 10% miss rate: $675-$6,750/month lost on drug J-codes alone.
+
+Fix: J-code/injection bundle audit — reconcile doses administered (from inventory log or EHR medication administration record) against J-codes billed. Any injection where administration code exists but J-code doesn't is a missed charge.
+
+Lab/test ordered by provider but specimen sent before charge entered
+
+The provider orders a CBC, CMP, and lipid panel during the visit. The MA draws blood and sends the specimen to the lab. The lab processes the tests. Results come back. But the charge ticket — sitting on the provider's desk under a stack of prior auth forms — never gets entered into the billing system. The lab did the work. The results are in the chart. Nobody got paid.
+
+Lost per occurrence: $20-$200 per lab panel.
+
+Fix: Lab requisition = charge capture trigger — the requisition form doubles as the charge entry source. No separate charge ticket needed. Billing enters charges directly from the lab requisition, not from a paper superbill that can go missing.
+
+Procedure performed by MA/RN that provider never reviews for billing
+
+The MA performs a nebulizer treatment, a wound dressing change, or administers a vaccine. The service is documented in the MA's workflow log, but the provider — who signs off on superbills — never sees it. The MA assumes the provider will bill for it. The provider assumes it was already handled. Nobody bills it.
+
+Lost per occurrence: $25-$150 per unbilled MA procedure.
+
+Fix: MA daily charge log — every MA-maintained service gets logged on a simple daily sheet that billing staff cross-reference against billed charges. Close the loop between clinical staff and billing staff on same-day services.
+
+The monthly charge capture audit method (step by step)
+
+Here's the exact process that catches 80-95% of missed charges. Total time: 2-4 hours for the first audit, 60-90 minutes for subsequent months once the spreadsheet is set up.
+
+Step 1: Pull the appointment schedule for the audit month
+
+Export all encounters from your EHR or PM system — every patient visit, regardless of whether it generated a claim.
+
+Include columns: date of service, patient name, provider, visit type (new patient, established, procedure, etc.), and any CPT codes listed on the schedule.
+
+This is your "what happened" list — the ground truth of services performed.
+
+Step 2: Pull the charge/payment report for the same period
+
+Export all billed charges from your billing system or clearinghouse for the same date range.
+
+Include: date of service, patient, CPT codes billed, billed amount, claim status.
+
+This is your "what got billed" list — the revenue that made it to the payer.
+
+Step 3: Match encounters to charges
+
+Match each scheduled encounter to its billed charges. Every encounter must have at least one E&M code.
+
+Flag encounters with zero billed charges — these are "disappearing visits" where a patient was seen but no claim was ever created.
+
+Flag encounters where the billed CPT codes don't match what's expected for the visit type (e.g., a procedure visit with only an E&M code, no procedure code).
+
+Step 4: Spot-check 10% of encounters against EHR documentation
+
+For a random 10% sample, open the full EHR encounter note and compare documented services against billed CPT codes.
+
+Look specifically for: EKGs, injections (admin + J-code), lab orders, supplies, vaccines, minor procedures, patient education codes.
+
+If the note says the provider did it and the charge report doesn't show it billed, it's a missed charge.
+
+Step 5: Compile findings and recover
+
+Tally total missed charges by type, provider, and estimated dollar value.
+
+For encounters within the timely filing window, create and submit the missing charges immediately.
+
+For encounters past the filing deadline, document the loss and implement the process fix so it doesn't repeat.
+
+Share provider-level findings — most providers have no idea they're missing charges and will self-correct once they see the data.
+
+Provider-level coding pattern analysis
+
+Beyond the encounter-level audit, there's a second layer of charge capture leakage: systematic undercoding by provider. This isn't about missed line items — it's about providers habitually coding at lower E&M levels than their documentation supports, leaving thousands on the table every month.
+
+Here's the analysis: pull the E&M code distribution for each provider over a 90-day period. Create a simple pivot table showing what percentage of each provider's visits are coded at each level (99212, 99213, 99214, 99215 for established patients; 99202-99205 for new patients). Now compare providers within the same specialty:
+
+Dr. A
+
+bills 60% 99213 and 15% 99214.
+
+Dr. B
+
+— same specialty, same patient mix — bills 40% 99213 and 35% 99214.
+
+Unless Dr. A's patient panel is objectively less complex than Dr. B's, Dr. A is systematically undercoding. At $30-$50 difference between a 99213 and 99214, multiplied by 20 visits/day, that's $600-$1,000/day in lost revenue — $13,200-$22,000/month — all from undershooting the E&M level by one notch. And Dr. A has no idea. They were trained to "code conservatively" and have been leaving money on the table for years.
+
+The undercoding math
+
+A single-provider practice where the physician bills 55% 99213 and 12% 99214, when documentation actually supports 40% 99213 and 30% 99214, loses approximately $41,000-$68,000 per year from undercoding alone. That's not a billing error. That's a charge capture process failure that nobody measures.
+
+Free Charge Capture Audit Spreadsheet
+
+The spreadsheet we built for this process has four tabs, each designed to solve one layer of the charge capture problem:
+
+Tab 1
+
+Encounter Log
+
+The master reconciliation sheet. Columns: date, patient name, patient ID, provider, documented services (from EHR), billed CPT codes, billed amount, missing codes (what should have been billed but wasn't), estimated lost revenue, and status (recovered / write-off / past filing deadline). Rows that show billed CPTs but no E&M code get auto-flagged red — those are your disappearing visits.
+
+Tab 2
+
+Provider Coding Pattern Comparison
+
+Pivot-table-ready data showing each provider's E&M code distribution. Drop in 90 days of charge data, pivot by provider and CPT code, and the undercoding patterns surface immediately. Includes a benchmark column showing expected distribution for the specialty so you can flag outliers in 30 seconds.
+
+Tab 3
+
+J-Code / Injection Reconciliation
+
+Track every injection event: date, patient, provider, drug administered, administration CPT billed (yes/no), J-code billed (yes/no), quantity billed vs. administered, estimated lost revenue. The most common charge capture failure in primary care and urgent care settings — and the easiest to catch with a weekly 10-minute reconciliation.
+
+Tab 4
+
+Monthly Revenue Leakage Dashboard
+
+Auto-aggregating summary: total encounters audited, total missed charges found, total estimated lost revenue, breakdown by failure type (superbill error, narrative-to-code gap, J-code miss, lab miss, MA procedure miss), breakdown by provider, and recovery rate (% of missed charges recovered within filing window). Trend line over 6 months shows whether charge capture is improving or deteriorating.
+
+Free Charge Capture Audit Spreadsheet
+
+Download the 4-tab spreadsheet. First audit takes 2-4 hours. Subsequent months: 60-90 minutes. Most practices recover $5K-$15K in missed charges on first pass — ROI of $2,000-$5,000 per hour invested. $0.
+
+Get the free spreadsheet →
+
+How to make charge capture auditing stick (beyond the first month)
+
+The first audit always finds money. The challenge is making it a recurring process — not a one-time cleanup that fades after month one. Here's the system that works:
+
+Assign ownership.
+
+One person on the billing team owns the monthly charge capture audit. It's not an "extra" task — it's a recurring calendar block (first Wednesday of every month, 8-11 AM). The owner reports findings directly to the practice manager or physician-owner, not to another biller.
+
+Publish provider-level results (anonymized internally).
+
+Most providers genuinely don't know they're missing charges. Showing Dr. A that they missed 12 injection J-codes last month — costing $900 in unbilled revenue — changes behavior immediately. No shaming. Just data.
+
+Set a recovery target.
+
+Track charge capture rate: total billed revenue / (total billed revenue + missed charge revenue). Target 97%+ within 3 months. If the rate drops below 95%, run the audit mid-month instead of waiting.
+
+Tie it to the monthly financial close.
+
+The charge capture audit report goes out alongside the monthly financial statements. Practice owners who see "Missed Charges: $8,200" on the same page as revenue and expenses treat it with the same seriousness as a denied claim. It becomes a real line item, not an academic exercise.
+
+Rotate the spot-check sample across providers and visit types.
+
+Don't audit the same 10% of encounters every month. Rotate: this month focus on Dr. A's procedure visits; next month focus on Dr. B's new patient visits. Over a quarter, every provider's full encounter mix gets covered.
+
+Frequently asked questions
+
+How much revenue does a medical practice lose to missed charges?
+
+Medical practices lose 5-15% of annual revenue to charge capture failures — services performed and documented but never coded or billed. For a practice with $500,000 in monthly billings, that's $25,000-$75,000 per month in invisible revenue loss. Unlike claim denials (which generate rejection letters and are visible), charge capture failures produce nothing — no claim, no denial, no AR entry. The revenue vanishes between the exam room and the billing system. A monthly charge capture audit comparing scheduled encounters against billed charges catches 80-95% of these missed charges.
+
+What's the difference between charge capture failure and coding errors?
+
+Coding errors produce denials — the claim is submitted, the payer rejects it, and you get a letter (CO-16, CO-22, etc.). Denials are visible, fixable, and trackable. Charge capture failures produce nothing — a service was performed, but no charge was ever created, so no claim was ever submitted, so no denial ever arrives. The practice never knows the money was lost. Common failure points: provider forgets to check superbill items during visit, service documented in EHR narrative but not coded, injection administration coded but drug product J-code missed, lab test ordered but specimen sent before charge entered, MA procedure never reviewed by provider for billing.
+
+Can I audit charge capture without buying software?
+
+Yes. A monthly charge capture audit requires only data your practice already has: the appointment schedule export, the charge/payment report from your billing system or clearinghouse, and a spreadsheet. Our free 4-tab charge capture audit spreadsheet handles the matching, flags anomalies, and generates the monthly dashboard. No new software, no integration, no IT involvement. The process takes 2-4 hours for the first audit and 60-90 minutes for subsequent months. Most practices recover $5,000-$15,000 in missed charges on the first audit alone.
+
+How long does it take for charge capture auditing to pay for itself?
+
+Immediately. The first audit typically recovers $5,000-$15,000 in missed charges — for an investment of 2-4 hours. That's an ROI of $2,000-$5,000 per hour. Even if the first audit recovers only $2,000 (a low-end result for a 1-provider practice), that's still $500-$1,000 per hour invested. By month 3, when audits take 60-90 minutes, the ongoing ROI improves further. And this doesn't count the structural improvements: once providers see their own missed-charge data, self-correction eliminates 50-70% of the failures before the next audit even runs.
+
+Related reading
+
+If you found this useful, you'll want these too:
+
+$1,800 a Month in Denied Claims Rework Is Hiding in Your Billing Inbox — Here's the Front-Desk Fix
+
+Your Denial Appeal 'Process' Is a Sticky Note on a Monitor and a Voicemail Nobody Returned — Free Medical Claims Denial Appeal & Tracking Spreadsheet
+
+You Signed That Payer Contract in 2019 and Haven't Looked at the Rates Since. Here's a Free Comparison Spreadsheet to Find Out What You're Leaving on the Table.
+
+
+URL: https://www.jobsdonelabs.ai/blog/medical-charge-capture-revenue-leakage-audit-spreadsheet-free/
 
 ---
 
@@ -25203,6 +25466,8 @@ Medical Records Requests Are Eating 8 Hours of Your Office Manager's Week — He
 Stop Losing Hours to Insurance Verification | Jobs Done Labs
 
 $1,800/Month in Denied Claims Rework — The Front-Desk Prevention Fix
+
+Losing Money to Missed Charges? How to Audit Charge Capture and Stop Revenue Leakage (Free Spreadsheet)
 
 
 URL: https://www.jobsdonelabs.ai/blog/medical-claims-denial-appeal-tracking-spreadsheet-free/
@@ -32268,6 +32533,8 @@ Medical Claims Denial Appeal Tracking Spreadsheet
 Patient Referral Loop-Closure Tracking System
 
 Stop Manual Data Entry Between Systems
+
+Losing Money to Missed Charges? How to Audit Charge Capture and Stop Revenue Leakage (Free Spreadsheet)
 
 
 URL: https://www.jobsdonelabs.ai/blog/payer-contract-rate-comparison-spreadsheet-medical-practice-free/
