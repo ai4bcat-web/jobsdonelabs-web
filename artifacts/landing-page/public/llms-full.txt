@@ -2802,6 +2802,8 @@ Related reading
 
 If you found this useful, you'll want these too:
 
+Losing Clients Before You Even Talk to Them? The Free Law Firm Intake System That Responds in 5 Minutes
+
 Stop Reconstructing Your Timesheet From Memory — Free Time Entry Compliance System
 
 Stop Scope Creep Before the Project Starts — Free Prevention Playbook for Consultants
@@ -48231,15 +48233,15 @@ URL: https://www.jobsdonelabs.ai/blog/trucking-driver-retention-turnover-tracker
 
 ---
 
-# Stop Losing $8,000/Year to Driver Settlement Errors
+# Driver Pay Disputes? Free Settlement Reconciliation
 
 Logistics & Trucking
 
-Stop Losing $8,000/Year to Settlement Errors: A Free Driver Pay Reconciliation Template for Small Fleets
+Drivers Disputing Their Pay Every Friday? A Settlement Reconciliation System That Ends the Arguments (Free Spreadsheet)
 
 Ryne Bandolik
 
-· Jobs Done Labs · August 16, 2026
+· Jobs Done Labs · Updated December 18, 2026
 
 Key takeaways
 
@@ -48348,6 +48350,34 @@ Resolution notes:
 a final column where the office records what the discrepancy was and how it was settled. Over a quarter, this column becomes your list of systemic fixes.
 
 The $25/5% tolerance matters more than it looks. If you investigate every 3-mile difference, you'll spend Friday chasing noise and the system dies of exhaustion. The tolerance keeps the routine survivable while catching every discrepancy with real money attached.
+
+The 3-Step Dispute-Resolution Workflow: End Arguments in 5 Minutes
+
+When a row flags on the reconciliation sheet and a driver calls, follow this 3-step process. The goal isn't to be right — it's to resolve the dispute with data so the driver trusts the number on the settlement.
+
+Step 1: Present the line-item breakdown
+
+Pull the driver's trip log, the rate confirmation, and the ELD miles report — the three sources of truth.
+
+Walk the driver through each load on the settlement: "Load 4521: 480 loaded miles at $2.10 = $1,008. Does that match what you recorded?"
+
+Most disputes resolve here because the driver sees the office isn't guessing — they're working from the same data the driver submitted.
+
+Step 2: Resolve the specific variance
+
+If the driver says "I ran 520 miles on that load, not 480," pull the ELD report. If the ELD confirms 520, adjust the settlement immediately — the same day.
+
+If the ELD confirms 480, show it to the driver. Small differences happen. But if this is the third time the same driver is padding miles by 40, it's a conversation, not a dispute.
+
+The key: every resolved variance gets documented in the "resolution notes" column. Over a quarter, these notes reveal the systemic fixes (e.g., "deadhead never in the rate con" → fix the quoting process).
+
+Step 3: Log it so it doesn't recur
+
+If the root cause was a process gap (deadhead not quoted, detention form missing, rate mismatch), fix the process — don't just close the dispute.
+
+Add the fix to a quarterly review: "Three detention disputes this quarter because drivers didn't submit the form → put detention on the trip log itself."
+
+When drivers see the same issue never happens twice, trust compounds. Settlement disputes drop to near-zero within 2-3 quarters.
 
 The 6 Most Common Discrepancy Sources (and the Fix for Each)
 
@@ -48482,6 +48512,18 @@ Handle it the same week, in a structured conversation, not over text at 10pm. Th
 What's the $30K recovery guarantee Jobs Done Labs offers?
 
 Jobs Done Labs builds the automated version of these money-recovery workflows — settlement reconciliation, detention capture, fuel card audits, and freight bill audits — and backs them with a $30K-in-90-days guarantee: if documented recovery (pay errors, overcharges, and leakage combined) doesn't reach $30,000 within 90 days, you pay nothing. The free spreadsheet and Friday Close process in this guide are the manual version of the same system — start there, and when the fleet grows past what a spreadsheet can handle, the guarantee covers the automated build.
+
+How long does it take to build an automated settlement reconciliation system?
+
+A client-owned automated settlement reconciliation system — pulling ELD miles, matching rate confirmations, and flagging discrepancies before payroll runs — typically takes 4-6 weeks from discovery to go-live. The timeline includes: week 1 (process audit and data-source mapping), weeks 2-3 (build and integrate the reconciliation engine with your ELD and factoring/payroll systems), week 4 (test against live settlement data and tune the flag rules), weeks 5-6 (train your back-office team on the Friday Close dashboard). The free spreadsheet in this guide gets you started this week while the automated build is scoped.
+
+How much does automated settlement reconciliation cost for a small fleet?
+
+Jobs Done Labs builds settlement reconciliation as a client-owned automation — not a per-truck SaaS subscription. For a small fleet (5-20 trucks), a full reconciliation build (ELD integration, rate-confirmation matching, auto-flag rules, Friday Close dashboard) typically ranges from $8,000 to $18,000 one-time, depending on the number of data sources and complexity of your pay structure. There is no recurring per-seat or per-truck fee — you own the system. Compare: a TMS settlement module at $200/month = $2,400/year indefinitely, with no guarantee it catches everything. Our $30K-in-90-days guarantee means the build pays for itself through recovered pay errors, overcharges, and leakage.
+
+Which industries does Jobs Done Labs build settlement reconciliation for?
+
+While this guide focuses on trucking and logistics (our deepest expertise — we've built settlement reconciliation, detention capture, fuel card audits, and freight bill audits for fleets from 3 to 50+ trucks), the same reconciliation methodology applies to any industry with complex pay calculations: construction (subcontractor pay applications and change orders), field services (per-job pay with travel and materials), manufacturing (piece-rate and shift-differential pay), and healthcare (RVU-based provider compensation). The core pattern — pull structured data from source systems, match against pay calculations, flag variances — works across industries. If your business pays people by anything more complex than a fixed salary, the reconciliation system in this guide applies.
 
 Related posts
 
