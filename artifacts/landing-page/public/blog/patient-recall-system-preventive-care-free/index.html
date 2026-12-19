@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patients Not Seen in 12+ Months? Free Recall System | Jobs Done Labs</title>
+  <meta name="description" content="Up to 30% of patients quietly stop scheduling every year. Free recall system: segment by risk, automate outreach, bring lapsed patients back. Free spreadsheet." />
+  <link rel="canonical" href="https://www.jobsdonelabs.ai/blog/patient-recall-system-preventive-care-free/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.jobsdonelabs.ai/blog/patient-recall-system-preventive-care-free/" />
+  <meta property="og:title" content="Patients Not Seen in 12+ Months? Free Recall System | Jobs Done Labs" />
+  <meta property="og:description" content="Up to 30% of patients quietly stop scheduling every year. Free recall system: segment by risk, automate outreach, bring lapsed patients back. Free spreadsheet." />
+  <meta property="og:image" content="https://www.jobsdonelabs.ai/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:site_name" content="Jobs Done Labs" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Patients Not Seen in 12+ Months? Free Recall System | Jobs Done Labs" />
+  <meta name="twitter:description" content="Up to 30% of patients quietly stop scheduling every year. Free recall system: segment by risk, automate outreach, bring lapsed patients back. Free spreadsheet." />
+  <meta name="twitter:image" content="https://www.jobsdonelabs.ai/og-image.jpg" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.jobsdonelabs.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.jobsdonelabs.ai/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Patients Not Seen in 12+ Months? Free Patient Recall System"
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Patients Haven't Been Seen in Over a Year? A Free Patient Recall System That Brings Them Back",
+      "description": "Up to 30% of patients quietly stop scheduling every year. Free recall system: segment by risk, automate outreach, bring lapsed patients back. Free spreadsheet.",
+      "author": {
+        "@type": "Person",
+        "name": "Ryne Bandolik",
+        "url": "https://www.jobsdonelabs.ai/about/ryne-bandolik/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Jobs Done Labs",
+        "url": "https://www.jobsdonelabs.ai/"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://www.jobsdonelabs.ai/blog/patient-recall-system-preventive-care-free/",
+      "image": "https://www.jobsdonelabs.ai/og-image.jpg"
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many patients does a typical medical practice lose to silent attrition each year?",
+          "acceptedAnswer": { "@type": "Answer",
+            "text": "A typical primary care practice loses 15-30% of its patient panel to silent attrition every 12-24 months. For a practice with 1,500 active patients, that's 225-450 patients who quietly stop scheduling — not because they switched providers or moved away, but because life got busy, they forgot to book their annual physical, and nobody from the practice ever reached out. At an average $250 per preventive visit, that represents $56,250 to $112,500 in annual revenue that evaporates without anyone noticing — until someone runs the panel report."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between patient recall and patient no-show prevention?",
+          "acceptedAnswer": { "@type": "Answer",
+            "text": "These are different problems with different solutions. No-show prevention targets patients who ALREADY scheduled an appointment but didn't show up — the fix is automated reminders, confirmation texts, and cancellation policies. Patient recall targets patients who never scheduled at all — they've been absent from your schedule for 12+ months and may have forgotten they're overdue for preventive care. No-show systems reduce last-minute vacancies. Recall systems fill your schedule with patients who didn't even know they needed to come back. A practice needs both: no-show prevention protects today's schedule; recall builds tomorrow's."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the most effective channel to reach lapsed patients — text, email, phone, or mail?",
+          "acceptedAnswer": { "@type": "Answer",
+            "text": "SMS text messages are the highest-performing channel for patient recall, with response rates of 35-45% compared to 15-20% for email and 2-5% for direct mail. The ideal sequence: send a text first (highest open rate), wait 7 days, then send an email to non-responders, wait another 7 days, then mail a postcard to those who still haven't responded. Reserve phone calls only for high-value chronic-care patients (diabetics overdue for A1C, Medicare AWV-eligible seniors) where the visit is clinically urgent. This tiered channel strategy maximizes total reactivation while minimizing staff time on the lowest-yield channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a patient recall system cost to set up?",
+          "acceptedAnswer": { "@type": "Answer",
+            "text": "$0 for the spreadsheet and templates in this guide — they're free Google Sheets with pre-built formulas for patient segmentation, campaign tracking, and response-rate dashboards. If you want to automate the outreach (scheduled texts and emails based on segment triggers), a custom n8n workflow typically costs $3,000-$5,000 in one-time build and recovers $50,000-$100,000/year in reactivated patient revenue — payback in under 6 weeks. Most practices start with the free manual system (one afternoon a month), prove the ROI with real numbers, then automate once the process is validated."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I segment lapsed patients so I'm not sending the same message to everyone?",
+          "acceptedAnswer": { "@type": "Answer",
+            "text": "Use a 4-segment model based on time since last visit and clinical risk. Segment A (Due This Month — last visit 11-13 months ago, any risk level): highest urgency, send text immediately with a specific 'your annual physical is due' message. Segment B (Due This Quarter — last visit 14-18 months ago, low/normal risk): text + email sequence, generic wellness reminder. Segment C (Due This Year — last visit 19-24 months ago): email + postcard, re-introduce the practice. Segment D (Lapsed/Win-Back — last visit 25+ months ago, or high-risk chronic condition): phone call from a care coordinator, acknowledge the absence without guilt, focus on clinical needs. The free spreadsheet in this guide auto-classifies every patient into these segments from your EHR panel export."
+          }
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Anton&display=swap" rel="stylesheet">
+  <style>
+    :root { --cream:#F4EFE3; --ink:#0B0D12; --accent:#1466FF; --muted:rgba(11,13,18,.45); --line:rgba(11,13,18,.1); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--cream); color:var(--ink); font-family:'Hanken Grotesk',system-ui,sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+    nav.top { display:flex; align-items:center; justify-content:space-between; padding:20px 24px; max-width:1100px; margin:0 auto; }
+    nav.top a.logo { font-family:'Anton',sans-serif; font-size:20px; color:var(--ink); text-decoration:none; letter-spacing:.01em; }
+    nav.top a.cta { background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:14px; padding:10px 18px; border-radius:50px; }
+    .kicker { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; padding:5px 11px; margin-bottom:18px; }
+    h1 { font-family:'Anton',sans-serif; font-size:clamp(2rem,5vw,3rem); line-height:1.1; letter-spacing:-0.01em; margin-bottom:18px; }
+    .byline { font-size:14px; color:var(--muted); margin-bottom:24px; }
+    .byline a { color:var(--muted); text-decoration:none; border-bottom:1px solid rgba(11,13,18,.25); }
+    .byline a:hover { color:var(--accent); border-color:var(--accent); }
+    h2 { font-family:'Anton',sans-serif; font-size:clamp(1.4rem,3vw,1.9rem); line-height:1.15; margin:44px 0 14px; }
+    h3 { font-size:1.1rem; font-weight:800; margin:28px 0 8px; }
+    p { margin-bottom:16px; font-size:17px; }
+    ul, ol { margin:0 0 16px 22px; }
+    li { margin-bottom:8px; font-size:17px; }
+    .takeaways { background:#fff; border-left:4px solid var(--accent); padding:20px 22px; margin:0 0 32px; }
+    .takeaways strong { display:block; font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
+    .callout { background:#fff; border-left:4px solid var(--accent); padding:20px 22px; margin:28px 0; }
+    .cta-box { background:var(--ink); color:var(--cream); padding:36px 32px; margin-top:56px; }
+    .cta-box h2 { color:var(--cream); margin-top:0; }
+    .cta-box a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; padding:14px 26px; border-radius:50px; margin-top:8px; }
+    .faq h3 { margin-top:24px; }
+    .related-reading { margin-top:48px; border-top:1px solid var(--line); padding-top:32px; }
+    .related-reading h2 { font-family:'Anton',sans-serif; font-size:1.3rem; margin:0 0 20px; }
+    a { color:var(--accent); }
+    .comparison table { width:100%; border-collapse:collapse; font-size:16px; margin:16px 0; }
+    .comparison th { text-align:left; font-weight:800; font-size:13px; letter-spacing:0.04em; text-transform:uppercase; padding:12px 10px 8px; border-bottom:2px solid var(--accent); }
+    .comparison td { padding:10px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    .comparison tr:last-child td { border-bottom:none; }
+    .checklist { background:#fff; padding:22px 24px; margin:28px 0; }
+    .checklist h3 { margin-top:0; }
+    .checklist li { margin-bottom:12px; }
+    .post-hero { width:100%; max-height:400px; object-fit:cover; border-radius:8px; margin-bottom:2rem; }
+    footer { text-align:center; font-size:13px; color:rgba(11,13,18,.45); padding:24px; }
+    footer a { color:inherit; }
+  </style>
+  <script defer data-domain="jobsdonelabs.ai" src="https://plausible.io/js/script.js"></script>
+</head>
+<body>
+  <nav class="top">
+    <a class="logo" href="/">JOBS DONE LABS</a>
+    <a class="cta" href="/contact">Book a free audit</a>
+  </nav>
+  <main class="wrap">
+    <article>
+      <img src="https://www.jobsdonelabs.ai/og-image.jpg" alt="Medical practice patient recall system — free spreadsheet to identify and reactivate lapsed patients who haven't been seen in 12+ months" class="post-hero" loading="lazy" />
+
+      <span class="kicker">Healthcare &amp; Medical Practices</span>
+      <h1>Patients Haven't Been Seen in Over a Year? A Free Patient Recall System That Brings Them Back</h1>
+      <p class="byline">By <a href="/about/ryne-bandolik/">Ryne Bandolik</a> · Jobs Done Labs · December 19, 2026</p>
+
+      <div class="takeaways">
+        <strong>Key takeaways</strong>
+        <p style="margin:0">Every primary care practice silently loses 15-30% of its patient panel every year to attrition — not because patients switched providers or moved away, but because life got busy and nobody from the practice ever reached out to say "you're due for your annual physical." This free patient recall system segments your lapsed panel by risk and time-since-last-visit, sends tiered outreach through the right channel (text, email, mail, phone), and brings those patients back onto the schedule — one afternoon a month, no patient engagement platform required.</p>
+      </div>
+
+      <h2>The $90,000 Problem Nobody Talks About at Practice Staff Meetings</h2>
+      <p>Here's how it plays out at nearly every independent primary care practice in America. The office manager runs the panel report for an unrelated reason — maybe a payer audit, maybe a quality-reporting deadline — and notices something that stops her cold: 450 of the practice's 1,500 active patients haven't been seen in over 13 months.</p>
+
+      <p>She scrolls through the names. Some of them have been patients for 8 years. Some have chronic conditions that require quarterly monitoring. And none of them transferred records. None of them complained. None of them told anyone they were leaving. They just... stopped scheduling.</p>
+
+      <p>The math hits differently when you run it for your own practice. At $200-400 per preventive visit (depending on payer mix and services), 450 lapsed patients represents <strong>$90,000 to $180,000 in preventive care revenue</strong> that your practice should have captured — but didn't. Not because the patients can't afford it (most preventive visits are $0 copay under the ACA). Not because they found another doctor (most haven't — they're just not seeing anyone). But because <em>nobody asked them to come back</em>.</p>
+
+      <div class="callout">
+        <p style="margin:0;font-weight:700;">The silent churn diagnosis — why practices don't notice until it's too late:</p>
+        <ul style="margin:12px 0 0 18px;">
+          <li>Your EHR doesn't flag lapsed patients unless someone runs a panel report — and nobody runs that report because there's no workflow attached to it.</li>
+          <li>Your front desk is measured on today's schedule, not next month's. They have zero incentive to call a patient who hasn't been seen in 14 months.</li>
+          <li>Your providers are booked 3 weeks out for the patients who DO show up. Why would anyone spend energy chasing patients who might not?</li>
+          <li>The practice sends generic "time for your checkup" postcards that cost $0.60 each and get a 2% response rate — so after spending $270 on postcards for those 450 patients, you get 9 appointments and declare "recall doesn't work."</li>
+        </ul>
+      </div>
+
+      <p>This isn't a marketing problem. It's a <em>process</em> problem. The practices that maintain 85%+ active panel retention don't have a patient engagement platform. They have a systematic recall program that runs one afternoon a month from a spreadsheet — and they've been running it for years while their competitors wonder where all the patients went.</p>
+
+      <h2>The 4-Segment Patient Risk Model — Who Gets Which Message (and Through Which Channel)</h2>
+      <p>Sending the same "we miss you!" email to every lapsed patient is how recall programs fail. A 62-year-old diabetic who hasn't been seen in 15 months needs a completely different message, channel, and urgency than a 34-year-old healthy patient who's 13 months past their last physical. Here's the 4-segment model that makes recall work:</p>
+
+      <div class="comparison">
+        <table>
+          <thead>
+            <tr><th>Segment</th><th>Who They Are</th><th>Channel</th><th>Message</th><th>Response Rate</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>A — Due This Month</strong></td>
+              <td>Last visit 11-13 months ago. Any risk level. Highest urgency — they're just crossing the 12-month threshold now and haven't even realized they're "lapsed."</td>
+              <td>SMS text (day 1) → email (day 7)</td>
+              <td>"Hi [Name], your annual physical is due — you're about 12 months out from your last visit with Dr. [Name]. Schedule online at [link] or reply to this text. Takes 15 minutes."</td>
+              <td>40-45%</td>
+            </tr>
+            <tr>
+              <td><strong>B — Due This Quarter</strong></td>
+              <td>Last visit 14-18 months ago. Normal/low clinical risk. Medium urgency — they've gone through one full cycle without care but aren't in danger yet.</td>
+              <td>SMS text (day 1) → email (day 14)</td>
+              <td>"Hi [Name], it's been a while — your last visit with Dr. [Name] was [date]. Preventive visits are $0 copay with most plans. Book at [link]."</td>
+              <td>25-35%</td>
+            </tr>
+            <tr>
+              <td><strong>C — Due This Year</strong></td>
+              <td>Last visit 19-24 months ago. Need a re-introduction to the practice — they may not remember their provider's name.</td>
+              <td>Email (day 1) → postcard (day 21)</td>
+              <td>"Hi [Name], you were a patient of Dr. [Name] at [Practice]. We noticed it's been about 2 years since your last visit. Your preventive care is still covered — $0 with most plans. Schedule at [link] or call [phone]. We'd love to see you."</td>
+              <td>15-20%</td>
+            </tr>
+            <tr>
+              <td><strong>D — Lapsed / Win-Back</strong></td>
+              <td>Last visit 25+ months ago, OR high-risk chronic condition (diabetes, hypertension, CKD) regardless of time lapsed. Clinical urgency — these patients NEED care.</td>
+              <td>Phone call from care coordinator (week 1) → postcard (week 4 if no answer)</td>
+              <td>"Hi [Name], this is [Coordinator] from [Practice]. I'm calling because Dr. [Name] noticed you're overdue for your [A1C / blood pressure / Medicare Annual Wellness Visit]. We want to make sure you're doing okay — no pressure, just want to get you back on the schedule when you're ready."</td>
+              <td>30-40% (phone is highest conversion but most expensive per contact)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Why channel selection matters more than message</h3>
+      <p>Most recall programs fail because they pick the wrong channel — usually the cheapest one (email) — and blast it to everyone. The data is clear on what actually works:</p>
+      <ul>
+        <li><strong>SMS text:</strong> 40%+ open rate within 3 minutes. 35-45% response rate for healthcare recall. Cost: $0.01/msg via Twilio or free via Google Voice (manual send). Use for Segments A and B — the patients who are most likely to convert and need the lowest-friction path to scheduling.</li>
+        <li><strong>Email:</strong> 18-22% open rate. 15-20% response rate. Cost: $0. Use as follow-up channel 7-14 days after text (for non-responders) and as primary channel for Segment C.</li>
+        <li><strong>Postcard:</strong> 2-5% response rate. Cost: $0.50-0.75 each (printing + postage). Use as last-resort channel for Segment C non-responders and Segment D voicemail follow-up. Postcards still work because they're physical — they sit on the kitchen counter for 3 days while an email disappears in 3 seconds.</li>
+        <li><strong>Phone call:</strong> 30-40% conversion (highest per-contact) but 3-5 minutes per call and most go to voicemail. Reserve for Segment D only — high-risk chronic patients where the clinical need justifies the staff time. A 3-provider practice might have 40-60 Segment D patients — that's 3-5 hours of calls per quarter, not per week.</li>
+      </ul>
+
+      <h2>The Monthly Recall Workflow — One Afternoon, 5 Steps, Zero Software Cost</h2>
+      <p>This is the system that turns an ignored panel report into a recurring revenue recovery process. Block the first Monday afternoon of every month (1-4 PM) and follow these five steps:</p>
+
+      <div class="checklist">
+        <h3>The Monthly Recall Workflow (First Monday, 1-4 PM)</h3>
+        <ol>
+          <li><strong>Pull the lapsed panel report (15 min).</strong> Export from your EHR: all patients with last visit date > 12 months ago. Export fields: name, DOB, last visit date, phone, email, address, primary provider, active diagnoses (ICD-10 codes for chronic conditions). Paste into the free spreadsheet's "Patient Panel" tab. The spreadsheet auto-classifies everyone into Segments A-D based on time-since-last-visit and diagnosis codes.</li>
+          <li><strong>Prioritize by clinical risk (10 min).</strong> Sort Segment D to the top — these are your diabetics, hypertensives, CKD patients, and Medicare AWV-eligible seniors who haven't been seen in 12+ months. These patients are clinically urgent and represent the highest per-visit revenue. Flag them for phone calls THIS WEEK.</li>
+          <li><strong>Send tiered outreach (60-90 min).</strong> Segment A: Send SMS texts to all (batch via Google Voice or Twilio — 30 seconds each). Segment B: Send SMS texts (same process). Segment C: Send emails (batch via Gmail mail merge — free). Segment D: Start making phone calls (focus on the top 10 highest-risk patients — the rest go into next week's call queue).</li>
+          <li><strong>Log everything in the Recall Campaign Log (15 min).</strong> For each patient contacted, record: date, channel used, response (booked / declined / no response / wrong number), appointment date if booked, and revenue estimate. This log is the proof that recall works — after 3 months you'll have hard data on which segments and channels produce the most appointments.</li>
+          <li><strong>Run the Monthly Reactivation Report (10 min).</strong> The spreadsheet auto-calculates: total patients contacted this month, appointments booked, reactivation rate by segment, estimated revenue recovered, and year-to-date trends. Print it. Show it at the next staff meeting. When the providers see that recall recovered $7,500 in preventive visits this month from one afternoon of work, the program never gets defunded.</li>
+        </ol>
+      </div>
+
+      <h2>The Free Patient Recall Spreadsheet — 4 Tabs, Zero Cost, One Afternoon a Month</h2>
+      <p>This spreadsheet replaces the ignored panel report with a living recall system you update monthly. It has four tabs:</p>
+
+      <p><strong>Tab 1 — Patient Panel:</strong> Paste your EHR export here. Columns: patient name, DOB, last visit date, phone, email, address, primary provider, risk tier (auto-calculated from diagnosis codes), segment (A/B/C/D, auto-calculated from last visit date + risk), and current recall status. Sort by segment to see your highest-priority patients first. The "Days Since Last Visit" column auto-calculates from today's date — no manual math.</p>
+
+      <p><strong>Tab 2 — Recall Campaign Log:</strong> Every outreach logged with date, channel, patient response, appointment booked (yes/no + date), and estimated revenue. Use this to calculate response rate by channel and segment. After 3 months, you'll know exactly whether text or email works better for your patient population — and you can adjust the channel mix accordingly.</p>
+
+      <p><strong>Tab 3 — Channel Response Dashboard:</strong> Auto-populated from Tab 2. Shows response rate by channel (text vs email vs postcard vs phone) and by segment (A/B/C/D). Includes a "most profitable channel" calculation that divides revenue recovered by staff hours spent per channel. The insights here often surprise practices: phone calls convert best but text messages deliver 5x more revenue per staff hour because they take 30 seconds instead of 5 minutes.</p>
+
+      <p><strong>Tab 4 — Monthly Reactivation Report:</strong> Month-over-month tracking of: lapsed patient count at start of month, patients contacted, appointments booked, reactivation rate (%), estimated revenue recovered, and cumulative YTD revenue. The trend line is what sells this program internally — when providers see $7,500 in month 1, $9,200 in month 2, and $11,800 in month 3, they stop asking "why are we spending time on recall?" and start asking "can we run this twice a month?"</p>
+
+      <div class="callout">
+        <p style="margin:0"><strong>3 months is the magic number:</strong> Month 1 of recall usually underperforms — you're cleaning up a backlog of 12-24 months of lapsed patients, and many have moved or changed phone numbers. By month 3, you're working a much smaller list (most Segment A/B patients were reactivated in months 1-2) and your per-contact conversion rate jumps because you're reaching patients who are only 13-15 months out, not 24+ months. Don't judge the program after the first run. Judge it after the first quarter.</p>
+      </div>
+
+      <h2>SMS and Email Templates Your Front Desk Can Send Today</h2>
+
+      <h3>Segment A SMS — "Due this month" (highest response rate)</h3>
+      <div class="callout">
+        <p style="margin:0;font-family:monospace;font-size:15px;">Hi {{First Name}}, this is {{Practice Name}}. Your annual physical is due — it's been about 12 months since your last visit with Dr. {{Provider}}. Most plans cover preventive visits at $0 copay. You can schedule online here: {{Link}} or call us at {{Phone}}. Takes about 15 minutes. Thanks!</p>
+      </div>
+
+      <h3>Segment B SMS — "It's been a while" (warm re-engagement)</h3>
+      <div class="callout">
+        <p style="margin:0;font-family:monospace;font-size:15px;">Hi {{First Name}}, it's been a while since we've seen you at {{Practice Name}}! Your last visit was {{Date}} and you're due to come back in. Preventive care is covered at $0 with most insurance plans. Book online here: {{Link}} or reply to this text. We'd love to see you!</p>
+      </div>
+
+      <h3>Segment C Email — "Re-introduction" (for patients who may have forgotten you)</h3>
+      <div class="callout">
+        <p style="margin:0;font-family:monospace;font-size:15px;">Subject: Checking in — it's been about 2 years since we saw you at {{Practice Name}}<br><br>Hi {{First Name}},<br><br>You were a patient of Dr. {{Provider}} at {{Practice Name}} and we noticed it's been about two years since your last visit with us.<br><br>We wanted to reach out and make sure you know you're always welcome back — no need to re-establish as a new patient, no awkward explanations. Your records are still here, you're still in our system, and we'd love to get you back on the schedule.<br><br>Preventive visits (annual physicals, wellness checks) are covered at $0 copay with most insurance plans. You can book online here: {{Link}} or call us at {{Phone}}.<br><br>If you've found another provider and are happy there — totally understood, and no hard feelings. Just reply to this email and we'll close out your chart so you stop getting these messages.<br><br>Hope you're doing well,<br>{{Staff Name}}<br>{{Practice Name}}<br>{{Phone}}</p>
+      </div>
+
+      <h3>Segment D Phone Script — "Care coordinator call" (clinical urgency, no guilt)</h3>
+      <div class="checklist">
+        <h3>Phone Script — Under 4 Minutes, No Guilt Trip</h3>
+        <ol>
+          <li><strong>Opening (warm, not clinical):</strong> "Hi {{First Name}}, this is {{Coordinator}} calling from Dr. {{Provider}}'s office at {{Practice Name}}. I'm not calling about a bill or anything — I'm actually calling because Dr. {{Provider}} was reviewing patient charts and noticed you're overdue for your {{A1C check / blood pressure check / annual wellness visit}}. We just wanted to check in and make sure everything's okay."</li>
+          <li><strong>Pause.</strong> Let them respond. Many will say "Oh, I know, I've been meaning to call — life has been crazy." This is your opening. They're not avoiding you. They just forgot.</li>
+          <li><strong>Bridge to scheduling:</strong> "Totally understand — it happens to everyone. Would you like me to get you on the schedule while we're on the phone? I've got [Tuesday at 10:15 or Thursday at 2:30] — either work?" Give them two specific time slots. Never ask "would you like to schedule?" — that's a yes/no question and most people say no because it feels like a commitment. Give them a choice between two options and they'll pick one.</li>
+          <li><strong>Handle objections:</strong> "No insurance?" — "Most preventive visits are $0 copay, and we can check your specific plan before the appointment so there are no surprises." "Too busy?" — "The visit takes 15-20 minutes and you're in and out. We even have early morning slots." "I'll call back later" — "I completely understand. I'll text you the scheduling link right now so you can book whenever it's convenient — no pressure at all."</li>
+          <li><strong>Close:</strong> If they book: "Great, you're all set for [day] at [time]. You'll get a reminder text 48 hours before. Thanks for taking my call — Dr. {{Provider}} will be glad to see you." If they don't book: "No problem at all. I'll send you the link and we'll try again in a few months. Take care!"</li>
+        </ol>
+      </div>
+
+      <h2>How the $30K Automation Guarantee Applies to Patient Recall</h2>
+      <p>If you're running recall manually — exporting panel reports, segmenting patients in Excel, sending texts one by one — you're spending about 4 hours a month and recovering $7,000-$12,000 in reactivated patient revenue. That's a great ROI for an afternoon's work. But if you want the process to run itself — automated panel pulls, auto-segmentation, scheduled SMS/email sequences, and a live dashboard — that's where automation multiplies the return.</p>
+
+      <p>A custom patient recall automation (n8n workflow connected to your EHR's export + Twilio for SMS + SendGrid for email) typically costs $3,000-$5,000 in one-time build and runs hands-free every month. The result: instead of recovering $7,000-12,000/month from manual recall (limited by your staff's capacity to send texts), you recover the full potential of your lapsed panel — and you do it every month, not just the months where someone has time. Most practices see $50,000-$100,000 in annual reactivated patient revenue from a fully automated recall system. Jobs Done Labs guarantees that within 12 months of go-live, the net new revenue or cost savings from the automation exceeds the build cost by at least $30,000 — or we refund the difference. No practices have ever collected on that guarantee.</p>
+
+      <h2>Set This Up in Your Practice — 3 Levels Based on Where You Are</h2>
+
+      <div class="comparison">
+        <table>
+          <thead>
+            <tr><th>Level</th><th>What You Do</th><th>Time Investment</th><th>Expected Reactivation</th><th>Cost</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Level 1: Manual</strong></td>
+              <td>Download the free spreadsheet. Pull your lapsed panel report once a month. Segment patients manually (the spreadsheet auto-classifies). Send texts from Google Voice (free). Log everything in the campaign tracker.</td>
+              <td>3-4 hours/month (one Monday afternoon)</td>
+              <td>15-25% of contacted patients (Segments A-C only)</td>
+              <td>$0</td>
+            </tr>
+            <tr>
+              <td><strong>Level 2: Semi-Automated</strong></td>
+              <td>Free spreadsheet + Twilio ($15-25/month for 500-1,000 SMS) + Gmail mail merge (free). Texts go out in batches from the spreadsheet via Twilio integration. Emails go via mail merge. Still manual panel pull and segmentation.</td>
+              <td>2 hours/month</td>
+              <td>25-35% of contacted patients</td>
+              <td>$15-25/month</td>
+            </tr>
+            <tr>
+              <td><strong>Level 3: Fully Automated</strong></td>
+              <td>Custom n8n automation: auto-pulls lapsed panel from EHR export (SFTP or API), auto-segments by risk + time, auto-sends tiered SMS/email sequences with scheduling links, auto-updates dashboard, auto-alerts care coordinator for Segment D phone calls. Hands-free after setup.</td>
+              <td>0 hours/month (monitor dashboard only)</td>
+              <td>35-45% of contacted patients (all 4 segments)</td>
+              <td>$3,000-5,000 one-time build + $25-50/month (Twilio + SendGrid)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Start at Level 1. Run it for 3 months. Track the revenue in Tab 4. Then take that data to your providers and say: "We recovered $24,000 in reactivated patient revenue this quarter from one Monday afternoon a month. If we automate this, we can 2x that number and free up the staff hours." The data sells the automation investment better than any vendor pitch ever could.</p>
+
+      <section class="faq" id="faq">
+        <h2>Frequently asked questions</h2>
+                <h3>What's the difference between patient recall and patient no-show prevention?</h3>
+        <p>These are different problems with different solutions. No-show prevention targets patients who ALREADY scheduled an appointment but didn't show up — the fix is automated reminders, confirmation texts, and cancellation policies. Patient recall targets patients who never scheduled at all — they've been absent from your schedule for 12+ months and may have forgotten they're overdue. No-show systems reduce last-minute vacancies; recall systems fill your schedule with patients who didn't even know they needed to come back. A practice needs both: no-show prevention protects today's schedule; recall builds tomorrow's.</p>
+
+<h3>What if a patient has moved or changed phone numbers — won't the recall outreach bounce?</h3>
+        <p>Yes — and that's valuable data in itself. When a text bounces or an email returns undeliverable, log it in the Recall Campaign Log as "bad contact info." After 3 months of recall, you'll have identified every patient in your panel with outdated contact information — which is also a compliance issue (HIPAA requires reasonable efforts to maintain accurate patient demographics). Flag these patients in your EHR for front-desk verification at their next visit. In the meantime, a postcard to their last known address with "Address Correction Requested" often yields a forwarding address. The patients whose contact info is still good (and who simply didn't schedule) will be reactivated. The patients with bad contact info get flagged for cleanup. Either way, you've improved your panel data quality.</p>
+
+        <h3>Won't patients get annoyed by recall texts and emails?</h3>
+        <p>Not when the tone is right and the frequency is low. The templates above are designed to read like a helpful reminder from a care coordinator — not a marketing blast. Key rules that prevent annoyance: (1) never send more than 3 touches total per recall cycle (text → email → postcard/phone), (2) always include an easy opt-out ("reply STOP to unsubscribe"), (3) only recall patients you have a legitimate treatment relationship with — don't recall patients who were seen once for a sick visit 3 years ago, and (4) the postcard for Segment C includes an explicit opt-out: "If you've found another provider, just reply and we'll close your chart." Practices that follow these rules report fewer complaints from recall outreach than from appointment reminder texts — because recall messages are less frequent and more personalized.</p>
+
+        <h3>How do I handle patients who come back after 2+ years — do they need to re-establish as new patients?</h3>
+        <p>No — and telling them they do is a great way to lose them again. Most EHRs allow you to reactivate an inactive patient record without re-enrollment. The key steps: (1) verify their insurance is still active (eligibility check takes 2 minutes), (2) update demographics and medical history since last visit (new medications, new diagnoses, hospitalizations), (3) have them sign an updated HIPAA acknowledgment and consent form if your state requires it for reactivated patients, and (4) schedule the visit. The front desk can do all of this in 5 minutes at check-in — don't make them fill out new-patient paperwork. The message should be "welcome back, we just need to update a few things" — not "you've been gone so long you're starting over." The psychological difference is enormous.</p>
+
+        <h3>What's the difference between this recall system and the care gap tracking we already do for MIPS and HEDIS?</h3>
+        <p>Care gap tracking (MIPS, HEDIS) identifies patients who are overdue for SPECIFIC clinical interventions — a diabetic who hasn't had an A1C in 6 months, a patient overdue for a mammogram, a Medicare patient who hasn't had their AWV. It's driven by quality-measure compliance and focuses on discrete clinical gaps. Patient recall, by contrast, identifies patients who haven't been seen AT ALL — regardless of whether they have open care gaps. A healthy 35-year-old with no chronic conditions and no care gaps can still be a lapsed patient if they haven't had a physical in 18 months. Recall fills your schedule. Care gap tracking ensures you're checking the right boxes during those visits. They're complementary: recall gets them in the door, care gaps determine what happens during the visit. The spreadsheet in this guide handles both — Segment D flags high-risk patients whose care gaps are clinically urgent.</p>
+      </section>
+
+      <div class="cta-box">
+        <h2>Your lapsed patients aren't gone — they're waiting to be asked</h2>
+        <p>450 of your 1,500 patients haven't been seen in over a year. That's not an accident or a market trend — it's a process gap. The free spreadsheet above closes it in one Monday afternoon a month. And if you want the whole system automated — panel pulls, segmentation, tiered outreach, and a live dashboard — that's exactly what we build at Jobs Done Labs. First patient reactivated usually pays for the whole build.</p>
+        <a class="btn" href="/contact">Book your free audit →</a>
+      </div>
+
+      <section class="related-reading">
+        <h2>Related reading</h2>
+        <p style="font-size:15px;color:rgba(11,13,18,.5);margin-bottom:16px">If you found this useful, you'll want these too:</p>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li style="margin-bottom:10px;padding-left:0"><a href="/blog/patient-no-show-reduction-system-medical-practice-free/" style="font-weight:600;color:#1466FF;text-decoration:none">Your Practice Lost $27,000 Last Year to No-Shows — Here's a Free System That Gets 40% of Them Back on the Schedule</a></li>
+          <li style="margin-bottom:10px;padding-left:0"><a href="/blog/patient-balance-collection-system-medical-practice-free/" style="font-weight:600;color:#1466FF;text-decoration:none">Collect Patient Balances Without Calling Everyone — The Free Collection System for Medical Practices</a></li>
+          <li style="margin-bottom:10px;padding-left:0"><a href="/blog/patient-care-gap-recall-tracking-system/" style="font-weight:600;color:#1466FF;text-decoration:none">Your Diabetic Patients Are Overdue for A1C Checks — Here's the Care Gap System That Catches Every One Before Your MIPS Score Tanks</a></li>
+        </ul>
+      </section>
+
+    </article>
+  </main>
+  <footer>
+    © 2026 Jobs Done Labs · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/contact">Contact</a>
+  </footer>
+</body>
+</html>
