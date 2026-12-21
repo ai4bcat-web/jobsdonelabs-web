@@ -14920,6 +14920,8 @@ Dispatcher Overwhelmed? How Small Fleets Handle 50+ Loads Without Hiring
 
 How to Organize Load Confirmations Without a TMS: The $0 Filing System for Small Fleets
 
+Deadheading Home Empty? A Backhaul System That Turns Return Trips Into Revenue
+
 
 URL: https://www.jobsdonelabs.ai/blog/freight-broker-lead-generation-without-cold-calling/
 
@@ -45957,15 +45959,15 @@ URL: https://www.jobsdonelabs.ai/blog/trucking-csa-safety-score-tracking-spreads
 
 ---
 
-# Cut Empty Miles: Free Deadhead Tracker for Fleets
+# Deadheading Home Empty? A Backhaul System That Pays
 
 Logistics & Trucking
 
-Your Trucks Ran 18,000 Empty Miles Last Month. Here Is the Free Deadhead Tracker That Shows You Which Lanes Are Bleeding Your Margins.
+Deadheading Home Empty? A Backhaul System That Turns Return Trips Into Revenue.
 
 Ryne Bandolik
 
-· Jobs Done Labs · September 9, 2026
+· Jobs Done Labs · December 21, 2026
 
 Key takeaways
 
@@ -46127,6 +46129,54 @@ Seasonal imbalanes.
 
 Produce season, holiday peaks, and weather closures create temporary deadhead spikes. The tracker shows the seasonal pattern so you can plan ahead: beef up backhaul broker calls in October to November before the holiday rush, and identify January to February as the annual deadhead nadir where every lane is hard.
 
+The Backhaul System: Turn Deadhead Into a Paid Return Trip
+
+Most fleet owners treat backhauls as a bonus you might find on a load board if you get lucky. That is a reactive mindset, and it is why 20 to 25 percent of your miles run empty. The alternative is a backhaul system. Treat the return trip as a lane you actively sell, plan, and book in advance, exactly like your outbound freight.
+
+The round-trip math: a two dollar fifty cent per mile outbound lane with an empty return is really a one dollar twenty five cent per mile lane. A one dollar forty cent per mile backhaul, below your operating cost as a standalone load, lifts the round trip to one dollar ninety five cents per mile. That is 56 percent better than deadheading home. The goal is never a full-rate backhaul. It is any backhaul that beats deadheading.
+
+The Lane Profitability Calculator: Price the Outbound to Subsidize the Return
+
+A dispatcher quotes an outbound rate in isolation, and the return is somebody else's problem. The lane calculator flips that. For every outbound lane you run, it forces a single number: the round-trip effective rate. Loaded revenue plus backhaul revenue, minus the empty-leg repositioning cost, divided by total miles. It ranks lanes by that number, not by the rate on the confirmation.
+
+The insight that changes how small fleets bid: the worst outbound rate with a consistent backhaul usually beats the best outbound rate with a deadhead return. A three thousand dollar outbound with a thirteen hundred dollar backhaul and fifty deadhead miles nets more than a three thousand five hundred dollar outbound that deadheads two hundred forty miles home. When you know the round-trip number, you bid outbound lanes you would have walked away from, because the return subsidizes the outbound, and you drop outbound lanes that look rich but deadhead you broke.
+
+The Backhaul Lane Calculator (new tab in the deadhead tracker)
+
+Lane Profitability Matrix
+
+— per outbound lane: loaded revenue, empty-return cost (fuel plus driver pay plus wear), minimum acceptable backhaul rate, actual backhaul rate, round-trip effective rate, and margin. Rank by round-trip rate.
+
+Broker Contact Tracker
+
+— broker, lane, frequency, average rate, reliability score. Which brokers feed you consistent return loads and which waste your time.
+
+Weekly Backhaul Log
+
+— load, broker, lane, rate, miles, and net versus deadhead. Tracks captured backhauls and the money they saved.
+
+The 3-Source Backhaul Pipeline: Stop Depending on One Load Board Refresh
+
+Load boards are the last resort of a backhaul system, not the strategy. A load you see on DAT at 2 PM is a load three other fleets saw at 1 PM. The loads you want are the ones that never hit the board because a broker or shipper calls you first. Build three sources so you are never refreshing a board hoping for a miracle:
+
+Dedicated broker relationships.
+
+Give a broker your return lane seven days ahead, every week. Tell them: my truck will be empty in Dallas every Thursday at 2 PM, looking for freight back to Chicago, and let them fill it. They win a predictable truck; you win a booked return. Consistency is the product you sell the broker, not a single load.
+
+Direct shipper cultivation.
+
+Call the receivers on your outbound lane. They receive freight, which means somebody ships to them, and many ship back out, often to a region near your home terminal. Ask one question: who do you ship to, and do you ever need a truck going my way. You are building a round-trip lane, not a one-way customer.
+
+Load board filtering.
+
+When you do use the board, do it right. Search loads posted in the last two hours within 50 miles of your delivery, sort by rate, and call immediately. The first caller usually wins. Set a saved search with your equipment type and minimum rate so you are one tap from the shortlist instead of ten minutes of filtering.
+
+The Broker Relationship Playbook: Three Brokers Per Lane, Rotating Weekly
+
+The biggest mistake a small fleet makes with brokers is treating them as a transactional afterthought and calling whoever happens to have a load today. The playbook is the opposite: pick three brokers per key lane, rotate your return freight across them weekly, and publish a shared lane calendar so each broker knows exactly when and where your truck will be empty. Three brokers per lane means one bad week from a broker does not sink your round-trip, and rotating keeps all three motivated to find you return freight because they know the volume is real and recurring.
+
+After sixty days of running the backhaul system, a fleet owner can say: our Dallas-to-Chicago lane used to deadhead home empty. Now we have two brokers and one direct shipper feeding us return loads, the round trip nets one dollar ninety five cents per mile instead of one dollar twenty five, and captured backhauls added eleven hundred dollars per truck per week. That is the difference between a lane that bleeds money and one that prints it.
+
 Frequently Asked Questions
 
 How do I reduce deadhead miles in my trucking fleet?
@@ -46149,6 +46199,18 @@ What is the difference between deadhead and empty miles?
 
 In trucking, deadhead miles and empty miles mean the same thing: miles a truck travels without a loaded trailer. No freight, no revenue. The term deadhead comes from the idea of a dead (empty) trailer being pulled. Both terms refer to the repositioning miles between dropping one load and picking up the next. The only distinction some fleets make: empty miles refers to the specific miles between drop-off and pickup, tracked per trip, while deadhead percentage is the KPI. Empty miles divided by total miles, expressed as a percentage. For example: a truck runs 100,000 total miles in a month, of which 16,000 are empty. Deadhead percentage equals 16,000 divided by 100,000 equals 16 percent.
 
+How much does a backhaul system cost to set up for a small fleet?
+
+The deadhead tracker and backhaul lane calculator are free to download and run in Google Sheets or Excel. The real cost is dispatcher time. Automating load-board saved searches and driver check-ins typically frees fifteen to twenty hours per week for backhaul planning, at roughly zero to forty dollars per month in software instead of a full TMS that runs hundreds per month. The payback is immediate: every captured backhaul that would have been a deadhead leg adds the lane rate minus fuel to your margin the same day.
+
+How long does it take to reduce deadhead with a backhaul system?
+
+Most fleets see a measurable drop within four to six weeks. Week one, establish your baseline deadhead percentage and finish the lane profitability matrix. Weeks two through three, run the 50-mile backhaul check on every delivery and start booking captured backhauls. Weeks four through six, formalize broker relationships and direct-shipper outreach on your three highest-deadhead lanes. Expect deadhead to fall from sixteen percent toward ten to twelve percent within a quarter once the operating-model fixes like round-trip rate negotiation are in place.
+
+How does the Jobs Done Labs thirty thousand dollar guarantee work?
+
+Every build we scope is tied to a hard ROI target and covered by our guarantee. If the system we build does not recover or save at least thirty thousand dollars in documented bottom-line impact within ninety days of deployment, you pay nothing. We quantify the deadhead and dispatch waste during the free audit before we build anything, so the ROI target is agreed up front and measured afterward with your own data.
+
 We Build the Full Dispatch Plus Deadhead Reduction Stack
 
 We do not just hand you a spreadsheet. We shadow your dispatcher for a day, map every repetitive task, quantify what the deadhead and dispatch overwhelm is costing you, and build the automations that recover those hours. Every build is scoped against a hard ROI target and covered by our thirty thousand dollars recovered in ninety days guarantee. If the system we build does not recover or save at least thirty thousand dollars in documented bottom-line impact within ninety days of deployment, you pay nothing.
@@ -46160,6 +46222,8 @@ Related reading
 If you found this useful, you will want these too:
 
 Load Cancellation Tracker: Stop Broker Rate Cuts — Free Spreadsheet to Expose Repeat Offenders
+
+Your Cold Calls Aren't Working: A Freight Broker's Guide to Finding Leads That Actually Close
 
 How to Find Loads Without a Dispatcher: Self-Dispatch System for Owner-Operators (Free Tracker)
 
