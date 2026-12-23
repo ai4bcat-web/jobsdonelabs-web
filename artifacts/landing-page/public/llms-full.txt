@@ -30761,6 +30761,8 @@ Related reading
 
 If you found this useful, you will want these too:
 
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
+
 Your Tech Made a 40-Minute Parts Run for a $6 Fitting. Here Is the Free Truck Stock Tracker That Ends Mid-Job Supply-House Runs.
 
 Your Techs Made 15 Second Trips Last Month and It Cost You $1,500 — Here Is the $0 Fix
@@ -46052,6 +46054,8 @@ Related reading
 
 If you found this useful, you will want these too:
 
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
+
 Free Home Service Admin Spreadsheet: Scheduling, Invoicing, and Payment Tracking in One Workflow
 
 Free Carrier AR Tracker: Which Brokers Owe You Money and How Late They Pay
@@ -46062,6 +46066,431 @@ Free Driver Pay Reconciliation Template for Small Fleets
 
 
 URL: https://www.jobsdonelabs.ai/blog/trucking-cash-flow-spreadsheet-free/
+
+---
+
+# Losing Money at $2.10/mi? Your Real CPM
+
+Logistics & Trucking
+
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
+
+Ryne Bandolik
+
+· December 23, 2026
+
+Your dispatcher just booked you a $2.10/mi load on your best lane — 500 miles, $1,050 gross. "Good money," he says. Your bank account disagrees.
+
+The gap between what you think you make per mile and what you actually keep is the single most expensive number in trucking. Most owner-operators and small fleets run on a cash-in > cash-out heuristic: money comes in, bills go out, and as long as there's something left over, the loads must be profitable.
+
+That heuristic lies. And it's lying to you right now.
+
+Here's the math that proves it — and the free calculator that shows you which lanes actually make money.
+
+The CPM Wake-Up Call: What a $2.10/mi Load Really Costs
+
+Take a 500-mile lane at $2.10/mi. Gross: $1,050. Here's what comes out
+
+before
+
+you see a dollar of profit:
+
+Fixed costs (monthly, divided by 10,000 miles):
+
+Truck payment: $2,200/mo ÷ 10,000 mi =
+
+$0.22/mi
+
+Insurance (primary + cargo + liability): $800/mo ÷ 10,000 mi =
+
+$0.08/mi
+
+Permits, plates, IFTA filing, software: $200/mo ÷ 10,000 mi =
+
+$0.02/mi
+
+Total fixed: $0.32/mi
+
+Variable costs (per-mile):
+
+Fuel ($4.20/gal ÷ 6.5 mpg):
+
+$0.65/mi
+
+Driver pay (company driver or your own wage):
+
+$0.55/mi
+
+Maintenance reserve (oil, brakes, tires, repairs):
+
+$0.12/mi
+
+Tire reserve (replacement set ÷ tread life):
+
+$0.04/mi
+
+Broker fee (15% of $2.10 linehaul):
+
+$0.32/mi
+
+Total variable: $1.68/mi
+
+All-in cost per mile: $2.00/mi
+
+Profit on this load: $0.10/mi × 500 miles = $50
+
+Fifty dollars. On a load that grosses over a thousand. And that's
+
+without
+
+deadhead. If you reposition 150 empty miles to pick up this load, your loaded miles carry an extra 30% fixed-cost burden — the deadhead miles consume fixed costs but generate zero revenue. Adjust for that, and this $2.10/mi load just went underwater.
+
+Now multiply that across 8-12 loads per week. One breakdown, one rate cut, one broker who takes 60 days to pay, and you're not making money — you're financing your own truck with credit card float.
+
+The 10-Line CPM Model That Fits on One Sheet
+
+You don't need a TMS, a fleet management platform, or an accountant to calculate your cost per mile. You need 10 lines:
+
+Cost Item
+
+Type
+
+Calculation
+
+Truck payment
+
+Fixed
+
+Monthly ÷ monthly miles
+
+Insurance
+
+Fixed
+
+Monthly ÷ monthly miles
+
+Permits & plates
+
+Fixed
+
+Monthly ÷ monthly miles
+
+ELD / software
+
+Fixed
+
+Monthly ÷ monthly miles
+
+Parking / yard
+
+Fixed
+
+Monthly ÷ monthly miles
+
+Fuel
+
+Variable
+
+$/gal ÷ mpg
+
+Driver pay
+
+Variable
+
+CPM or % rate
+
+Maintenance
+
+Variable
+
+Annual maint ÷ miles
+
+Tires
+
+Variable
+
+Set cost ÷ tread life mi
+
+Broker / factoring fee
+
+Variable
+
+Rate × fee %
+
+True CPM = sum of lines 1-5 + sum of lines 6-10, adjusted by empty-mile percentage.
+
+The empty-mile adjustment is where most spreadsheets fail. If 25% of your miles are deadhead, each loaded mile must cover fixed costs for 1.33 miles (the loaded mile plus 0.33 deadhead miles). The formula:
+
+loaded CPM = fixed cost/mi ÷ (1 − empty mile %)
+
+. At $0.32 fixed and 25% deadhead: $0.32 ÷ 0.75 = $0.43/mi — that's an extra $0.11/mi the raw model misses.
+
+Per-Load Profitability: Rate Alone Is a Vanity Metric
+
+Two loads on your dispatch board:
+
+Load A (Dallas→Chicago)
+
+Load B (Houston→Denver)
+
+Rate
+
+$2.10/mi
+
+$1.85/mi
+
+Loaded miles
+
+920
+
+1,050
+
+Deadhead miles
+
+280
+
+Gross revenue
+
+$1,932
+
+$1,943
+
+True CPM (adj.)
+
+$2.12
+
+$1.96
+
+Total cost
+
+$1,950
+
+$2,058
+
+Net profit (loss)
+
+($18)
+
+($115)
+
+Both loads lose money — but Load A at $2.10/mi looks "better" than Load B at $1.85/mi on the dispatch board. In reality, Load A loses $18 and Load B loses $115. The difference is deadhead: Load B's 280 deadhead miles (21% of total) eat twice as much fixed cost as Load A's 80 deadhead miles (8%). The rate-per-mile number your dispatcher stares at all day is measuring the wrong thing.
+
+Now reverse the deadhead: if Load B had only 80 deadhead miles, its true CPM drops to $1.79/mi and it profits $63. That's the difference between "Houston→Denver pays $1.85" and "Houston→Denver pays $1.85 with a backhaul from Denver to Dallas already lined up."
+
+The Lane Profitability Matrix: Which Lanes Make You Money?
+
+Every fleet owner can name their "best lane." Almost none can prove it with data. The lane profitability matrix ranks every lane you run by
+
+true net per mile
+
+Lane
+
+Avg Rate
+
+Avg Deadhead %
+
+True CPM
+
+Net/mi
+
+Loads/mo
+
+Tier
+
+Chicago→Dallas
+
+$2.25
+
+$1.92
+
+$0.33
+
+Dallas→LA
+
+$2.40
+
+22%
+
+$2.18
+
+$0.22
+
+LA→Phoenix
+
+$1.90
+
+$1.78
+
+$0.12
+
+Phoenix→Denver
+
+$2.15
+
+35%
+
+$2.44
+
+($0.29)
+
+Denver→Chicago
+
+$1.80
+
+12%
+
+$1.89
+
+($0.09)
+
+This is the same fleet owner who tells people their average rate is $2.10/mi. His S-tier lane (Chicago→Dallas) nets $0.33/mi on 12 loads/month = $3,960/month in real profit. His F-tier lane (Phoenix→Denver) loses $0.29/mi on 10 loads/month = $2,900/month in real loss.
+
+His worst lane is erasing 73% of the profit from his best lane.
+
+If he drops Phoenix→Denver from his lane rotation, his monthly fleet profit jumps from $1,060 to $3,960 — nearly 4X — without adding a single new load.
+
+Free Cost-Per-Mile Calculator: What's in the Spreadsheet
+
+The spreadsheet system that accompanies this guide has five tabs:
+
+Fixed Cost Table:
+
+Monthly line items → per-mile allocation. Truck payment, insurance, permits, ELD, parking. Auto-calculates per-mile fixed cost based on your monthly mile estimate.
+
+Variable Cost Table:
+
+Per-mile line items. Fuel ($/gal ÷ mpg), driver pay, maintenance reserve (annual ÷ miles), tire reserve, broker/factoring fees as % of rate.
+
+CPM Dashboard:
+
+Total fixed/mi, total variable/mi, true all-in CPM, and the empty-mile-adjusted CPM based on your fleet's deadhead percentage. This is the number that matters.
+
+Per-Load Profit Calculator:
+
+Enter a load's rate, miles, deadhead, and fuel cost — see profit or loss instantly. Flag loads where deadhead exceeds 50% of loaded miles: those are almost never profitable at spot rates.
+
+Lane Profitability Matrix:
+
+Rank every lane by true net per mile. S/A/B/C/D/F tier system. Sort by profit, not rate. The lanes at the bottom of this list are the money you're leaving on the road every week.
+
+Download the free spreadsheet →
+
+(we send it after a quick conversation to understand your fleet so we can tailor the template to your lanes.)
+
+Why the Cash-First Heuristic Breaks in Trucking
+
+Trucking is uniquely vulnerable to the cash-first trap because of the gap between when you pay for a load and when the broker pays you.
+
+You fuel the truck on Monday ($400). You pay the driver on Friday ($275 for this load). The broker pays you in 45 days. In that 45-day window, you've run 45 more loads with the same cash-flow lag. The bank account never runs dry because new revenue is always arriving — but you're not making money, you're just cycling the same working capital through a 45-day pipe. The damage is invisible until you stop growing, at which point the pipe empties and you discover you were losing $0.05/mi on 3 of your 8 lanes and have been for 18 months.
+
+The CPM calculator breaks this cycle by separating cash timing from load economics. Every load gets a profit/loss verdict the day it's booked — not 45 days later when the broker's check clears.
+
+The 3-Numbers-You-Need Dashboard
+
+You don't need a 40-tab spreadsheet. You need three numbers updated every Monday morning:
+
+True all-in CPM (empty-mile adjusted):
+
+$_____/mi
+
+Lanes below CPM:
+
+______ (how many lanes are underwater)
+
+Weekly profit shift:
+
+$_____ (what you'd make if you killed your worst lane and moved those miles to your best)
+
+Number 3 is the action number. If it says $1,800/week, that's $93,600/year you're leaving on the road — and you fix it by changing the dispatch board, not by running more loads.
+
+What If You Want It Built For You?
+
+The free spreadsheet works if someone on your team has 2-3 hours to set it up and the discipline to update it weekly. If your dispatcher's time is better spent booking loads — and it is — we build the full CPM dashboard for you.
+
+Our approach: we pull your last 90 days of load data (rate confirmations, fuel receipts, ELD mile logs), build your true cost model, identify every lane that's underwater, and deliver a live dashboard that updates automatically when new loads are booked. Every build is scoped against a hard ROI target — and covered by our $30K-recovered-in-90-days guarantee. If documented recovery or savings doesn't reach $30K, you pay nothing.
+
+Monday Morning Setup: Start Calculating Real CPM This Week
+
+4 things to do before your trucks roll on Monday
+
+List your 5 fixed costs.
+
+Truck payment, insurance, permits, ELD software, parking. Get the monthly number for each. Divide by your average monthly miles. That's your fixed cost per mile.
+
+List your 5 variable costs.
+
+Fuel ($/gal ÷ your real mpg — not what the truck is rated for, what you actually get), driver pay, maintenance reserve (last 12 months of repair bills ÷ miles), tire reserve, broker fee %. That's your variable cost per mile.
+
+Calculate your true empty-mile %.
+
+Pull last month's dispatch records. Total loaded miles vs total deadhead miles. If you don't track deadhead, start today. Most fleets are at 15-25%.
+
+Run your top 3 lanes through the Per-Load Profit Calculator.
+
+Rate × loaded miles = revenue. True CPM × (loaded + deadhead miles) = cost. Profit = revenue − cost. One of those lanes is almost certainly underwater, and you'll know which one before lunch.
+
+You've gone from "we're making money because the trucks are moving" to knowing your actual margin on every lane. The first lane you reroute pays for the 2 hours you spent setting up the spreadsheet.
+
+Frequently asked questions
+
+How do I calculate my true cost per mile as an owner-operator?
+
+Your true cost per mile has two halves: fixed costs and variable costs. Fixed costs are monthly expenses divided by monthly miles — truck payment ($2,200/mo), insurance ($800/mo), permits ($200/mo), plates, and software subscriptions. If you run 10,000 miles a month, fixed cost is $3,200 ÷ 10,000 = $0.32/mi. Variable costs are per-mile expenses — fuel ($0.65/mi at $4.20/gal and 6.5 mpg), driver pay ($0.55/mi), maintenance reserve ($0.12/mi), tire reserve ($0.04/mi), and broker fees (15% of linehaul = ~$0.32/mi at $2.10/mi). Variable total: $1.68/mi. Add fixed ($0.32) + variable ($1.68) = $2.00/mi all-in. Then adjust for empty miles: if 25% of your miles are deadhead, every loaded mile carries a 33% higher fixed-cost burden, pushing true cost to $2.11/mi on many lanes. Our free spreadsheet builds this model in 10 lines — 5 fixed, 5 variable, one output.
+
+How much does custom cost-per-mile automation cost for a small fleet?
+
+Jobs Done Labs prices every fleet-financial automation build against the fleet's specific size and data sources. A typical 5-30 truck fleet engagement for a full cost-per-mile dashboard ranges from $6,000-18,000, depending on ELD integration complexity, number of broker/load-board data feeds, and reporting requirements. The payback is fast: if the system reveals that 3 of your 8 regular lanes are underwater by $0.15-0.25/mi, rerouting those loads to profitable lanes saves $18,000-40,000/year depending on volume. Every build is covered by our $30K-recovered-in-90-days guarantee: if documented savings or recovery doesn't reach $30K, you pay nothing. Many fleets start with the free spreadsheet from this guide and upgrade when their lane count and load volume justify the automation.
+
+How long does it take to set up cost per mile tracking?
+
+The free spreadsheet from this guide takes 2-3 hours to set up: list your fixed monthly costs in the Fixed Cost table, list your variable per-mile costs in the Variable Cost table, and start logging loads in the Per-Load Profit Calculator. A full automated system that pulls fuel-card data, ELD miles, and broker rate confirmations into a live dashboard takes 2-4 weeks to build depending on how many data sources you want integrated. Most fleets start with the spreadsheet on Monday morning — by Friday they've identified at least one lane they're losing money on and can reroute that truck next week. The ROI on the spreadsheet alone is measured in days, not months. For a 5-truck fleet that discovers one underwater lane at -$0.18/mi running 2,500 miles/month, the spreadsheet pays for itself approximately 2 hours after it's built.
+
+What industries does Jobs Done Labs serve?
+
+Jobs Done Labs builds custom automation for four industries: Logistics & Trucking (fleet operations, dispatch, cost-per-mile, detention pay, IFTA compliance), Manufacturing (production scheduling, inventory sync, job costing, preventive maintenance), Professional Services (client onboarding, billing automation, document collection, time tracking), and Home Services & Trades (field-to-office job costing, estimate workflows, material tracking, scheduling). Every engagement starts with a free 30-minute audit where we map your current process, quantify what inefficiency is costing you, and recommend 2-3 highest-ROI fixes — whether that's a simple spreadsheet template or full custom automation.
+
+How does the Jobs Done Labs $30K guarantee work?
+
+Every Jobs Done Labs engagement is backed by a written guarantee: if the automation system we build doesn't recover or save at least $30,000 in documented bottom-line impact within 90 days of deployment, you pay nothing. We measure against your actual pre-build baseline — we audit current numbers together before writing code. The $30K can come from labor savings (recovered admin hours), error reduction (cost-per-mile insights that led to lane changes), recovered revenue, or cost avoidance. If the documented number at 90 days is below $30K, the engagement is free. We only take on work where the ROI math clearly exceeds $30K before we start.
+
+Related posts
+
+Logistics & Trucking
+
+You Gross $24K/Month But the Bank Shows $3K — Free Cash Flow Spreadsheet
+
+Logistics & Trucking
+
+Your Trucks Ran 18,000 Empty Miles Last Month — Free Deadhead Tracker
+
+Related reading
+
+If you found this useful, you'll want these too:
+
+You Gross $24K/Month But the Bank Shows $3K — Free Trucking Cash Flow Spreadsheet
+
+Your Trucks Ran 18,000 Empty Miles Last Month — Free Deadhead Tracker
+
+Your Trucks Sat Idle 3,780 Hours Last Month — Free Fleet Utilization Tracker
+
+Stop Losing $8,000/Year to Settlement Errors: A Free Driver Pay Reconciliation Template
+
+Freight Bill Audit: Catch $12K in Carrier Overcharges — The 5-Minute System
+
+How to Track Detention Time for Every Load: Free Spreadsheet System for Small Fleets
+
+Fuel Card Audit: Catch $25K in Driver Fuel Theft — The 6-Tab Reconciliation System
+
+Stop Losing 4 Hours Per Truck on Parts Runs: Free Pickup Coordination System
+
+Know your real cost per mile before you book another load
+
+Book a free 30-minute automation audit. We'll pull your last 90 days of dispatch data, calculate your true CPM, and show you which lanes are bleeding money. No pitch, no pressure. You keep the analysis either way.
+
+Book your free audit →
+
+
+URL: https://www.jobsdonelabs.ai/blog/trucking-cost-per-mile-calculator-free/
 
 ---
 
@@ -46467,6 +46896,8 @@ Book your free audit arrow right
 Related reading
 
 If you found this useful, you will want these too:
+
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
 
 Load Cancellation Tracker: Stop Broker Rate Cuts — Free Spreadsheet to Expose Repeat Offenders
 
@@ -49604,6 +50035,8 @@ Related reading
 
 If you found this useful, you'll want these too:
 
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
+
 Free Trucking Cash Flow Spreadsheet: Net-45 Brokers, Factoring, and IFTA
 
 $18K on Recruiting, 1 Surviving Driver — Free Cost-Per-Hire Tracker
@@ -49906,6 +50339,8 @@ Book your free audit →
 Related reading
 
 If you found this useful, you will want these too:
+
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
 
 Free Drop-and-Hook Trailer Tracking Spreadsheet for Small Fleets
 
@@ -50387,6 +50822,8 @@ For a fleet spending $200K/month on freight at a 3% overcharge rate, potential o
 Related reading
 
 If you found this useful, you'll want these too:
+
+Think You're Making $2.10 a Mile? Your True Cost Is Probably Higher — Free CPM Calculator
 
 Load Cancellation Tracker: Stop Broker Rate Cuts — Free Spreadsheet to Expose Repeat Offenders
 
