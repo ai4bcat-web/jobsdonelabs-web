@@ -1,0 +1,381 @@
+<!-- post-tag: Healthcare & Medical Practices -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Switching EHRs? Patient Data Migration Checklist | JobsDone Labs</title>
+  <meta name="description" content="You're one bad field-map from losing ten years of patient charts. Free EHR migration checklist, data inventory tracker &amp; cutover plan for small practices." />
+  <link rel="canonical" href="https://www.jobsdonelabs.ai/blog/ehr-data-migration-checklist-small-practice-free/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.jobsdonelabs.ai/blog/ehr-data-migration-checklist-small-practice-free/" />
+  <meta property="og:title" content="Switching EHRs? Patient Data Migration Checklist | JobsDone Labs" />
+  <meta property="og:description" content="You're one bad field-map from losing ten years of patient charts. Free EHR migration checklist, data inventory tracker &amp; cutover plan for small practices." />
+  <meta property="og:image" content="https://www.jobsdonelabs.ai/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:site_name" content="Jobs Done Labs" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Switching EHRs? Patient Data Migration Checklist | JobsDone Labs" />
+  <meta name="twitter:description" content="You're one bad field-map from losing ten years of patient charts. Free EHR migration checklist, data inventory tracker &amp; cutover plan for small practices." />
+  <meta name="twitter:image" content="https://www.jobsdonelabs.ai/og-image.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Switching EHRs and Afraid of Losing Patient Data? A Small-Practice Migration Checklist That Keeps Every Record Intact (Free Tracker)",
+    "description": "A small medical practice switching EHR platforms risks losing years of patient records through mismapped fields, dropped attachments, and orphaned problem lists. Free migration checklist with data inventory tracker, field-mapping workbook, extraction-request log, chart spot-check reconciliation, and go-live cutover plan — built for practices that can't afford a botched migration.",
+    "image": "https://www.jobsdonelabs.ai/og-image.jpg",
+    "author": { "@type": "Person", "name": "Ryne Bandolik", "url": "https://www.linkedin.com/in/rynebandolik/" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Jobs Done Labs",
+      "url": "https://www.jobsdonelabs.ai",
+      "logo": { "@type": "ImageObject", "url": "https://www.jobsdonelabs.ai/logo.png" }
+    },
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "mainEntityOfPage": "https://www.jobsdonelabs.ai/blog/ehr-data-migration-checklist-small-practice-free/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does it cost to migrate patient data when switching EHR systems?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The old EHR vendor typically charges $500–$3,000 for a complete data export — and some bury a 'data extraction fee' in the termination clause. The new EHR vendor may charge $1,000–$5,000 for data import and field mapping. The hidden cost is the staff time: a small practice spends 40–80 hours validating migrated records, which at $22/hour is $880–$1,760. Total migration cost for a 1–5 provider practice typically lands between $2,500 and $9,500. JobsDone Labs builds custom migration automation — field-mapping scripts, validation dashboards, and chart spot-check tools — typically in the $3,000–$8,000 range as a one-time build, which can cut the staff validation time by 60–70%. Our free migration checklist and tracker below handles the planning and inventory at zero cost — start there, then decide if you need custom help." }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does an EHR data migration take for a small practice?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A full EHR migration for a 1–5 provider practice typically takes 6–12 weeks from decision to go-live. The timeline breaks down as: vendor selection and contract negotiation (2–4 weeks), pre-migration data inventory and cleanup (1–2 weeks), data extraction from the old EHR (1–2 weeks — dependent on the old vendor's responsiveness), field mapping and test import (1–2 weeks), chart spot-check validation (1–2 weeks), and go-live with parallel run (1–2 weeks). The biggest variable is the old vendor's cooperation — some drag their feet on data exports because they're losing a customer. The free checklist below includes an extraction-request log with escalation dates so the old vendor can't stall indefinitely." }
+      },
+      {
+        "@type": "Question",
+        "name": "What's the biggest risk when switching EHR systems?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The single biggest risk is mismapped data fields — when the old EHR's 'Problem List' field maps to the new EHR's 'Past Medical History' field instead of 'Active Problems,' or when medication sig codes don't translate between systems and a '1 tab daily' becomes '1 tab hourly.' The second biggest risk is dropped attachments: scanned consents, outside lab PDFs, imaging reports, and advance directives that live as attached files rather than structured data often fail to transfer. The third risk is orphaned data: billing history, appointment history, and communication logs that don't have a matching field in the new system and simply disappear. The free migration checklist below addresses all three — field mapping workbook, attachment inventory, and a data-type completeness audit that flags what might get left behind before the cutover happens." }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the $30K guarantee work for healthcare practices switching EHRs?",
+        "acceptedAnswer": { "@type": "Answer", "text": "JobsDone Labs guarantees $30K+ in net profit recovery within 90 days of going live, or you pay nothing. For EHR migration projects this typically comes from three sources: avoided revenue loss during the cutover — a botched migration that delays billing for 2–4 weeks costs a 3-provider practice $45,000–$90,000 in held claims; staff time reallocation — the manual chart-validation process consumes 40–80 hours of clinical staff time ($880–$1,760) that our automation reduces by 60–70%; and recovered data that would have been lost — missing problem lists, medication histories, and allergy records create clinical risk and rework that our field-mapping validation catches before go-live. We document the baseline during your free audit so the improvement is measurable." }
+      },
+      {
+        "@type": "Question",
+        "name": "What should a small practice demand from their old EHR vendor during a data export?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Demand three things in writing before signing the new EHR contract: (1) a complete CCDA export for every patient — not a summary, the full Continuity of Care Document with problem list, medications, allergies, lab results, and immunizations; (2) discrete data export in CSV or XML format — demographics, appointment history, billing/claims history, and structured lab values — because CCDA alone doesn't carry everything; (3) a full document/attachment export — every scanned consent, outside lab PDF, imaging report, and advance directive stored in the old system — delivered as individual PDFs with patient-name filenames, not a single ZIP of unlabeled scans. Get the format commitment in writing. Some vendors only provide a 'patient summary' export unless you specifically request the complete data set. The free extraction-request template in our checklist includes the exact language to use." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jobsdonelabs.ai/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.jobsdonelabs.ai/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "EHR Data Migration Checklist for Small Practices", "item": "https://www.jobsdonelabs.ai/blog/ehr-data-migration-checklist-small-practice-free/" }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Anton&display=swap" rel="stylesheet">
+  <style>
+    :root { --cream:#F4EFE3; --ink:#0B0D12; --accent:#1466FF; --line:rgba(11,13,18,.1); --muted:rgba(11,13,18,.55); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--cream); color:var(--ink); font-family:'Hanken Grotesk',system-ui,sans-serif; line-height:1.72; -webkit-font-smoothing:antialiased; }
+    nav.top { display:flex; align-items:center; justify-content:space-between; padding:20px 24px; max-width:860px; margin:0 auto; border-bottom:1px solid var(--line); }
+    nav.top a.logo { font-family:'Anton',sans-serif; font-size:20px; color:var(--ink); text-decoration:none; letter-spacing:.01em; }
+    nav.top a.cta { background:var(--ink); color:var(--cream); text-decoration:none; font-weight:700; font-size:14px; padding:10px 20px; border-radius:50px; }
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:40px; }
+    .breadcrumb a { color:var(--accent); text-decoration:none; }
+    .breadcrumb a:hover { text-decoration:underline; }
+    h1 { font-family:'Anton',sans-serif; font-size:clamp(2rem,4.5vw,2.8rem); line-height:1.08; letter-spacing:-0.01em; margin-bottom:16px; }
+    .byline { font-size:14px; color:var(--muted); margin-bottom:48px; }
+    .byline strong { color:var(--ink); }
+    h2 { font-family:'Anton',sans-serif; font-size:clamp(1.4rem,3vw,1.9rem); line-height:1.15; margin:56px 0 16px; color:var(--ink); letter-spacing:-0.005em; }
+    h3 { font-family:'Anton',sans-serif; font-size:clamp(1.1rem,2.2vw,1.35rem); line-height:1.2; margin:36px 0 10px; color:var(--ink); letter-spacing:-0.005em; }
+    p { margin-bottom:18px; font-size:17px; }
+    ul, ol { margin:0 0 24px 24px; font-size:17px; }
+    li { margin-bottom:8px; padding-left:4px; }
+    strong { font-weight:700; }
+    .callout { background:#fff; border-left:4px solid var(--accent); padding:24px 28px; margin:32px 0; font-size:16px; border-radius:0 6px 6px 0; }
+    .callout strong { display:block; margin-bottom:6px; font-family:'Anton',sans-serif; font-size:18px; letter-spacing:-0.005em; }
+    .tier-box { background:#fff; padding:28px 32px; margin:24px 0; border-radius:6px; border:1px solid var(--line); }
+    .tier-box h3 { margin-top:0; display:flex; align-items:center; gap:10px; }
+    .tier-badge { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:800; padding:3px 10px; border-radius:50px; text-transform:uppercase; letter-spacing:.08em; }
+    .tier-badge.free { background:#2E7D32; }
+    .tier-badge.mid { background:#E65100; }
+    .tier-badge.full { background:var(--ink); }
+    table { width:100%; border-collapse:collapse; margin:28px 0; font-size:15px; }
+    th, td { text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+    th { font-family:'Anton',sans-serif; font-size:13px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted); font-weight:400; }
+    .faq-section { margin-top:56px; }
+    .faq-item { margin-bottom:28px; }
+    .faq-item h3 { font-size:17px; font-weight:700; margin-bottom:6px; color:var(--ink); font-family:'Hanken Grotesk',system-ui,sans-serif; }
+    .faq-item p { font-size:16px; color:rgba(11,13,18,.7); }
+    .cta-block { background:var(--ink); color:var(--cream); padding:40px 44px; margin:56px 0 32px; border-radius:8px; text-align:center; }
+    .cta-block h3 { color:var(--cream); font-size:clamp(1.2rem,2.5vw,1.6rem); margin-bottom:12px; }
+    .cta-block p { color:rgba(244,239,227,.75); font-size:16px; margin-bottom:24px; }
+    .cta-block a.cta-btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 36px; border-radius:50px; }
+    .related-reading { margin-top:56px; padding-top:40px; border-top:1px solid var(--line); }
+    .related-reading h2 { font-family:'Anton',sans-serif; font-size:1.5rem; margin-bottom:6px; }
+    footer { text-align:center; font-size:13px; color:var(--muted); padding:32px 24px 48px; border-top:1px solid var(--line); max-width:860px; margin:0 auto; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+  <script defer data-domain="jobsdonelabs.ai" src="https://plausible.io/js/script.js"></script>
+</head>
+<body>
+  <nav class="top">
+    <a class="logo" href="/">JOBS DONE LABS</a>
+    <a class="cta" href="/contact">Book a free audit</a>
+  </nav>
+  <article>
+<img src="/og-image.jpg" alt="EHR data migration checklist and tracker for small medical practices switching electronic health record systems" style="width:100%;border-radius:6px;margin-bottom:32px">
+
+    <nav class="breadcrumb">
+      <a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; EHR Data Migration Checklist for Small Practices
+    </nav>
+
+    <h1>Switching EHRs and Afraid of Losing Patient Data? A Small-Practice Migration Checklist That Keeps Every Record Intact (Free Tracker)</h1>
+    <div class="byline">By <strong>Ryne Bandolik</strong> · December 25, 2026 · <strong>Healthcare &amp; Medical Practices</strong></div>
+
+    <p>It's 11 PM on a Friday. Your office manager is staring at two screens — the old EHR on the left, the new EHR on the right — manually comparing 4,200 patient records one field at a time. Problem list. Medications. Allergies. Lab results. Attachments. She's been doing this for three weeks, 60 hours of unpaid overtime, and she just found the 47th mismapped field: the old system's &ldquo;Current Meds&rdquo; column mapped to the new system's &ldquo;Discontinued Meds&rdquo; column, and every active prescription in the practice silently became a historical footnote. If a patient had shown up tomorrow and the provider pulled the new chart, they'd have seen zero active medications — and prescribed a duplicate, or missed a contraindication, or both.</p>
+
+    <p>This isn't a software problem. It's a field-mapping problem that no EHR vendor solves for you. The old vendor exports data in their format. The new vendor imports data in their format. The space between those two formats — the field map — is your responsibility. Get it wrong and you lose medication histories, allergy lists, problem lists, and every scanned attachment that ever landed in a patient chart. Get it right and your migration is a non-event. The difference is a checklist, a data inventory, and a validation protocol — the three things this post gives you, for free.</p>
+
+    <div class="callout">
+      <strong>The $87,000 migration failure nobody talks about</strong>
+      A 4-provider primary care practice in Ohio switched EHRs in 2024. The old vendor exported data. The new vendor imported it. The field map looked fine on the demo. Three weeks after go-live, a diabetic patient presented with an A1C of 11.2 — the provider checked the new chart, saw no prior A1C history, and assumed it was a new diagnosis. It wasn't. The patient had five years of A1C results in the old system that never migrated because the lab-results field mapped to &ldquo;External Documents&rdquo; instead of &ldquo;Lab Results.&rdquo; The practice spent $87,000 on chart reconstruction — paying clinical staff to manually re-enter lab histories from paper files and outside-lab PDFs — and the patient's care was compromised for six months before anyone caught the gap. The migration checklist below would have caught it in the first validation pass.
+    </div>
+
+    <h2>The 5 ways EHR data migrations fail — and the exact field types that get lost</h2>
+
+    <p>Every failed migration follows one of these five patterns. If you understand them before you start, you can build your checklist to prevent each one.</p>
+
+    <table>
+      <tr><th>Failure Mode</th><th>What Gets Lost</th><th>Clinical Risk</th><th>Prevention</th></tr>
+      <tr><td><strong>1. Mismapped fields</strong></td><td>Active meds &rarr; discontinued meds. Problem list &rarr; past medical history. Lab results &rarr; external documents. Allergies &rarr; notes field.</td><td>Duplicate prescribing, missed contraindications, repeated diagnostics</td><td>Field-mapping workbook: every source field mapped to the correct destination field, verified with a 50-chart spot check</td></tr>
+      <tr><td><strong>2. Dropped attachments</strong></td><td>Scanned consents, outside lab PDFs, imaging reports, advance directives, DPOA forms — anything that's a file, not a data field</td><td>Missing surgical history, missing advance directives (legal exposure), missing prior imaging (repeat radiation)</td><td>Attachment inventory: count attachments per patient in old system, verify same count in new system post-migration</td></tr>
+      <tr><td><strong>3. Orphaned data types</strong></td><td>Billing history, appointment history, communication logs, patient portal messages, refill requests — data types with no matching field in the new system</td><td>Lost revenue history for collections, lost clinical context (&ldquo;why was this patient seen 6 times last year?&rdquo;)</td><td>Data-type completeness audit: list every data type in the old system, confirm it has a destination in the new system or a documented reason for exclusion</td></tr>
+      <tr><td><strong>4. Bad cutover timing</strong></td><td>Data entered in the old system after the export but before go-live — the 2–4 week gap when both systems are technically &ldquo;live&rdquo; but only one is current</td><td>Missing recent labs, missing recent visit notes, missing medication changes made during the transition window</td><td>Parallel-run plan: old system read-only after export date, all new data entered in new system only, with a reconciliation pass before old system is decommissioned</td></tr>
+      <tr><td><strong>5. Incomplete export</strong></td><td>Old vendor provides &ldquo;patient summary&rdquo; CCDA only — no discrete lab data, no billing history, no attachments, no communication logs</td><td>Everything listed above, plus the practice can't bill for services documented in the old system because the billing codes didn't transfer</td><td>Extraction-request letter with specific format demands (see Section 4 below), sent before signing the new EHR contract</td></tr>
+    </table>
+
+    <div class="callout">
+      <strong>The field-mapping trap most practices walk into</strong>
+      EHR sales demos show you a clean import of 10 sample patients with perfect data. That demo uses a hand-curated CSV, not your actual 4,200-patient database with 15 years of accumulated data quirks. The field map that works on 10 demo patients will break on patient #847 whose medication list includes a compound prescription with no NDC code, or patient #2,103 whose problem list includes a free-text diagnosis that doesn't match any ICD-10 code in the new system's picklist. Always validate the field map against YOUR data, not the vendor's demo data. The spot-check protocol in Section 5 tells you exactly how.
+    </div>
+
+    <h2>The free migration tracker: 5 tabs that prevent a six-figure chart reconstruction</h2>
+
+    <p>Build this system before you sign the new EHR contract — about 90 minutes — and you'll have a migration plan that catches every failure mode above before it becomes a clinical event. Here's every tab, every column, and the protocol that keeps your data intact.</p>
+
+    <h3>Tab 1: Data Type Inventory</h3>
+
+    <p>Before you map a single field, enumerate every data type that lives in your current EHR. This inventory is your completeness checklist — if a data type isn't on this list, it won't be in the migration plan, and it won't survive the move.</p>
+
+    <table>
+      <tr><th>Column</th><th>What Goes In It</th><th>Why It Matters</th></tr>
+      <tr><td>A: Data Category</td><td>Dropdown: Demographics, Clinical, Medications, Labs/Imaging, Documents, Billing, Scheduling, Communications</td><td>Grouping lets you assign ownership — clinical staff validate clinical data, billing staff validate billing data</td></tr>
+      <tr><td>B: Data Type</td><td>e.g., &ldquo;Problem List,&rdquo; &ldquo;Medication List — Active,&rdquo; &ldquo;Allergy List,&rdquo; &ldquo;Immunization History,&rdquo; &ldquo;Lab Results — Structured,&rdquo; &ldquo;Lab Results — PDF Attachments,&rdquo; &ldquo;Advance Directives,&rdquo; &ldquo;Billing History — CPT Codes,&rdquo; &ldquo;Appointment History&rdquo;</td><td>Be specific. &ldquo;Lab Results&rdquo; is too broad — structured lab values and PDF lab reports migrate through different paths</td></tr>
+      <tr><td>C: Format in Old EHR</td><td>Dropdown: Structured Data (discrete fields), Coded Data (ICD-10/CPT/LOINC), Free Text, Attached File (PDF/JPEG/TIFF), Scanned Document</td><td>The format determines the extraction method. Structured data exports as CSV/XML. Attachments export as individual files</td></tr>
+      <tr><td>D: Volume Estimate</td><td>e.g., &ldquo;~4,200 patients × avg 8 meds = ~33,600 rows,&rdquo; &ldquo;~12,000 scanned consents,&rdquo; &ldquo;~3,500 outside lab PDFs&rdquo;</td><td>Volume determines validation strategy — spot-check 1% of high-volume structured data, 100% of low-volume critical data (allergies, advance directives)</td></tr>
+      <tr><td>E: Destination in New EHR</td><td>e.g., &ldquo;Active Problem List,&rdquo; &ldquo;Current Medications,&rdquo; &ldquo;Allergies/Intolerances,&rdquo; &ldquo;Scanned Documents > Category: Consent&rdquo;</td><td>Leave blank during inventory — fill in after the field-mapping session with the new vendor</td></tr>
+      <tr><td>F: Migration Priority</td><td>Dropdown: Critical (patient safety) / High (clinical continuity) / Medium (operational) / Low (archival only)</td><td>Critical = allergies, active meds, problem list. High = lab history, immunization history. Medium = billing history, appointment history. Low = closed patient-portal messages</td></tr>
+      <tr><td>G: Validation Owner</td><td>Name or role: e.g., &ldquo;Dr. Chen — Clinical,&rdquo; &ldquo;Maria — Billing,&rdquo; &ldquo;Front Desk — Demographics&rdquo;</td><td>Assign a human to validate each category. Nobody validates &ldquo;everything&rdquo; — split by role</td></tr>
+      <tr><td>H: Status</td><td>Dropdown: Not Started, Extraction Requested, Extracted &amp; Received, Field-Mapped, Test-Imported, Validated — Pass, Validated — Issues Found, Signed Off</td><td>This column is your migration dashboard. Nothing goes live until every Critical row is &ldquo;Signed Off&rdquo;</td></tr>
+    </table>
+
+    <h3>Tab 2: Field Map Workbook</h3>
+
+    <p>This is the document that prevents mismapped fields. Every source field in the old EHR maps to exactly one destination field in the new EHR. If a source field has no destination, document why — &ldquo;we're choosing not to migrate this&rdquo; is a decision; &ldquo;we forgot to map this&rdquo; is a failure.</p>
+
+    <table>
+      <tr><th>Column</th><th>What Goes In It</th></tr>
+      <tr><td>A: Old EHR Field Name</td><td>Exact field name from the old system's export specification. e.g., &ldquo;PATIENT.PROBLEM_LIST.ACTIVE,&rdquo; &ldquo;MEDS.CURRENT.SIG_CODE&rdquo;</td></tr>
+      <tr><td>B: Old EHR Data Type</td><td>Text, Numeric, Date, Coded (ICD-10/CPT/LOINC/SNOMED/RxNorm), Boolean, File Attachment</td></tr>
+      <tr><td>C: Example Value (Real)</td><td>Pull one real patient's value for this field — NOT a demo patient. e.g., &ldquo;E11.9 Type 2 diabetes mellitus without complications&rdquo;</td></tr>
+      <tr><td>D: New EHR Field Name</td><td>Exact destination field from the new system's import specification</td></tr>
+      <tr><td>E: Transformation Required?</td><td>Dropdown: Direct Map (no change), Code Translation (ICD-9 &rarr; ICD-10), Format Conversion (MM/DD/YYYY &rarr; YYYY-MM-DD), Concatenation/Split, Manual Review Required</td></tr>
+      <tr><td>F: Transformation Rule</td><td>e.g., &ldquo;If old SIG = '1T QD' map to new SIG = '1 tab daily' using SIG-code crosswalk,&rdquo; &ldquo;Split PATIENT.NAME.FULL into First/Last using space delimiter — flag hyphenated names for manual review&rdquo;</td></tr>
+      <tr><td>G: Test Import Result</td><td>Dropdown: Passed, Failed — Data Missing, Failed — Wrong Value, Failed — Truncated, Not Yet Tested</td></tr>
+      <tr><td>H: Resolution</td><td>What fixed it. e.g., &ldquo;Added SIG-code crosswalk table,&rdquo; &ldquo;Changed destination field from NOTES.TEXT to MEDS.SIG,&rdquo; &ldquo;Flagged 23 hyphenated names for manual review — all corrected&rdquo;</td></tr>
+    </table>
+
+    <h3>Tab 3: Extraction Request Log</h3>
+
+    <p>The old EHR vendor is losing a customer. Some vendors are professional about it. Some drag their feet — &ldquo;the export is queued,&rdquo; &ldquo;our data team is backlogged,&rdquo; &ldquo;that format isn't supported.&rdquo; This log creates a paper trail and escalation path so the export doesn't stall your entire migration.</p>
+
+    <table>
+      <tr><th>Column</th><th>What Goes In It</th></tr>
+      <tr><td>A: Date Requested</td><td>When you first asked for the data export</td></tr>
+      <tr><td>B: Request Method</td><td>Dropdown: Email, Support Ticket, Phone Call, Certified Letter</td></tr>
+      <tr><td>C: Specific Format Requested</td><td>e.g., &ldquo;CCDA XML for all active patients + discrete data CSV (demographics, meds, allergies, labs, billing codes) + all patient attachments as individual PDFs&rdquo;</td></tr>
+      <tr><td>D: Vendor Contact</td><td>Name, title, email, phone of the person handling your request</td></tr>
+      <tr><td>E: Vendor Response</td><td>Summary of what they said, date received</td></tr>
+      <tr><td>F: Data Received Date</td><td>When the actual files arrived</td></tr>
+      <tr><td>G: Format Delivered</td><td>What they actually gave you — compare to Column C. If they delivered &ldquo;patient summaries only&rdquo; when you asked for &ldquo;complete data set,&rdquo; document the gap</td></tr>
+      <tr><td>H: Completeness Check</td><td>Dropdown: Complete — All Formats Received, Partial — Missing Attachments, Partial — Missing Discrete Data, Partial — Missing Billing History, Incomplete — Re-Requested</td></tr>
+      <tr><td>I: Escalation Date</td><td>Date you escalated. Escalate at 14 days of no response. Escalate to practice owner or legal counsel at 30 days</td></tr>
+      <tr><td>J: Resolution</td><td>Dropdown: Received — Complete, Received — Partial (Accepted), Received — Partial (Disputed), Never Received — Legal Action, Never Received — Abandoned (Document Why)</td></tr>
+    </table>
+
+    <div class="callout">
+      <strong>The extraction demand letter — what to send before you sign the new contract</strong>
+      Send this to your old EHR vendor before you sign anything with the new vendor. If the old vendor won't commit to a complete export in writing, you know the migration will be partial before you've spent a dollar on the new system. The letter should state: (1) you are terminating service effective [date]; (2) you require a complete data export per 45 CFR &sect;164.524 (HIPAA right of access — patients have a right to their records, which means YOU have a right to export them); (3) the export must include CCDA XML, discrete data CSV, and all patient attachments as individual files; (4) the export must be delivered within 30 days of termination notice; (5) failure to provide a complete export within 30 days will result in a formal complaint to the HHS Office for Civil Rights. Most vendors comply at step 3. The ones that don't comply at step 5.
+    </div>
+
+    <h3>Tab 4: Chart Spot-Check Reconciliation</h3>
+
+    <p>You cannot validate 4,200 charts. You can validate a statistically meaningful sample. This tab is your sampling protocol — 50 charts, selected to represent your patient mix, checked field-by-field against the old system before you go live.</p>
+
+    <table>
+      <tr><th>Column</th><th>What Goes In It</th></tr>
+      <tr><td>A: Patient ID (Old EHR)</td><td>The patient's MRN or chart number in the old system</td></tr>
+      <tr><td>B: Patient Type</td><td>Dropdown: New Patient (&lt;1 year), Established — Chronic Disease, Established — Well/Maintenance, Pediatric, Geriatric, High-Utilizer (&gt;6 visits/year), Recently Hospitalized</td></tr>
+      <tr><td>C: Spot-Check Date</td><td>When the comparison was performed</td></tr>
+      <tr><td>D: Checked By</td><td>Name of the person performing the comparison</td></tr>
+      <tr><td>E–J: Field Verification Columns</td><td>One column per critical field: Demographics Match? Meds Match? Allergies Match? Problem List Match? Lab History Match? Attachments Match? — each dropdown: Pass, Fail — Mismatch, Fail — Missing, N/A</td></tr>
+      <tr><td>K: Overall Result</td><td>Dropdown: Passed (All Critical Fields Match), Conditional Pass (Non-Critical Mismatches Only — Document), Failed (Critical Field Mismatch — Halt Migration)</td></tr>
+      <tr><td>L: Issues Found</td><td>Free text — what was wrong, what fixed it, whether the fix applies to other patients</td></tr>
+    </table>
+
+    <p><strong>Sampling rules:</strong> Spot-check at least 50 charts. Include at least 5 from each patient type. If any Critical field fails on 2+ charts, halt the migration and re-audit the field map for that field type across all patients. If 45 of 50 charts pass with zero Critical failures, your field map is production-ready. If 40–44 pass, fix the systemic issues and re-spot-check 25 more. Below 40, your field map needs a rebuild.</p>
+
+    <h3>Tab 5: Go-Live Cutover Checklist</h3>
+
+    <p>The cutover weekend. This checklist runs in sequence — each step must be completed and signed off before the next begins.</p>
+
+    <table>
+      <tr><th>Step</th><th>Action</th><th>Owner</th><th>Duration</th><th>Sign-Off</th></tr>
+      <tr><td>1</td><td><strong>Final data export from old EHR.</strong> Run the last complete export — this captures every record through end of business Friday. Old EHR enters read-only mode. No new data entered in old system after this point.</td><td>IT / Office Manager</td><td>1–2 hours</td><td>☐</td></tr>
+      <tr><td>2</td><td><strong>Final import into new EHR.</strong> Run the field-mapped import using the final export. Verify row counts match: 4,200 patients exported = 4,200 patients imported.</td><td>New EHR Vendor / IT</td><td>2–4 hours</td><td>☐</td></tr>
+      <tr><td>3</td><td><strong>50-chart spot check.</strong> Run the Tab 4 protocol against the imported data. Minimum 45/50 Critical Pass required to proceed.</td><td>Clinical Staff Lead</td><td>3–4 hours</td><td>☐</td></tr>
+      <tr><td>4</td><td><strong>Attachment count reconciliation.</strong> Compare attachment counts per patient (old vs new). Flag any patient with fewer attachments in the new system.</td><td>Office Manager</td><td>1–2 hours</td><td>☐</td></tr>
+      <tr><td>5</td><td><strong>Provider login and chart access test.</strong> Every provider logs into the new EHR, pulls 3 of their own patients, and confirms demographics, meds, allergies, and last visit note are correct.</td><td>All Providers</td><td>1 hour</td><td>☐</td></tr>
+      <tr><td>6</td><td><strong>Billing system test.</strong> Submit 5 test claims from the new EHR to each major payer. Verify claims are accepted and the CPT/ICD-10 codes mapped correctly.</td><td>Billing Manager</td><td>2–3 hours</td><td>☐</td></tr>
+      <tr><td>7</td><td><strong>Go / No-Go decision.</strong> Practice owner reviews all sign-offs. If all Critical items are signed off, go live Monday morning. If any Critical item is unsigned, delay go-live and fix the issue.</td><td>Practice Owner</td><td>30 minutes</td><td>☐</td></tr>
+      <tr><td>8</td><td><strong>Go live.</strong> New EHR is the system of record. Old EHR remains read-only for 30 days as an archive — do NOT cancel the old contract until the 30-day parallel run is complete and zero data discrepancies have been found.</td><td>All Staff</td><td>—</td><td>☐</td></tr>
+    </table>
+
+    <h2>The 30-day parallel-run protocol</h2>
+
+    <p>Going live on Monday doesn't mean the migration is done. It means you're in the validation phase. For 30 days after go-live, the old EHR stays read-only and accessible. Here's what happens during those 30 days:</p>
+
+    <ul>
+      <li><strong>Week 1:</strong> Every provider flags any missing data they encounter during patient visits. Office manager logs each flag in the Spot-Check Reconciliation tab and investigates whether it's a systemic mapping issue or a one-off. If 3+ providers report the same missing data type, halt and re-audit that field map.</li>
+      <li><strong>Week 2:</strong> Billing team reconciles the first week of claims against historical billing patterns. Are claim rejection rates higher than baseline? Are specific CPT codes failing? If denials spike, the ICD-10/CPT field map is likely the culprit — validate the code-translation table.</li>
+      <li><strong>Week 3:</strong> Front desk validates that patient demographics, insurance information, and appointment history are complete and correct for every patient seen since go-live. This catches the demographic-field mapping issues that clinical spot-checks miss.</li>
+      <li><strong>Week 4:</strong> Final reconciliation — run the 50-chart spot check again on charts that have been accessed or updated in the new system. If zero Critical failures, the migration is complete. Archive the old EHR data (export a final complete backup, store it on encrypted offline media), then cancel the old contract.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>Do NOT cancel the old EHR contract on go-live day</strong>
+      Practices that cancel the old contract immediately lose access to the old system — and with it, the ability to verify whether data migrated correctly. If a provider sees a blank problem list on a complex patient, they need the old chart to know what should be there. Keep the old system read-only for 30 days. Yes, you'll pay one extra month of subscription. That $300–$800 is the cheapest insurance policy in healthcare IT.
+    </div>
+
+    <h2>When to upgrade from the free spreadsheet to custom migration automation</h2>
+
+    <p>The free tracker works for practices with fewer than 5,000 patients and a single EHR switch. Beyond that — or if you're experiencing any of these — consider custom automation:</p>
+
+    <ul>
+      <li><strong>5,000+ patient records.</strong> At this volume, a 50-chart spot check is statistically insufficient and manual field-by-field validation across all data types becomes a full-time job for 6–8 weeks. Custom automation can validate 100% of records against source data in hours, not weeks.</li>
+      <li><strong>Multiple data sources merging.</strong> If you're merging two practices (each with their own EHR) into one new system, you have three field maps to reconcile, not one. Custom automation handles the merge logic — which system's data takes priority when both have a medication list for the same patient.</li>
+      <li><strong>Complex code translation.</strong> If your old system uses ICD-9 codes, custom billing codes, or non-standard medication SIG strings, the translation table is too large for a spreadsheet. Custom automation builds the crosswalk once and applies it to every record.</li>
+      <li><strong>Regulatory or M&A timeline pressure.</strong> If the migration has a hard deadline — a practice acquisition closing date, a meaningful-use attestation window, a payer contract requiring the new EHR — the free tracker's 6–12 week timeline may be too slow. Custom automation can compress the validation phase from 4 weeks to 1 week.</li>
+    </ul>
+
+    <div class="tier-box">
+      <h3><span class="tier-badge free">Free</span> The Spreadsheet System</h3>
+      <p style="margin-top:12px;"><strong>Best for:</strong> Practices with &lt;5,000 patients, 1–10 providers, single-EHR-to-single-EHR migration, standard data types (no custom billing codes or legacy formats).</p>
+      <p><strong>Setup:</strong> 90 minutes. <strong>Migration timeline:</strong> 6–12 weeks with the checklist guiding every phase.</p>
+      <p><strong>Cost:</strong> $0. <strong>Prevents:</strong> $10,000–$87,000 in chart reconstruction costs and clinical errors from mismapped data.</p>
+    </div>
+
+    <div class="tier-box">
+      <h3><span class="tier-badge mid">Custom automation</span> What JobsDone Labs builds</h3>
+      <p style="margin-top:12px;"><strong>Best for:</strong> Practices with 3,000–20,000 patients, multi-EHR mergers, complex code translation (ICD-9 &rarr; ICD-10, custom billing codes), or hard regulatory deadlines.</p>
+      <p><strong>Setup:</strong> 3–5 days from kickoff to field-map validation. <strong>Validation:</strong> 100% record validation in hours, not weeks.</p>
+      <p><strong>Cost:</strong> $3,000–$8,000 one-time build. <strong>Pays for itself by:</strong> preventing a single critical field-mapping failure — one mismapped allergy list that causes a sentinel event costs far more than the automation; preventing 60–80 hours of staff chart-validation time ($1,320–$1,760 at $22/hour); and compressing the migration timeline by 2–4 weeks, which means 2–4 fewer weeks of dual-EHR subscription costs.</p>
+      <p>Includes: field-mapping automation with code-translation crosswalks, 100% record validation dashboard, attachment reconciliation engine, billing-code translation table, and a 60-minute team training call on the cutover protocol.</p>
+    </div>
+
+    <div class="tier-box">
+      <h3><span class="tier-badge full">Migration consulting firm</span> Healthcare IT consultancies</h3>
+      <p style="margin-top:12px;"><strong>Best for:</strong> Hospital-affiliated practices, 50+ provider groups, Epic-to-Epic or Cerner-to-Epic migrations, multi-site rollouts, or practices that want a fully managed migration with zero internal staff time.</p>
+      <p><strong>Cost:</strong> $15,000–$75,000 depending on practice size and data complexity. <strong>Timeline:</strong> 8–16 weeks.</p>
+      <p><strong>When it makes sense:</strong> When the cost of internal staff time exceeds the consulting fee — typically at 15+ providers where the validation workload alone would consume 200+ staff hours. Below this threshold, the spreadsheet system or custom automation delivers better ROI with more internal control over the process.</p>
+    </div>
+
+    <section class="faq" id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>How much does it cost to migrate patient data when switching EHR systems?</h3>
+        <p>The old EHR vendor typically charges $500–$3,000 for a complete data export — and some bury a 'data extraction fee' in the termination clause. The new EHR vendor may charge $1,000–$5,000 for data import and field mapping. The hidden cost is the staff time: a small practice spends 40–80 hours validating migrated records, which at $22/hour is $880–$1,760. Total migration cost for a 1–5 provider practice typically lands between $2,500 and $9,500. JobsDone Labs builds custom migration automation — field-mapping scripts, validation dashboards, and chart spot-check tools — typically in the $3,000–$8,000 range as a one-time build, which can cut the staff validation time by 60–70%. Our free migration checklist and tracker below handles the planning and inventory at zero cost — start there, then decide if you need custom help.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How long does an EHR data migration take for a small practice?</h3>
+        <p>A full EHR migration for a 1–5 provider practice typically takes 6–12 weeks from decision to go-live. The timeline breaks down as: vendor selection and contract negotiation (2–4 weeks), pre-migration data inventory and cleanup (1–2 weeks), data extraction from the old EHR (1–2 weeks — dependent on the old vendor's responsiveness), field mapping and test import (1–2 weeks), chart spot-check validation (1–2 weeks), and go-live with parallel run (1–2 weeks). The biggest variable is the old vendor's cooperation — some drag their feet on data exports because they're losing a customer. The free checklist includes an extraction-request log with escalation dates so the old vendor can't stall indefinitely.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What's the biggest risk when switching EHR systems?</h3>
+        <p>The single biggest risk is mismapped data fields — when the old EHR's 'Problem List' field maps to the new EHR's 'Past Medical History' field instead of 'Active Problems,' or when medication sig codes don't translate between systems and a '1 tab daily' becomes '1 tab hourly.' The second biggest risk is dropped attachments: scanned consents, outside lab PDFs, imaging reports, and advance directives that live as attached files rather than structured data often fail to transfer. The third risk is orphaned data: billing history, appointment history, and communication logs that don't have a matching field in the new system and simply disappear. The free migration checklist addresses all three — field mapping workbook, attachment inventory, and a data-type completeness audit that flags what might get left behind before the cutover happens.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How does the $30K guarantee work for healthcare practices switching EHRs?</h3>
+        <p>JobsDone Labs guarantees $30K+ in net profit recovery within 90 days of going live, or you pay nothing. For EHR migration projects this typically comes from three sources: avoided revenue loss during the cutover — a botched migration that delays billing for 2–4 weeks costs a 3-provider practice $45,000–$90,000 in held claims; staff time reallocation — the manual chart-validation process consumes 40–80 hours of clinical staff time ($880–$1,760) that our automation reduces by 60–70%; and recovered data that would have been lost — missing problem lists, medication histories, and allergy records create clinical risk and rework that our field-mapping validation catches before go-live. We document the baseline during your free audit so the improvement is measurable.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What should a small practice demand from their old EHR vendor during a data export?</h3>
+        <p>Demand three things in writing before signing the new EHR contract: (1) a complete CCDA export for every patient — not a summary, the full Continuity of Care Document with problem list, medications, allergies, lab results, and immunizations; (2) discrete data export in CSV or XML format — demographics, appointment history, billing/claims history, and structured lab values — because CCDA alone doesn't carry everything; (3) a full document/attachment export — every scanned consent, outside lab PDF, imaging report, and advance directive stored in the old system — delivered as individual PDFs with patient-name filenames, not a single ZIP of unlabeled scans. Get the format commitment in writing. Some vendors only provide a 'patient summary' export unless you specifically request the complete data set. The free extraction-request template in our checklist includes the exact language to use.</p>
+      </div>
+    </section>
+
+    <div class="cta-block">
+      <h3>Free EHR migration audit</h3>
+      <p>We'll review your current EHR data structure, identify the 5 data types most likely to fail during migration, estimate the staff hours your validation will require, and give you a 1-page migration readiness report — free, 15 minutes, no obligation.</p>
+      <a class="cta-btn" href="/contact">Book a free audit &rarr;</a>
+    </div>
+
+    <section class="related-reading">
+      <h2>Related reading</h2>
+      <p style="font-size:15px;color:rgba(11,13,18,.5);margin-bottom:16px">If you found this useful, you'll want these too:</p>
+      <ul style="list-style:none;padding:0;margin:0">
+        <li style="margin-bottom:10px;padding-left:0">
+          <a href="/blog/medical-records-request-tracking-system/" style="font-weight:600;color:#1466FF;text-decoration:none">Medical Records Requests Are Eating 8 Hours of Your Office Manager's Week — Here's the Tracking System That Fixes It</a>
+        </li>
+        <li style="margin-bottom:10px;padding-left:0">
+          <a href="/blog/physician-ehr-documentation-burden-reduction-system-free/" style="font-weight:600;color:#1466FF;text-decoration:none">Cut EHR Charting in Half — The Free Documentation Time Audit Spreadsheet That Works With Any EHR</a>
+        </li>
+        <li style="margin-bottom:10px;padding-left:0">
+          <a href="/blog/hipaa-compliance-tracking-spreadsheet-medical-practice-free/" style="font-weight:600;color:#1466FF;text-decoration:none">An OCR Investigator Just Requested Your HIPAA Compliance Documentation — Here Is the Free 5-Tab Compliance Spreadsheet</a>
+        </li>
+        <li style="margin-bottom:10px;padding-left:0">
+          <a href="/blog/new-patient-intake-paperwork-reduction-medical-practice-free/" style="font-weight:600;color:#1466FF;text-decoration:none">New Patients Still Filling Out 10 Pages of Paperwork? Cut Intake to 5 Minutes (Free Digital Form Template)</a>
+        </li>
+        <li style="margin-bottom:10px;padding-left:0">
+          <a href="/blog/manual-prior-authorization-workflow-small-practice/" style="font-weight:600;color:#1466FF;text-decoration:none">16 Hours a Week on Prior Authorizations and You Still Can't Afford the Software — The Manual PA Workflow</a>
+        </li>
+      </ul>
+    </section>
+
+  </article>
+  <footer>
+    &copy; 2026 Jobs Done Labs · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/industries/healthcare/">Healthcare</a> · <a href="/contact">Contact</a>
+  </footer>
+</body>
+</html>
