@@ -22997,6 +22997,477 @@ URL: https://www.jobsdonelabs.ai/blog/manufacturing-job-costing-without-erp/
 
 ---
 
+# Your Machines Run at 40% Capacity—Free OEE Calculator
+
+Your Machines Run at 40% of Capacity and You Can't Prove It — Free OEE Calculator
+
+Ryne Bandolik
+
+· December 26, 2026 ·
+
+Manufacturing
+
+It's 4:30 PM on a Friday. The owner walks through the shop floor and sees three CNC machines sitting idle. Two operators are waiting on material. One is doing a setup that should've been done on second shift. He asks the plant manager, "What's our machine utilization?" and the answer is "Pretty good — probably 80%." The real number is 42%. And nobody can prove otherwise because the shop has no measurement system — just gut feel, a whiteboard, and last month's revenue number that doesn't match the machine-hours worked.
+
+This isn't laziness. It's the gap between running a machine and running a manufacturing business. You know the machines aren't producing what they could. But you can't quantify the gap, so you can't justify the investment to close it — not to yourself, not to the owner, and not to the bank. OEE (Overall Equipment Effectiveness) is the one-number answer. And the consultants who measure it charge $15,000.
+
+The $300K hidden capacity in your shop
+
+A 15-person CNC shop running at 40% OEE has 60% unrealized capacity. On 8 machines at a $75 shop rate, that's roughly $360/hour of lost production — or $720,000/year in theoretical capacity. You won't capture all of it. But moving from 40% to 60% OEE captures $180,000/year in additional billable output — without buying a single new machine. The free spreadsheet below measures your actual number so you know exactly how much money you're leaving on the table.
+
+What OEE actually measures — and why "80% busy" is not 80% efficient
+
+OEE multiplies three factors. Each one exposes a different type of waste. Missing any one of them means you're measuring the wrong thing.
+
+Factor
+
+What It Measures
+
+Example: CNC Mill, 8-Hour Shift
+
+Availability
+
+Was the machine actually running when it was supposed to be?
+
+Scheduled 480 minutes. Down 72 min (setup 35, tool change 15, waiting on material 22). Availability = (480-72)/480 = 85%.
+
+Performance
+
+Was it running at its designed speed?
+
+Ideal cycle time = 2.0 min/part. Actual average = 2.4 min/part (operator slowed feed rate, minor stops). Performance = 2.0/2.4 = 83%.
+
+Quality
+
+How many good parts came out?
+
+Produced 170 parts, 8 rejected at inspection. Quality = (170-8)/170 = 95%.
+
+OEE = 85% × 83% × 95%
+
+= 67%
+
+Notice the Availability number: 85% looks decent in isolation. Performance at 83% wouldn't raise alarms. Quality at 95% is fine. But multiplied together, the machine that "felt 80% busy" is actually operating at 67% of its potential — leaving 33% of its capacity on the table every shift. That's 2.6 hours of lost production per machine per day. Across 8 machines, that's 20.8 lost machine-hours daily — the equivalent of having 2.6 machines you paid for but never use.
+
+The gut-feel trap: why your plant manager thinks OEE is 85%
+
+Most plant managers mentally track Availability only — "was the machine running or not?" They see spindles turning and call it a good day. But Performance losses (running slow, minor stops under 5 minutes that no one logs) and Quality losses (rework loops, first-piece rejects, in-process scrap) are invisible to the walk-through eyeball test. The spreadsheet forces all three numbers into view — and the multiplied result is always lower than anyone expects. That's not bad news. It's free capacity you can now see.
+
+The Six Big Losses: what's actually eating your OEE
+
+OEE isn't just a score. It's a diagnostic tool. The Six Big Losses framework — developed by Seiichi Nakajima as part of TPM (Total Productive Maintenance) — maps every point of lost production back to one of the three OEE factors. This is the framework that tells you WHERE to fix things, not just THAT you're losing production.
+
+OEE Factor
+
+Loss Category
+
+What It Looks Like in a Small Shop
+
+Availability
+
+1. Equipment Failure / Breakdowns
+
+CNC spindle bearing fails — 4 hours down. Hydraulic leak on the press brake. Motor overload on the conveyor.
+
+Availability
+
+2. Setup & Adjustments
+
+35-minute changeover between part families. First-piece inspection takes 20 minutes. Operator can't find the right fixture.
+
+Performance
+
+3. Idling & Minor Stops
+
+Chip buildup stops the machine for 45 seconds — 12 times per shift. Sensor trips, operator clears it in 10 seconds — 30 times per shift. Each one is "nothing," together they're an hour.
+
+Performance
+
+4. Reduced Speed
+
+Operator runs at 85% feed rate because "it chatters at 100%." Old tooling that can't hold tolerance at design speed. Nobody knows what the rated cycle time actually is.
+
+Quality
+
+5. Startup / Process Defects
+
+First 3 parts every Monday morning are scrap — machine wasn't warmed up. Material batch change produces different surface finish. New operator makes 6 bad parts before catching the offset error.
+
+Quality
+
+6. Production / Steady-State Defects
+
+Tool wear produces progressive dimensional drift — caught at final inspection, not in-process. Supplier material variation causes intermittent rejects. 2% ongoing scrap rate that "everyone accepts as normal."
+
+Most shops attack Loss #1 (breakdowns) because it's visible — the machine is literally not moving. But in high-mix job shops, Loss #2 (setups) and Loss #4 (reduced speed) usually account for 60-70% of the total OEE gap. The free spreadsheet categorizes every downtime event and every rejected part according to this framework, so your improvement effort goes to the biggest loss — not the most visible one.
+
+The free OEE calculator walkthrough: 3 tabs that replace the $15K consultant report
+
+Build this system once — about 90 minutes — and you'll have a per-machine OEE baseline that updates daily. Here's every tab, every column, and the logic that turns operator log sheets into a real OEE number.
+
+Tab 1: Machine Roster & Planned Time
+
+Define what you're measuring. Every machine gets a row. Every shift gets a planned runtime. Without this baseline, you can't calculate Availability.
+
+Column
+
+What Goes In It
+
+Formula / Tip
+
+A: Machine Name
+
+Haas VF-2 #1, Mazak QTN 250, Amada Press Brake, etc.
+
+One row per machine. Group by cell if machines are identical and interchangeable.
+
+B: Machine Type
+
+CNC Mill, CNC Lathe, Press Brake, Injection Molder, etc.
+
+Data validation: dropdown list
+
+C: Ideal Cycle Time
+
+Seconds or minutes per part at rated speed
+
+This is the Performance benchmark. Get it from the machine manual, tooling manufacturer spec, or your best operator's sustained rate. Do NOT use the "we always run it at" speed — use the DESIGN speed.
+
+D: Parts Per Cycle
+
+Number of parts produced per machine cycle
+
+1 for most CNC work. Multi-cavity molds: enter cavities. Nested sheet metal: enter parts per sheet.
+
+E: Shifts Per Day
+
+1, 2, or 3
+
+F: Planned Shift Hours
+
+8, 10, or 12
+
+Exclude lunch breaks. A 10-hour shift with 30-min lunch = 9.5 planned hours = 570 minutes.
+
+G: Planned Daily Runtime (min)
+
+Auto-calculated
+
+=E2*F2*60
+
+H: Planned Monthly Runtime (min)
+
+Auto-calculated
+
+=G2*21
+
+(assuming 21 working days/month; adjust for your schedule)
+
+Tab 2: Daily Production Log
+
+This is where operators enter data at end of shift — or where the supervisor transcribes from paper logs. One row per machine per shift. Ten columns. Five minutes per shift to fill out.
+
+Column
+
+What Goes In It
+
+Why It Matters
+
+A: Date
+
+MM/DD/YYYY
+
+Track OEE trends by day, week, and month
+
+B: Machine Name
+
+From Tab 1 dropdown
+
+Data validation: list from Machine Roster
+
+C: Shift
+
+1, 2, or 3
+
+Different shifts often have different OEE — night shift typically runs slower with fewer interruptions but more quality issues
+
+D: Planned Runtime (min)
+
+From Tab 1, Column G
+
+VLOOKUP from Machine Roster
+
+E: Downtime — Breakdowns (min)
+
+Spindle failure, motor trip, hydraulic leak, etc.
+
+Six Big Losses #1. Always log the REASON in a separate Notes field.
+
+F: Downtime — Setup/Changeover (min)
+
+Part changeover, tooling swap, first-piece inspection time
+
+Six Big Losses #2. For high-mix shops, this is usually the single largest OEE killer.
+
+G: Total Parts Produced
+
+Good parts + rejected parts
+
+Count from the machine counter or inspection log
+
+H: Rejected Parts
+
+Parts that failed inspection — any reason
+
+Six Big Losses #5 and #6. Log the reject reason separately for root-cause analysis.
+
+I: Downtime Notes
+
+Free text: "tool broke at 2:15, 15 min to replace," "waited 22 min for raw material"
+
+This is the gold. One month of notes reveals patterns that the numbers alone miss.
+
+J: Supervisor Initials
+
+Accountability. The data is only as good as the person entering it.
+
+Tab 3: OEE Dashboard (Auto-Calculated)
+
+This tab pulls from the Daily Production Log and the Machine Roster. Zero manual entry — refresh and it updates. Give this to the owner every Monday morning.
+
+Metric
+
+Formula
+
+What It Tells You
+
+Availability
+
+=(Planned Runtime - Total Downtime) / Planned Runtime
+
+Percentage of scheduled time the machine was actually running. Below 85%: you have a downtime problem — probably setups or breakdowns.
+
+Performance
+
+=(Total Parts × Ideal Cycle Time) / (Planned Runtime - Total Downtime)
+
+How fast the machine ran compared to its design speed. Below 90%: you have a speed-loss problem — operators running slow, minor stops, or old tooling.
+
+Quality
+
+=(Total Parts - Rejected Parts) / Total Parts
+
+First-pass yield. Below 97%: you have a quality problem — startup scrap, tool wear, or process instability.
+
+OEE
+
+=Availability × Performance × Quality
+
+The single number you present to the owner. Format as percentage with conditional formatting: Red <50%, Yellow 50-64%, Green 65%+.
+
+Weekly OEE Trend
+
+Line chart of daily OEE for the past 4 weeks
+
+Are you getting better or worse? A flat 55% that's been 55% for 6 months is a management problem. A 55% that was 42% last month is an improvement story.
+
+Loss Pareto
+
+Bar chart: total downtime minutes by category (Breakdowns vs Setup vs Waiting)
+
+Which of the Six Big Losses is actually costing the most machine-hours? Attack the tallest bar first.
+
+OEE benchmarks: what's "good" in your industry?
+
+Don't benchmark against Toyota. Benchmark against shops like yours. Here are the realistic ranges for different manufacturing modes:
+
+Manufacturing Type
+
+Typical OEE Range
+
+World-Class Target
+
+What's Usually the Biggest Loss
+
+Job Shop / High Mix, Low Volume
+
+40-55%
+
+65%
+
+Setup time (Loss #2) — every job is a new setup. Reducing changeover time is the single biggest lever.
+
+Batch / Discrete Manufacturing
+
+55-70%
+
+80%
+
+Minor stops + reduced speed (Losses #3 & #4) — long runs expose chronic small inefficiencies.
+
+Repetitive / Continuous Process
+
+65-80%
+
+90%
+
+Quality losses (Losses #5 & #6) — at high volume, even 1% scrap is a big number.
+
+If your job shop scores 55% OEE, you're at the top of your peer group. If your continuous process scores 55%, you have a breakdown problem that needs immediate attention. Context matters — use the right benchmark for your production mode.
+
+First 3 fixes after you measure: where to attack for the fastest OEE gain
+
+Don't try to fix everything. Fix the biggest loss first. The spreadsheet's Loss Pareto chart tells you which one that is. But in most small shops, these three interventions deliver 80% of the OEE gain with 20% of the effort:
+
+Standardize setups with a changeover checklist.
+
+If setups are your #1 loss (and they usually are in job shops), build a setup cart: pre-stage tools, fixtures, gages, and material for the NEXT job while the current job is still running. Externalize setup — anything you can do while the machine is running, do it then. Internal setup (machine stopped) should be clamp/unclamp only. Shops that implement this typically cut setup time by 40-60% in the first two weeks.
+
+Post the ideal cycle time at every machine.
+
+If Performance is below 90%, operators don't know what "full speed" actually is. Print a card with the ideal cycle time per part and post it at the machine. Have supervisors spot-check 3 cycles per shift. When operators can see the target, they run closer to it — typically recovering 5-10 percentage points of Performance within a week, just from awareness.
+
+Do a first-piece inspection BEFORE the production run, not during.
+
+If Quality is below 95% and most defects are in the first 5 parts (Loss #5), the fix is simple: run one part, inspect it completely, adjust offsets, and THEN start the production run. This adds 5-10 minutes per setup and eliminates startup scrap entirely. The math: 10 minutes of inspection saves 30+ minutes of rework on bad parts discovered at final inspection.
+
+The 30-day OEE improvement sprint
+
+Week 1: Measure baseline OEE for every machine using the free spreadsheet. Week 2: Identify the #1 loss category per machine (setups, speed, or quality). Week 3: Implement the single fix that addresses the biggest loss. Week 4: Re-measure OEE and compare to baseline. Most shops see a 5-15 percentage point improvement in 30 days — on one machine, that's 4-12 additional billable hours per week. Across 5 machines, that's $1,500-$4,500/week in recovered capacity — without spending a dollar on equipment.
+
+When the spreadsheet isn't enough: upgrading to automated OEE
+
+The spreadsheet works for shops with fewer than 10 machines and a supervisor willing to spend 15 minutes per shift entering data. Beyond that — or if you're experiencing any of these — consider automation:
+
+10+ machines.
+
+Manual data entry across 10+ machines becomes a full-time job. At this scale, you need automated data collection — machine cycle counters, downtime reason touchscreens, and a dashboard that updates in real time.
+
+Customers demanding OEE data.
+
+If you're in automotive, aerospace, or medical device supply chains, your customers increasingly want to see your OEE numbers as part of supplier quality audits. A spreadsheet PDF is fine once. A live dashboard with historical trends is better.
+
+Multiple shifts with accountability gaps.
+
+If OEE on night shift is consistently 15 points lower than day shift and nobody knows why, you need automated tracking that doesn't rely on operator self-reporting. The data has to be collected at the machine level, not the operator level.
+
+You've hit a plateau.
+
+The spreadsheet got you from 40% to 55% OEE. To go from 55% to 70%, you need higher-resolution data — not just "setup took 35 minutes" but "clamping took 8 min, alignment took 12 min, first-piece inspection took 15 min." You can't optimize what you can't subdivide.
+
+Free
+
+The OEE Spreadsheet System
+
+Best for:
+
+Shops with <10 machines, 1-2 shifts, discovering OEE for the first time.
+
+Setup:
+
+90 minutes.
+
+Daily maintenance:
+
+15 minutes per shift for data entry.
+
+Cost:
+
+$0.
+
+Reveals:
+
+$50,000-$200,000/year in hidden capacity — the gap between what you think you produce and what your machines can actually produce.
+
+Custom automation
+
+What Jobs Done Labs builds
+
+Best for:
+
+Shops with 5-30 machines, 2-3 shifts, ready to move from manual tracking to automated OEE.
+
+Setup:
+
+3-5 days from kickoff to live.
+
+Daily maintenance:
+
+Zero manual entry — operators tap downtime reasons on a tablet, OEE updates automatically.
+
+Cost:
+
+$3,000-$8,000 one-time build.
+
+Pays for itself in:
+
+2-3 months through recovered machine capacity — typically 8-15 additional billable hours per machine per week.
+
+Includes: per-machine OEE dashboard with Six Big Losses breakdown, operator downtime reason touchscreen, real-time quality tracking with reject reason codes, weekly OEE trend reports, and a 60-minute supervisor training session.
+
+Full CMMS / MES Platform
+
+MaintainX, Fiix, MachineMetrics, etc.
+
+Best for:
+
+Shops with 20+ machines, 3+ shifts, multiple value streams, or customer-mandated OEE reporting.
+
+Cost:
+
+$500-$3,000/month.
+
+Setup:
+
+4-8 weeks including machine connectivity and operator training.
+
+When it makes sense:
+
+When manual tracking costs more than the software subscription — typically around 15+ machines where data entry consumes 10+ hours per week of supervisor time. Below this threshold, the spreadsheet or custom automation delivers better ROI with less implementation friction.
+
+Frequently Asked Questions
+
+What's a good OEE score for a small manufacturing shop?
+
+World-class OEE is 85% — but that's Toyota and Boeing, not a 15-person job shop. The realistic benchmark for small manufacturers is 60-70% for discrete manufacturing and 50-60% for job shops with high mix/low volume. If you're below 50%, you have significant hidden capacity — typically 10-20 hours of additional production per machine per week that you're paying for but not using. The free OEE calculator in this guide helps you measure your baseline so you know which of the Six Big Losses to attack first.
+
+How much does it cost to automate OEE tracking?
+
+JobsDone Labs builds custom OEE automation typically in the $3,000-$8,000 range as a one-time build. At the low end, that's a smart spreadsheet with automated data collection from operator shift logs and a real-time OEE dashboard. At the high end, it's a full system that pulls machine cycle counts, downtime reasons, and quality inspection data into a live OEE score per machine — no CMMS or MES required. The free spreadsheet in this guide handles manual data entry for under 10 machines and costs nothing to start. Most shops recover the build cost in 2-3 months through recovered machine capacity.
+
+How long does it take to set up OEE measurement?
+
+The free OEE spreadsheet takes about 60-90 minutes to set up with your machine list and one week of operator log data. Start by defining your machines, their ideal cycle times, and the planned production hours. Then track one week of actual production: planned runtime, downtime events with reasons, parts produced, and rejected parts. Enter the data and you'll have your baseline OEE by end of week. A full custom automation from JobsDone Labs typically takes 3-5 days from kickoff to live — we build the collection system, you validate one shift of data, and it's running.
+
+How does the $30K guarantee work for manufacturers?
+
+JobsDone Labs guarantees $30K+ in net profit recovery within 90 days of going live, or you pay nothing. For manufacturers this typically comes from three sources: recovered machine capacity — improving OEE from 40% to 60% on a single CNC machine running a $75 shop rate adds roughly $22,500/year in additional billable hours; reduced overtime — OEE measurement reveals whether the bottleneck is truly capacity or just poor scheduling, often eliminating 5-10 hours of overtime per week; and scrap reduction — the Quality component of OEE directly measures your first-pass yield, and a 2% improvement on a $500K material spend saves $10,000/year. We document the baseline during your free audit so the improvement is measurable.
+
+What industries does JobsDone Labs serve for manufacturing?
+
+We build automation and tracking systems for manufacturers across seven industries: CNC machine shops, metal fabrication, plastic injection molding, printed circuit board assembly, food and beverage processing, pharmaceutical and medical device manufacturing, and industrial equipment assembly. Our manufacturing practice serves companies with 5-200 employees running job-shop, batch, or mixed-mode production. If your shop floor runs on spreadsheets, whiteboards, and tribal knowledge, we can help — regardless of your specific manufacturing process.
+
+Free OEE baseline audit
+
+We'll review your machine list, calculate your current OEE using your production data, identify which of the Six Big Losses is costing you the most, and give you a 1-page plan to capture 10+ hours of hidden capacity per machine per week — free, 15 minutes, no obligation.
+
+Book a free audit →
+
+Related reading
+
+If you found this useful, you'll want these too:
+
+Your Best Machine Was Down for 4 Hours Tuesday and Nobody Can Tell You Why — The Free Machine Downtime Tracking System That Builds a Paper Trail in 90 Minutes
+
+The Free Quality Metrics Tracker That Shows You Exactly Where Defects Happen — Not Just That They Happen
+
+The Machine You Think Is the Bottleneck Isn't — How to Find the Real Constraint and Recover 20% Throughput in 30 Days (Free Template)
+
+
+URL: https://www.jobsdonelabs.ai/blog/manufacturing-oee-calculator-free-spreadsheet/
+
+---
+
 # Track Every Overtime Dollar by Job and Machine
 
 Manufacturing
@@ -23579,6 +24050,8 @@ The "Who's Doing What When" Whiteboard Isn't Working — A Production Scheduling
 You're Losing $80,000 a Year Quoting Jobs by Feel — The Free Spreadsheet System
 
 Suppliers Are Late Again and It's Costing $1,000/Week — How to Track Supplier Delivery Without Software
+
+Your Machines Run at 40% of Capacity and You Can't Prove It — Free OEE Calculator
 
 
 URL: https://www.jobsdonelabs.ai/blog/manufacturing-production-bottleneck-constraint-analysis/
