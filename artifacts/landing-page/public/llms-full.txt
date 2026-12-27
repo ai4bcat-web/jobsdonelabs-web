@@ -13572,6 +13572,585 @@ URL: https://www.jobsdonelabs.ai/blog/ehr-data-migration-checklist-small-practic
 
 ---
 
+# New Hire Onboarding System for Small Business
+
+Your New Hire Spent Day 1 in the Break Room Doing Nothing — The Complete Onboarding System for Small Businesses
+
+Ryne Bandolik
+
+· December 27, 2026 ·
+
+Small Business Operations
+
+You finally hired someone. It took 6 weeks of interviewing, 3 rounds, and a salary negotiation that made you sweat. Monday morning, they show up at 8 AM — eager, dressed sharp, ready to contribute. And then you realize: you have no plan. The W-4 is buried in a filing cabinet from 2022. The I-9 acceptable-documents list is bookmarked on a computer that won't turn on. The direct deposit form requires a voided check that your new hire left on their kitchen counter. The employee handbook acknowledgment sits unsigned for 2 weeks because you keep forgetting to print it. By Wednesday, your new hire has spent more time waiting for paperwork than doing actual work — and they're already wondering if this place has its act together.
+
+This isn't disorganization. It's the gap between hiring someone and actually having a system to bring them in. Big companies have HR departments with onboarding portals, automated workflows, and dedicated coordinators. You have a manila folder with "NEW HIRE" written in Sharpie and a hope that nothing falls out. The cost isn't just embarrassment — it's real. Employees who go through a chaotic first week are 58% more likely to leave within 6 months, according to SHRM data. And replacing someone who quits in the first 90 days costs 30–50% of their annual salary in recruiting, training, and lost productivity. For a $45,000 employee, that's a $13,500–$22,500 mistake — caused by a manila folder.
+
+The $17,500 hidden cost of chaotic onboarding
+
+Replacing one early-turnover employee costs $13,500–$22,500 (recruiting fees, job ads, manager interview time, lost productivity during vacancy, and training the replacement). Structured onboarding cuts early-turnover risk by 50%+ — meaning the system below, which costs $0 and takes 60 minutes to set up, prevents roughly one bad outcome every 2–3 hires. That's a $6,000–$11,000 avoided cost per hire, on average. And that's before counting the 12–18 hours of owner time you recover per new hire by not manually assembling paperwork from scratch every time.
+
+The 10 forms every new hire needs — and the 5 you're probably forgetting
+
+There are forms you MUST collect (federal and state law), and forms you SHOULD collect (to protect your business and set expectations). Most small businesses get the W-4 and I-9 right. It's the other 8 that cause problems — the handbook acknowledgment that would've protected you in an unemployment claim, the equipment assignment form that tracks who has your $2,400 laptop, the emergency contact that nobody can find when something goes wrong.
+
+Form
+
+Required?
+
+Why It Matters
+
+Who Provides the Form
+
+1. W-4 (Federal Withholding)
+
+YES — IRS
+
+Determines federal income tax withholding. Without it, you withhold at the highest rate (single, 0 allowances) and your employee's first paycheck is gutted.
+
+IRS.gov — Form W-4 (2026 revision)
+
+2. State W-4 Equivalent
+
+YES — if your state has income tax
+
+41 states have income tax. Each has its own withholding form. Using the federal W-4 for state withholding produces incorrect deductions and angry employees at tax time.
+
+Your state's Department of Revenue website
+
+3. I-9 (Employment Eligibility)
+
+YES — USCIS
+
+Section 1 must be completed by the employee no later than their first day of work. Section 2 (document verification) must be completed within 3 business days. Late I-9s trigger fines of $250–$2,000 per violation.
+
+USCIS.gov — Form I-9 (08/01/2023 edition)
+
+4. Direct Deposit Authorization
+
+No — but practically yes
+
+Without it, you're printing paper checks. With it, payroll runs on autopilot. Requires a voided check or bank letter — the #1 thing new hires forget to bring on Day 1.
+
+Your bank or payroll provider
+
+5. Emergency Contact
+
+No — but you'll wish you had it
+
+When your employee doesn't show up for 2 days and their phone goes to voicemail, this form is the only way to reach someone who knows where they are. Also critical for workplace injury notifications.
+
+Your own form — template included below
+
+6. Handbook Acknowledgment
+
+No — but legally protective
+
+Your handbook means nothing if you can't prove the employee received and read it. A signed acknowledgment is your defense in unemployment claims, harassment complaints, and policy violation disputes.
+
+Your own form — signed and dated
+
+7. Benefit Election Forms
+
+Depends on plan
+
+Health, dental, vision, 401(k), life insurance, HSA/FSA — each has its own enrollment form with strict deadlines. Missing the 30-day enrollment window means the employee waits until next open enrollment.
+
+Your benefit providers
+
+8. Equipment Assignment
+
+No — but track it
+
+Who has your $2,400 MacBook? The $800 phone? The $300 monitor? When someone quits, you need to know what to collect. A simple signed equipment log prevents the "I thought it was mine" conversation.
+
+Your own form — template included below
+
+9. IT System Access Request
+
+No — but operationally essential
+
+Email, Slack, CRM, project management, file storage, time tracking, payroll portal — the new hire needs access to 5–12 systems on Day 1. Without a checklist, 3 of them won't be set up until Thursday.
+
+Your own checklist — template included below
+
+10. Confidentiality / NDA
+
+Depends on industry
+
+If your employees see client data, pricing, trade secrets, or proprietary processes, you need a signed confidentiality agreement before they start work — not after they've been in your CRM for a week.
+
+Your attorney or a standard template
+
+The I-9 timing trap that costs small businesses thousands
+
+Section 1 of the I-9 must be completed by the employee no later than their FIRST day of work — not "within 3 days," not "by the end of the first week." Day 1. Section 2 (your verification of their documents) must be completed within 3 business days. If the employee starts on Monday, you must verify documents by Thursday. If you forget and verify on Friday, you're technically in violation — and while ICE typically doesn't fine a 1-day slip, it becomes evidence of a pattern if you're ever audited. Put the I-9 at the TOP of your Day 1 checklist, not the bottom.
+
+The tracking system walkthrough: one spreadsheet that replaces the manila folder
+
+Build this system once — about 60 minutes — and every new hire from now on follows the same documented, trackable process. The spreadsheet has 3 tabs.
+
+Tab 1: Employee Onboarding Master Tracker
+
+One row per employee. Color-coding shows you exactly who's stuck and where.
+
+Column
+
+What Goes In It
+
+Formula / Tip
+
+A: Employee Name
+
+Last, First
+
+B: Position / Role
+
+e.g., "Field Technician," "Staff Accountant," "Office Manager"
+
+Data validation: dropdown list of your roles
+
+C: Start Date
+
+MM/DD/YYYY
+
+Their actual first day on-site
+
+D: W-4 Received
+
+Dropdown: Pending, Received, N/A (rehire with existing W-4)
+
+E: State W-4 Received
+
+Dropdown: Pending, Received, N/A
+
+F: I-9 Section 1 Complete
+
+Dropdown: Pending, Complete
+
+Conditional formatting: RED if Start Date has passed and still Pending
+
+G: I-9 Section 2 Complete
+
+Dropdown: Pending, Complete
+
+Conditional formatting: RED if >3 business days since Start Date and still Pending
+
+H: Direct Deposit Received
+
+Dropdown: Pending, Received
+
+I: Emergency Contact
+
+Dropdown: Pending, Received
+
+J: Handbook Signed
+
+Dropdown: Pending, Signed
+
+K: Benefits Enrolled
+
+Dropdown: Pending, Enrolled, Waived, N/A
+
+L: Equipment Signed Out
+
+Dropdown: Pending, Complete, N/A
+
+M: IT Access Granted
+
+Dropdown: Pending, Complete
+
+N: NDA Signed
+
+Dropdown: Pending, Signed, N/A
+
+O: Completion %
+
+Auto-calculated
+
+=COUNTIF(D2:N2,"Received")+COUNTIF(D2:N2,"Complete")+COUNTIF(D2:N2,"Signed")+COUNTIF(D2:N2,"Enrolled")+COUNTIF(D2:N2,"Waived")+COUNTIF(D2:N2,"N/A") / COUNTA(D2:N2)
+
+— format as percentage
+
+P: Status
+
+Auto-calculated
+
+=IF(O2=1,"GREEN — Complete",IF(O2>=0.7,"YELLOW — In Progress",IF(TODAY()-C2>14,"RED — Stalled >2 Weeks","RED — Incomplete")))
+
+Q: 90-Day Review Scheduled?
+
+Dropdown: Yes, No
+
+Set a calendar reminder for 80 days after Start Date
+
+Tab 2: Day 1 / Week 1 / Month 1 Timeline
+
+This tab is your manager checklist — what needs to happen and when. Print one copy per new hire and check off items as they're completed.
+
+When
+
+Task
+
+Who
+
+Done?
+
+Before Day 1
+
+Prepare workspace/desk/tools/uniform
+
+Office Manager
+
+Before Day 1
+
+Create email account + send welcome email with Day 1 instructions (where to park, what door, who to ask for, what to bring — especially voided check and ID documents)
+
+Owner / IT
+
+Before Day 1
+
+Print onboarding packet (all 10 forms, pre-filled with employee name and start date where possible)
+
+Office Manager
+
+Day 1 — 8:00 AM
+
+Greet at door. Tour: restrooms, break room, exits, their workspace. Introduce to team.
+
+Owner / Manager
+
+Day 1 — 9:00 AM
+
+Complete I-9 Section 1 (employee fills out). Verify documents for Section 2 (you examine their ID and work authorization). File immediately.
+
+Office Manager
+
+Day 1 — 9:30 AM
+
+Complete W-4, state W-4, direct deposit form. Collect voided check or bank letter.
+
+Office Manager
+
+Day 1 — 10:30 AM
+
+Review employee handbook. Employee signs acknowledgment. Give them a copy.
+
+Owner / Manager
+
+Day 1 — 11:00 AM
+
+Sign equipment assignment form (laptop, phone, keys, tools, uniform — whatever applies).
+
+Office Manager
+
+Day 1 — 12:00 PM
+
+Lunch with team — take them out or order in. This is the single highest-impact retention activity in the first week.
+
+Team
+
+Day 1 — 1:00 PM
+
+IT access setup: email, Slack/Teams, CRM, project management, file storage, time tracking, payroll portal. Walk through each system — don't just send links.
+
+IT / Manager
+
+Day 1 — 3:00 PM
+
+Sign confidentiality/NDA if applicable.
+
+Owner / Manager
+
+Day 1 — 4:00 PM
+
+Assign their "new hire buddy" — a peer (not the owner) who's their go-to for questions. Introduce them. Buddy takes them for coffee or a walk-through of their first task.
+
+Buddy
+
+Day 1 — 5:00 PM
+
+5-minute check-in: "How was Day 1? What questions do you have? What do you need for tomorrow?"
+
+Owner / Manager
+
+Week 1
+
+Job shadowing: new hire shadows 2-3 different team members to understand how work flows. At least 50% of time is observing, not doing.
+
+Team
+
+Week 1
+
+First task assigned: something small, completable in 1-2 days, with a clear definition of done. This builds confidence.
+
+Manager
+
+Week 1 — Friday
+
+Week 1 check-in: 20-minute meeting. "What's been clear? What's been confusing? What do you need more of?" Take notes — this is your onboarding improvement log.
+
+Manager
+
+Week 1 — Friday
+
+Benefits enrollment deadline reminder: if they haven't enrolled, send them the forms again with the deadline highlighted.
+
+Office Manager
+
+Month 1
+
+30-day check-in: structured 30-minute meeting. Review what's working, what's not. Set 2-3 goals for the next 30 days. Ask: "If you could change one thing about how we brought you on board, what would it be?"
+
+Manager
+
+Month 1
+
+Probationary review scheduled: set the date now (typically 90 days from start). Both parties know what success looks like at 90 days.
+
+Manager
+
+Tab 3: State-Specific Compliance Quick Reference
+
+Federal forms are the same everywhere. State requirements vary — and missing one can trigger a fine or a wage claim. Here are the most common gotchas by state.
+
+State
+
+Extra Forms / Requirements
+
+Deadline
+
+California
+
+Wage Theft Prevention Act notice (must include pay rate, payday, employer name/address/phone, workers' comp carrier). Paid Sick Leave policy notice. Sexual Harassment Prevention training (within 6 months for 5+ employees).
+
+Wage notice: at time of hire. Harassment training: within 6 months.
+
+New York
+
+Wage Notice (LS 50 — pay rate, payday, regular vs overtime rate). Sexual Harassment Prevention Policy acknowledgment (required annually for ALL employees regardless of company size).
+
+Wage notice: at time of hire. Harassment policy: at time of hire + annually.
+
+Texas
+
+No state income tax (no state W-4). BUT: New Hire Reporting required within 20 calendar days of hire date — report to the Texas Attorney General's office. Workers' comp notice (if you carry it — Texas doesn't require it, but if you have it, you must notify).
+
+New hire report: within 20 days.
+
+Florida
+
+No state income tax. New Hire Reporting required within 20 days. Workers' comp notice required if you carry coverage.
+
+New hire report: within 20 days.
+
+Illinois
+
+State W-4 (IL-W-4). New Hire Reporting within 20 days. Sexual Harassment Prevention training required annually for all employees (regardless of company size).
+
+New hire report: within 20 days. Harassment training: annually.
+
+All states
+
+New Hire Reporting is a FEDERAL requirement — every state participates. Report within 20 days of hire. This is how the government enforces child support orders and detects unemployment fraud. It's not optional.
+
+Within 20 calendar days.
+
+Remote employees — same forms, different logistics
+
+If your new hire is remote, you still need every form above. The I-9 document verification (Section 2) is the tricky part: you must physically examine the original documents. Options: (a) use an authorized representative — any person you designate can examine the documents on your behalf (a notary, a local colleague, even a friend — USCIS allows this); (b) use a remote I-9 service (Equifax, Sterling); or (c) if you're under E-Verify, you may qualify for remote document examination under the new DHS rule (as of August 2023). For everything else: email the packet as fillable PDFs, require electronic signatures (DocuSign, HelloSign, or even a typed name with date), and do the Day 1 walkthrough over video call — screen-share each system, don't just send links.
+
+The "new hire buddy" system: why it works and how to set it up in 5 minutes
+
+Every question your new hire has on Day 2 — "Where do I find the shared drive?" "How do I submit my time?" "What time do people actually eat lunch?" — goes to you if there's no one else. You become the bottleneck, and the new hire feels like they're bothering the boss every 20 minutes. The fix is a buddy: a peer-level employee whose only job is to be the go-to person for the first 2 weeks.
+
+Who to pick:
+
+Someone who's been with you 6+ months, is well-liked, knows how things actually work (not just the official policy), and has bandwidth for 15-20 minutes a day of questions. NOT the owner or manager — the whole point is removing you as the bottleneck.
+
+What to tell them:
+
+"Your job for the next 2 weeks is to make sure [New Hire] has someone to ask besides me. Take them to lunch on Day 1. Check in at 10 AM and 3 PM every day. If they ask the same question twice, that's my fault for not documenting it — let me know."
+
+What NOT to do:
+
+Don't assign the busiest person on your team. Don't assign someone who's been here 3 months themselves. Don't skip this because "we're small and everyone talks to everyone" — the new hire doesn't know that yet. They're sitting at their desk wondering if it's okay to ask where the bathroom is.
+
+How to handle the "I forgot my voided check" problem
+
+Every. Single. Hire. Forgets the voided check. Here's the workflow that doesn't hold their first paycheck hostage:
+
+Day 1 fallback:
+
+If they forgot the voided check, have them log into their banking app on their phone and show you the account and routing numbers. Write them down on the direct deposit form. Have the employee initial next to the numbers to confirm they're correct. Submit to payroll — most providers accept this with a signed authorization.
+
+Day 2 follow-up:
+
+Send them a reminder email: "Please bring a voided check or a direct deposit letter from your bank by Friday. Your first payroll will process on [date] — if we don't have it by then, we'll issue a paper check for your first pay period."
+
+Alternative if their bank is online-only:
+
+Many online banks (Chime, Varo, Ally) don't offer paper checks. They CAN generate a "direct deposit form" or "account verification letter" from their app — usually under Account Details → Direct Deposit. Have them email it to you on the spot.
+
+The 90-day review: set expectations on Day 1, not Day 89
+
+The probationary review shouldn't be a surprise. On Day 1, give your new hire a 1-page document that answers these 5 questions:
+
+What does "doing a great job" look like at 90 days?
+
+Be specific — "closing 3 deals," "managing the schedule independently," "completing month-end close without errors."
+
+What does "not working out" look like?
+
+Also specific — "missing 3+ days without notice," "2+ client complaints about responsiveness." This isn't harsh; it's clarity.
+
+Who will give them feedback and how often?
+
+"I'll do a 15-minute check-in every Friday for the first month, then every other week. Your buddy will give you daily feedback on [specific task]."
+
+What happens at the 90-day review?
+
+"We'll sit down for 45 minutes. I'll share what's working and what needs improvement. You'll share the same. If we both agree it's a fit, we'll discuss compensation, benefits eligibility, and your goals for the next 6 months."
+
+When is the review scheduled?
+
+Set the calendar invite on Day 1. "Thursday, March 27, 2027, 10:00–10:45 AM." Now it's real, not theoretical.
+
+Free
+
+The Onboarding Packet + Spreadsheet System
+
+Best for:
+
+Businesses with 3–15 employees, hiring 2–6 people per year, currently using manila folders or nothing.
+
+Setup:
+
+60 minutes.
+
+Per-hire time:
+
+~3 hours of manager time (down from 12–18).
+
+Cost:
+
+$0.
+
+Prevents:
+
+$13,500–$22,500 per early-turnover replacement through structured onboarding.
+
+Includes: master tracking spreadsheet, 10-form packet with fillable templates, Day 1/Week 1/Month 1 timeline checklist, state-specific compliance quick reference, new-hire buddy system guide, and 90-day review template.
+
+Custom automation
+
+What Jobs Done Labs builds
+
+Best for:
+
+Businesses with 10–50 employees, hiring 6+ people per year, or operating in multiple states with varying compliance requirements.
+
+Setup:
+
+48 hours from kickoff to live.
+
+Per-hire time:
+
+~30 minutes of manager time — the system auto-generates the packet, sends form reminders, and tracks completion.
+
+Cost:
+
+$2,500–$7,000 one-time build.
+
+Pays for itself in:
+
+2–3 hires through reduced early-turnover risk + 15–20 hours per new hire of manager time recovered.
+
+Includes: auto-generated new-hire packets (pre-filled with employee name, position, start date), automated form reminders (Day 1, Day 3, Day 7 for missing items), I-9 deadline tracking with RED alerts, 90-day review auto-scheduling, payroll integration (Gusto/ADP/QuickBooks), and state-specific compliance checks for multi-state employers. Plus a 30-minute team training call.
+
+HR platform
+
+Gusto, Rippling, BambooHR, etc.
+
+Best for:
+
+Businesses with 25+ employees, dedicated HR staff, or complex benefits administration across multiple states.
+
+Cost:
+
+$6–$12/employee/month (Gusto), $8–$15/employee/month (Rippling), $5–$9/employee/month (BambooHR). For 25 employees: $150–$375/month.
+
+When it makes sense:
+
+When you have enough employees that the platform subscription costs less than the manager time you'd spend on manual onboarding — typically around 15–20 employees, or when you need automated benefits administration, PTO tracking, and compliance reporting that a spreadsheet can't handle. Below 15 employees, the free packet or custom automation delivers better ROI.
+
+How to keep your onboarding system current (the 15-minute quarterly review)
+
+Forms expire. Laws change. Your handbook gets stale. Set a recurring calendar reminder for the first Monday of January, April, July, and October. Spend 15 minutes checking:
+
+Form versions:
+
+Visit IRS.gov and USCIS.gov — check if the W-4 or I-9 has been updated. The I-9 expiration date is printed in the top right corner of the form. If it's expired, download the new one.
+
+State forms:
+
+Your state's Department of Revenue and Department of Labor websites. Look for updated withholding forms or new required notices.
+
+Minimum wage:
+
+25 states changed their minimum wage on January 1, 2026. Check yours — if your onboarding packet lists the wrong rate, fix it before your next hire.
+
+Handbook updates:
+
+Did you change your PTO policy? Add a remote work policy? Update the handbook, print new copies, and have ALL existing employees sign the updated acknowledgment — not just new hires.
+
+New hire feedback:
+
+Review the notes from your last 2-3 "what would you change about onboarding?" check-ins. If the same thing came up twice, fix it in the packet.
+
+Frequently Asked Questions
+
+How much does it cost to automate employee onboarding for a small business?
+
+JobsDone Labs builds custom employee onboarding automation typically in the $2,500–$7,000 range as a one-time build. At the low end, that's a smart form-and-tracker system that auto-generates the new-hire packet, sends form reminders, and tracks completion status. At the high end, it's a full system that integrates with your payroll provider (Gusto, ADP, QuickBooks), auto-fills state and federal forms, and manages the entire Day-1-through-Month-1 timeline with automated check-ins. The system pays for itself by preventing one bad hire from slipping through — replacing an employee who leaves in the first 90 days costs 30–50% of their annual salary. You can also start with our free onboarding packet immediately — no cost, no commitment — and upgrade when you're ready.
+
+How long does it take to set up an employee onboarding system?
+
+The free onboarding packet takes about 60 minutes to customize with your company's specific forms, handbook, and policies — download the templates, fill in your company information, print one master packet, and you're ready for your next hire same-day. A full custom automation from JobsDone Labs typically takes 48 hours from kickoff to live — we build the system, you review and approve it, and we train your team on a 30-minute call. There's no months-long implementation cycle; your next new hire walks into a fully automated onboarding experience by the end of the week.
+
+How does the $30K guarantee work for small business process automation?
+
+JobsDone Labs guarantees $30K+ in net profit recovery within 90 days of going live, or you pay nothing. For employee onboarding automation this typically comes from three sources: reduced early-turnover costs — replacing one employee who quits in the first 90 days costs $12,000–$25,000 in recruiting, training, and lost productivity, and structured onboarding cuts early turnover by 50%+; staff time reallocation — the manual onboarding process consumes 12–18 hours per new hire of owner/manager time that can be redirected to revenue-generating work; and compliance penalty avoidance — missing an I-9 deadline or misclassifying an employee can trigger fines of $250–$2,000 per violation. We document the baseline during your free audit so the improvement is measurable.
+
+What industries does JobsDone Labs build onboarding systems for?
+
+We build onboarding and HR automation systems across seven core industries: home services and trades (plumbing, HVAC, electrical, landscaping, cleaning), professional services (accounting firms, law firms, consulting agencies), healthcare and medical practices, logistics and trucking, manufacturing, retail and e-commerce, and mortgage and lending. Our onboarding systems are industry-aware — a plumbing company's onboarding includes safety and tool-checkout forms, a CPA firm's includes client confidentiality and CPE tracking, and a trucking company's includes DOT-mandated driver qualification files. If you hire people and currently onboard them with a manila folder, we can help.
+
+What's the ROI of an onboarding system vs hiring an HR person?
+
+Hiring a part-time HR coordinator costs $35,000–$50,000/year in salary, benefits, and payroll taxes — and at 3–8 employees, you don't have enough HR volume to justify a full-time person. The free onboarding packet costs $0 and cuts owner time spent per new hire from 12–18 hours to about 3 hours. A full custom automation from JobsDone Labs (one-time $2,500–$7,000) auto-generates the new-hire packet, sends form reminders, tracks completion, and manages the 90-day timeline — saving 15–20 hours per new hire of manager time plus reducing early-turnover risk. If you hire 4 people per year, that's roughly 60–80 hours of owner time recovered — at $75–150/hour owner effective rate, the automation pays for itself within the first 3 hires. Compared to hiring an HR person at $45K/year, the automation costs less than 2 months of that salary and doesn't require managing another employee.
+
+Free onboarding workflow audit
+
+We'll review your current hiring process, identify the forms and steps you're missing, estimate the cost of your last early-turnover replacement, and give you a 1-page blueprint for a complete onboarding system — free, 15 minutes, no obligation.
+
+Book a free audit →
+
+Related reading
+
+If you found this useful, you'll want these too:
+
+Admin Task Audit: Find Your 15 Wasted Hours a Week (Free Template)
+
+Your New Driver Just Climbed Into the Cab and Nobody Collected the I-9 — Free 15-Document Driver Onboarding Checklist
+
+Stop Chasing Client Documents: A Free System That Gets What You Need the First Time
+
+
+URL: https://www.jobsdonelabs.ai/blog/employee-onboarding-system-small-business-free/
+
+---
+
 # ERP Does Not Match Your Shop Floor — Here Is the Fix
 
 Manufacturing
@@ -21545,6 +22124,8 @@ Cut Quality Inspection Paperwork in Half: A Shop Floor Guide for Small Manufactu
 
 Three of Your 47 Suppliers Cause 80% of Your Line Stoppages — Free Supplier Quality Scorecard
 
+Your Machines Run at 40% of Capacity and You Can't Prove It — Free OEE Calculator
+
 Stop guessing what is eating your production capacity
 
 Jobs Done Labs builds custom downtime tracking, PM scheduling, and production visibility systems for small manufacturers — Google Sheets dashboards, automated OEE reporting, and CMMS integration that works at your scale. Free audit: we will map your current maintenance tracking (or lack of it), identify the 2-3 fixes with the highest ROI, and estimate how much capacity you are leaving on the table. No software pitch. Backed by the $30K-in-90-days guarantee: if we do not find at least $30K in recoverable production capacity, you pay nothing.
@@ -24365,6 +24946,8 @@ Your Shop Has 12 Machines But Only One Is The Bottleneck
 Three of Your 47 Suppliers Cause 80% of Your Line Stoppages — Free Supplier Quality Scorecard
 
 You're Throwing Away $21,000 in Aluminum Drops — Free Manufacturing Scrap Tracker
+
+Your Machines Run at 40% of Capacity and You Can't Prove It — Free OEE Calculator
 
 
 URL: https://www.jobsdonelabs.ai/blog/manufacturing-quality-metrics-defect-rate-fpy-tracker/
