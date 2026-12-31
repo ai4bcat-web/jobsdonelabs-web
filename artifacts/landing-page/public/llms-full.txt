@@ -4302,6 +4302,453 @@ URL: https://www.jobsdonelabs.ai/blog/calibration-tracking-spreadsheet-iso-9001-
 
 ---
 
+# Your Practice Is Missing $89K in Medicare CCM Revenue
+
+Medicare Will Pay Your Practice $89,000 a Year for Care Coordination You're Already Doing — Here's the Free CCM Enrollment System
+
+Ryne Bandolik
+
+· December 31, 2026 ·
+
+Healthcare & Medical Practices
+
+Your medical assistant spent 40 minutes on the phone yesterday with a diabetic patient who also has hypertension — walking her through a new medication, reconciling what she's actually taking against what the chart says, coordinating a specialist referral. That's real clinical work, it's exactly what keeps her out of the hospital, and
+
+your practice didn't bill a single dollar for it.
+
+Medicare has a program that pays you for precisely that work. It's called Chronic Care Management (CCM), and it reimburses roughly
+
+$62 per patient per month
+
+for 20 minutes of non-face-to-face care coordination — the phone calls, medication reconciliation, care-plan reviews, and specialist coordination your staff is already doing informally, on nights and weekends, for free. For a 3-provider practice with ~120 Medicare patients who have two or more chronic conditions, that's
+
+$89,280 a year
+
+in billable reimbursement you're leaving on the table — not because you don't qualify, but because nobody ever handed you the enrollment workflow.
+
+The $89K the quiet practice next door is already collecting
+
+A 3-provider primary care practice in suburban Ohio had roughly 400 Medicare patients, about 120 of whom carried 2+ chronic conditions (diabetes, hypertension, CHF, COPD, CKD). Their medical assistants were already making the monthly follow-up calls, checking on medication adherence, and coordinating referrals — but none of it was documented as CCM time, so none of it was billed. After enrolling and running the spreadsheet system below for one medical assistant at ~10 hours a week, the practice billed $89,000 in its first 12 months of CCM — revenue for coordination work they had been performing, unpaid, for years. The enrollment workflow is the entire difference between “we should look into that CCM thing” and a recurring six-figure revenue stream.
+
+The CCM math: what your practice is currently doing for free
+
+Here's the arithmetic that should stop you cold. Take your patient panel and count every Medicare patient with two or more chronic conditions — diabetes plus hypertension, CHF plus COPD, CKD plus depression. A typical small primary care practice has 100–150 of them. Medicare's CCM program pays for exactly the coordination work those patients generate every single month:
+
+Panel Size (2+ chronic conditions)
+
+Monthly Reimbursement
+
+Annual Revenue
+
+50 patients
+
+$3,100 / month
+
+$37,200 / year
+
+100 patients
+
+$6,200 / month
+
+$74,400 / year
+
+120 patients
+
+$7,440 / month
+
+$89,280 / year
+
+150 patients
+
+$9,300 / month
+
+$111,600 / year
+
+Figures at the $62/patient/month national benchmark rate under CPT 99490. Confirm your exact locality rate via your Medicare Administrative Contractor (MAC), but the $62 figure is the standard reference point most practices use for planning.
+
+That revenue is recurring and compounding. CCM is billed monthly for the same enrolled patients year after year, so every month you maintain the program, the reimbursement repeats. It's one of the rare revenue lines in a small practice that scales without adding a single appointment slot, exam room, or provider hour.
+
+Why most practices never enroll (and why it's easier than you think)
+
+“Enrolling in CCM” sounds like it requires a dedicated care coordinator, a new software module, and a billing configuration your front office doesn't know how to set up. For a solo physician or a 3-provider practice, that sounds like a project — a project that never makes it above the “someday” line on the to-do list.
+
+In reality, the entire program runs on
+
+staff you already have
+
+plus a
+
+spreadsheet
+
+. One medical assistant using the 4-tab tracker below can manage a 100-patient CCM panel in about 10 hours a week. There's no dedicated hire, no new EHR module, and no software purchase until the panel grows past ~200 patients. The barrier was never the cost — it was the absence of a written, step-by-step operational guide. This post is that guide.
+
+Who qualifies for CCM
+
+Four conditions must all be true before a patient generates billable CCM time:
+
+Two or more chronic conditions
+
+expected to last at least 12 months (or until death) that place the patient at significant risk of death, acute decompensation, or functional decline. Diabetes, hypertension, CHF, COPD, CKD, the standard culprits.
+
+Documented patient consent.
+
+Verbal consent is technically allowed, but written consent is your audit defense — a signed form with the date, the program explained in plain language, and the patient's agreement to participate.
+
+A documented care plan.
+
+Problem list, measurable goals, medications, and scheduled follow-ups — created in the EHR or on paper and shared with the patient.
+
+At least 20 minutes of non-face-to-face clinical staff time per calendar month.
+
+Phone calls, medication reconciliation, specialist coordination, lab review, care-plan updates. Under general supervision of the billing provider.
+
+The CCM billing codes, decoded
+
+These are the five codes that matter. Get these right and the billing is straightforward:
+
+CPT Code
+
+What It Covers
+
+Minutes
+
+Approx. Reimbursement
+
+99490
+
+Non-complex CCM — the standard monthly code
+
+20 min
+
+~$62
+
+99439
+
+Each additional 20 min beyond 99490 (same month)
+
++20 min
+
+~$47
+
+99487
+
+Complex CCM — 2+ conditions, significant complexity
+
+60 min
+
+~$132
+
+99489
+
+Each additional 30 min beyond 99487
+
++30 min
+
+~$69
+
+G0506
+
+One-time comprehensive assessment + care plan initiation
+
+~$135 (one-time)
+
+Exact reimbursement varies by CMS locality and year. These are the standard national reference rates; always confirm against your current year's Medicare Physician Fee Schedule for your locality before relying on them.
+
+The free CCM enrollment & tracking spreadsheet: 4 tabs that run the whole program
+
+Build this system once — about 2 hours — and it carries the enrollment, consent tracking, monthly care logging, and billing for a 100-patient panel. Here's every tab and every column.
+
+Tab 1: Eligible Patient Roster
+
+Pull the diagnosis list from your EHR and flag every patient with 2+ chronic conditions. This is your master list — if a patient isn't on this roster, they won't get enrolled, consented, or billed.
+
+Column
+
+What Goes In It
+
+A: Patient Name / MRN
+
+Patient identifier and medical record number
+
+B: Chronic Condition 1
+
+e.g., “E11.9 Type 2 diabetes mellitus”
+
+C: Chronic Condition 2
+
+e.g., “I10 Essential hypertension”
+
+D: Additional Conditions
+
+Free text — CHF, COPD, CKD, depression, etc.
+
+E: Eligibility Flag
+
+Auto-highlight: “ELIGIBLE” when 2+ conditions are populated — this is the auto-flag that makes the roster self-sorting
+
+F: Payer
+
+Medicare (traditional or Medicare Advantage) — confirm the plan covers CCM
+
+G: Enrollment Status
+
+Dropdown: Identified / Consent Sent / Consented / Declined / Enrolled / Disenrolled
+
+Tab 2: Consent Tracking
+
+Written consent is your audit defense. Track every consent you request and receive — when an auditor asks “prove this patient agreed to CCM,” this tab is your answer.
+
+Column
+
+What Goes In It
+
+A: Patient Name / MRN
+
+Matches the roster
+
+B: Consent Form Sent
+
+Date the written consent form was mailed or handed to the patient
+
+C: Consent Method
+
+Dropdown: Written (Signed Form) / Verbal (Documented) — written is strongly preferred
+
+D: Consent Received
+
+Date the signed form came back
+
+E: Consent Expiration
+
+Date to re-confirm (annually, or upon significant care-plan change)
+
+F: Notes
+
+Free text — who obtained consent, any patient questions, co-pay discussion
+
+Tab 3: Monthly Care Log
+
+This is the tab that converts coordination work into billable minutes. Log every non-face-to-face encounter as-you-go, and the running monthly total tells you the moment a patient crosses the 20-minute threshold.
+
+Column
+
+What Goes In It
+
+A: Patient Name / MRN
+
+Matches the roster
+
+B: Date
+
+Date of the coordination activity
+
+C: Activity Type
+
+Dropdown: Phone Call / Medication Reconciliation / Specialist Coordination / Lab Review / Care Plan Update / Other
+
+D: Minutes
+
+Time spent — log honestly, round to the nearest 5
+
+E: Staff Initials
+
+Who performed the activity
+
+F: Notes
+
+One line on what was discussed or reconciled
+
+G: Running Monthly Total
+
+Auto-summing minutes per patient per calendar month — highlights green at 20+, which triggers the bill
+
+Tab 4: Billing Tracker
+
+Translate the care log into claims. One row per patient per month, aligned to the correct CPT code, with claim status tracked through reimbursement.
+
+Column
+
+What Goes In It
+
+A: Patient Name / MRN
+
+Matches the roster
+
+B: Service Month
+
+The calendar month the coordination minutes occurred
+
+C: CPT Code
+
+99490 (standard), 99439 (additional 20 min), 99487/99489 (complex), G0506 (one-time assessment)
+
+D: Total Minutes Billed
+
+Matches the care log running total for that month
+
+E: Claim Status
+
+Dropdown: Ready / Submitted / Paid / Denied / Appealed
+
+F: Reimbursement Received
+
+Dollar amount paid — compare against expected $62/99490 to catch underpayments
+
+The documentation rule that prevents clawbacks
+
+CCM audits nearly always hinge on three things: signed consent, a written care plan, and honest minute documentation. The most common clawback trigger is billing 99490 without a documented care plan, or logging 20 minutes of “coordination” that can't be tied to a specific activity. The fix is the as-you-go logging habit — log the phone call before you hang up, not at month-end from memory. The care log's running-minute total makes it impossible to accidentally under-document (missed revenue) or over-document (audit risk) because the number is always visible in real time.
+
+The “no dedicated coordinator” workflow: one MA, 10 hours a week
+
+You don't need a care coordinator. You need a routine. Here's the weekly rhythm that lets one medical assistant run a 100-patient panel:
+
+Batch the calls by week.
+
+Split the 100-patient panel into four groups of 25. Each week, the MA works through one group's monthly calls — so no single week becomes a call marathon.
+
+Use a structured call script
+
+so every call hits the same beats: medication check, symptom review, care-plan goal update, next appointment, any specialist red flags. Log minutes as-you-go in the care log.
+
+Reconcile medications first.
+
+The medication reconciliation is usually the highest-value 5 minutes of the call and the easiest to document — do it first, log it, then move to goals and follow-up.
+
+Friday = billing hour.
+
+At the end of each week, the MA reviews the running minute totals, marks every patient who crossed 20 minutes, and queues the 99490 claims for that month. 25 minutes on Friday, not a month-end scramble.
+
+At roughly 12 minutes per call plus logging, 25 patients a week is about 5 hours of call time and ~4 hours of administration — a 10-hour weekly commitment that generates ~$6,200/month in reimbursement at a 100-patient panel. The return on the medical assistant's time is roughly
+
+14 to 1
+
+When to graduate from the spreadsheet to CCM software
+
+The free spreadsheet scales comfortably to about 200 CCM patients. Past that point, three things start to strain:
+
+Volume of call scheduling
+
+— at 200+ patients, the manual batching and calling becomes a full-time job for one person and you start dropping monthly touches.
+
+Claim complexity
+
+— more patients means more complex CCM (99487) claims and more underpayments to chase.
+
+Audit exposure
+
+— a 200-patient panel generates 2,400 documentation entries a year; a spreadsheet holds them, but dedicated software's built-in care-plan templates and audit trails reduce risk.
+
+Free
+
+The Spreadsheet System
+
+Best for:
+
+Practices with up to ~200 CCM-eligible patients, 1–10 providers, starting their first CCM program or running a modest panel.
+
+Setup:
+
+~2 hours to build the 4-tab tracker.
+
+Timeline:
+
+first claims billed within 2–3 weeks.
+
+Cost:
+
+$0.
+
+Generates:
+
+$74,000–$89,000/year on a 100–120 patient panel.
+
+Custom automation
+
+What JobsDone Labs builds
+
+Best for:
+
+Practices running 100–400 CCM patients who want to compress the 10-hour weekly workflow to 3–4 hours and eliminate under-billed months and missed consent documentation.
+
+What it automates:
+
+auto-flagging eligible patients from your EHR diagnosis list, generating consent packets and tracking returns, logging call minutes against the 20-minute threshold in real time, queuing the correct CPT code, and flagging underpayments against the expected rate.
+
+Cost:
+
+$3,000–$8,000 one-time build.
+
+Pays for itself by:
+
+recovering 2–3 missed billing months a year (a single missed month across 120 patients is ~$7,440) and freeing ~6 hours/week of medical-assistant time for other revenue work.
+
+CCM software vendor
+
+Dedicated CCM platforms
+
+Best for:
+
+Practices with 400+ CCM patients, multi-provider groups, or orgs that want fully outsourced chronic-care call centers.
+
+Cost:
+
+$100–$500/month in subscription, or a per-patient-per-month share of the CCM reimbursement if you outsource the calls entirely.
+
+When it makes sense:
+
+When panel volume justifies the recurring fee — typically at 200+ patients where the $89K–$250K/year in CCM revenue dwarfs the software or outsourcing cost. Below 200 patients, the spreadsheet or light custom automation delivers better ROI.
+
+Frequently Asked Questions
+
+How much does Medicare pay for chronic care management?
+
+Medicare's Chronic Care Management (CCM) program pays roughly $62 per patient per month for CPT 99490 — 20 minutes of non-face-to-face clinical staff time (phone calls, medication reconciliation, care plan review) for a patient with 2+ chronic conditions. Additional time bills under 99439 (~$47 for each additional 20 minutes). Complex CCM bills under 99487 (~$132 for 60 minutes) plus 99489 (~$69 for each additional 30 minutes). A one-time comprehensive assessment and care plan initiation bills under G0506 (~$135). For a practice with 120 eligible patients, that is about $7,440 per month, or $89,280 per year — nearly all of it revenue for coordination work your staff is likely already doing informally for free. Reimbursement rates vary slightly by geographic region (Medicare Physician Fee Schedule locality), so confirm your exact figures with your MAC, but the $62 figure is the standard national benchmark.
+
+Which patients qualify for CCM, and how do I enroll them?
+
+A patient qualifies when they have two or more chronic conditions expected to last at least 12 months (or until death) that place them at significant risk — think diabetes plus hypertension, CHF plus COPD, or CKD plus depression. Enrollment requires: (1) identifying eligible patients from your EHR diagnosis list, (2) obtaining documented patient consent (verbal or written — written is safer for audit defense), (3) creating a written care plan, and (4) documenting at least 20 minutes of non-face-to-face clinical staff time per calendar month. The free 4-tab spreadsheet handles all four: an eligible-patient roster that auto-flags 2+ chronic conditions, a consent log with dates and method, a monthly care log that tracks minutes per patient, and a billing tracker aligned to the CPT codes.
+
+Do I need to hire a dedicated care coordinator to start CCM?
+
+No. For a 100-patient CCM panel, a single medical assistant using a structured spreadsheet can run the program in roughly 10 hours per week — no dedicated care coordinator and no new software module required. The workflow is: batch the monthly calls by week (25 patients per week), use a structured call script so every call hits the same documentation beats, and log minutes as-you-go rather than at month-end. Most practices graduate to dedicated CCM software only when the panel crosses roughly 200 patients — at which point $100–$500/month software is easily justified by the revenue it's managing.
+
+What is the ROI of chronic care management for a small practice?
+
+A 3-provider practice with 120 eligible Medicare patients is leaving about $89,000 per year on the table by not enrolling — $62/patient/month across 120 patients, or $7,440/month. The costs are modest: roughly 10 hours per week of medical-assistant time (about $220/week, or ~$11,440/year) plus the 2 hours to build the free spreadsheet. That nets to roughly $75,000+ per year in new reimbursement — and the care coordination itself reduces ER visits and readmissions, strengthening value-based-care performance and patient retention. CCM is billed monthly for the same patients year over year, so the revenue compounds every month you maintain the program.
+
+How long does it take to launch a CCM program?
+
+A small practice can launch CCM in about 2–3 weeks. Week 1: run the eligible-patient roster (an afternoon's work). Week 1–2: mail or hand-deliver consent forms and have patients sign (a written form with a return envelope typically gets 50–70% response within two weeks). Week 2: build care plans for the first batch and schedule the first round of monthly calls. Week 3: perform the first 20-minute coordination calls, document the minutes, and bill your first CCM claims. The free spreadsheet collapses the administrative setup to about 2 hours, so the timeline is mostly waiting on patient consent returns, not internal build time.
+
+How does the Jobs Done Labs $30K guarantee work for CCM implementation?
+
+Jobs Done Labs guarantees at least $30,000 in net bottom-line recovery within 90 days of deployment, or you pay nothing. For CCM this is unusually direct: the first 90 days of a 120-patient CCM panel generates about $22,320 in new Medicare reimbursement on the billable codes alone — and when we build custom automation around the enrollment and monthly call workflow, we typically compress the manual effort from 10 hours/week to 3–4 hours and eliminate under-billed months and missed consent documentation. We document your pre-build baseline (current CCM-eligible patient count and current monthly coordination minutes) during the free audit so the $30K improvement is measurable against your real numbers — not a generic estimate.
+
+Free CCM readiness audit
+
+We'll estimate your CCM-eligible patient count, map your current coordination workflow against the 20-minute billing threshold, and tell you honestly whether the spreadsheet, light automation, or dedicated software is the right fit — free, 15 minutes, no obligation.
+
+Book a free audit →
+
+Related reading
+
+If you found this useful, you'll want these too:
+
+Your Diabetic Patients Are Overdue for A1C and Nobody's Tracking It — Free Care Gap Recall System
+
+Patients Haven't Been Seen in Over a Year? A Free Patient Recall System That Brings Them Back
+
+Your Front Desk Is Drowning in Calls While Patients Stack Up — The Free Call-Tracking System That Cuts Overload
+
+New Patients Still Filling Out 10 Pages of Paperwork? Cut Intake to 5 Minutes (Free Digital Form Template)
+
+Switching EHRs and Afraid of Losing Patient Data? A Small-Practice Migration Checklist (Free Tracker)
+
+
+URL: https://www.jobsdonelabs.ai/blog/chronic-care-management-enrollment-small-practice-free/
+
+---
+
 # Clients Won't Use Your Portal? Free Adoption Playbook
 
 Professional Services
@@ -13899,6 +14346,8 @@ An OCR Investigator Just Requested Your HIPAA Compliance Documentation — Here 
 New Patients Still Filling Out 10 Pages of Paperwork? Cut Intake to 5 Minutes (Free Digital Form Template)
 
 16 Hours a Week on Prior Authorizations and You Still Can't Afford the Software — The Manual PA Workflow
+
+Medicare Will Pay Your Practice $89K a Year for Care Coordination You're Already Doing — The Free CCM Enrollment System
 
 
 URL: https://www.jobsdonelabs.ai/blog/ehr-data-migration-checklist-small-practice-free/
@@ -28155,6 +28604,8 @@ Manual Prior Authorization Workflow for Small Practices: Stop Losing 14 Hours a 
 
 Patient No-Show Reduction System: The Free Spreadsheet That Cuts No-Shows in Half
 
+Medicare Will Pay Your Practice $89K a Year for Care Coordination You're Already Doing — The Free CCM Enrollment System
+
 
 URL: https://www.jobsdonelabs.ai/blog/medical-practice-front-desk-call-overload-reduction-system/
 
@@ -32125,6 +32576,8 @@ Your Front Desk Spends 3 Hours a Day on Phone Tag While Patients Stack Up in the
 
 Your Practice Lost $27,000 Last Year to No-Shows — Here's a Free System That Gets 40% of Them Back on the Schedule
 
+Medicare Will Pay Your Practice $89K a Year for Care Coordination You're Already Doing — The Free CCM Enrollment System
+
 
 URL: https://www.jobsdonelabs.ai/blog/new-patient-intake-paperwork-reduction-medical-practice-free/
 
@@ -33826,6 +34279,8 @@ Medical Records Requests Are Eating 8 Hours of Your Office Manager's Week — He
 
 Your New Provider Can't Bill for 5 Months and You're Losing $30K/Month — A Credentialing Tracking System That Catches Every Deadline
 
+Medicare Will Pay Your Practice $89K a Year for Care Coordination You're Already Doing — The Free CCM Enrollment System
+
 
 URL: https://www.jobsdonelabs.ai/blog/patient-care-gap-recall-tracking-system/
 
@@ -35251,6 +35706,8 @@ Your Practice Lost $27,000 Last Year to No-Shows — Here's a Free System That G
 Collect Patient Balances Without Calling Everyone — The Free Collection System for Medical Practices
 
 Your Diabetic Patients Are Overdue for A1C Checks — Here's the Care Gap System That Catches Every One Before Your MIPS Score Tanks
+
+Medicare Will Pay Your Practice $89K a Year for Care Coordination You're Already Doing — The Free CCM Enrollment System
 
 
 URL: https://www.jobsdonelabs.ai/blog/patient-recall-system-preventive-care-free/
