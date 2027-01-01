@@ -1,0 +1,375 @@
+<!-- post-tag: Retail & E-Commerce -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Inventory Says 47 But the Shelf Has 9 | Jobs Done Labs</title>
+  <meta name="description" content="Sold a bundle? Your system deducts the kit SKU but not the parts inside. Ghost inventory causes oversells. Free BOM spreadsheet tracks true component counts." />
+  <link rel="canonical" href="https://www.jobsdonelabs.ai/blog/product-bundling-kitting-inventory-management-spreadsheet-free/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.jobsdonelabs.ai/blog/product-bundling-kitting-inventory-management-spreadsheet-free" />
+  <meta property="og:title" content="Your Inventory Says 47 But the Shelf Has 9 | Jobs Done Labs" />
+  <meta property="og:description" content="Sold a bundle? Your system deducts the kit SKU but not the parts inside. Ghost inventory causes oversells. Free BOM spreadsheet tracks true component counts." />
+  <meta property="og:image" content="https://www.jobsdonelabs.ai/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:site_name" content="Jobs Done Labs" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your Inventory Says 47 But the Shelf Has 9 | Jobs Done Labs" />
+  <meta name="twitter:description" content="Sold a bundle? Your system deducts the kit SKU but not the parts inside. Ghost inventory causes oversells. Free BOM spreadsheet tracks true component counts." />
+  <meta name="twitter:image" content="https://www.jobsdonelabs.ai/og-image.png" />
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Your Inventory Says 47 But the Shelf Has 9 — The Bundle Inventory System That Actually Deducts Components",
+    "description": "Your ecommerce store sells product bundles and kits but your inventory system only deducts the bundle SKU, not the components inside. Ghost inventory numbers cause oversells. Free spreadsheet tracks Bill of Materials component-level deductions so inventory counts are always accurate.",
+    "author": {
+      "@type": "Person",
+      "name": "Ryne Bandolik"
+    },
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.jobsdonelabs.ai/blog/product-bundling-kitting-inventory-management-spreadsheet-free/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Jobs Done Labs"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does my inventory show 47 units when only 9 are actually on the shelf?",
+        "acceptedAnswer": { "@type": "Answer",
+          "text": "This happens because your order management system deducts from the bundle SKU when a bundle sells, but does not deduct from the individual component SKUs inside it. If a Starter Kit contains cleanser, moisturizer, and SPF and you sell 38 kits, your system shows 38 fewer kits but ZERO fewer cleansers, moisturizers, or SPF units. The cleanser count still says 47 because those 38 sales were never subtracted from the component. The result is phantom inventory and you oversell products you cannot fulfill. The fix is a Bill of Materials spreadsheet that deducts from components every time a bundle sells."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I track inventory for product bundles and kits without buying software?",
+        "acceptedAnswer": { "@type": "Answer",
+          "text": "A free Google Sheets Bill of Materials tracker handles component-level inventory deduction without any paid software. You set up a Product Master tab listing every SKU and its type, a BOM Builder tab defining which components go into each bundle, and a Bundle Sale Log where you record each bundle order. When a bundle sells, the spreadsheet looks up the BOM and deducts from each component SKU. The Inventory Reconciliation tab shows true available inventory. This takes about two hours to set up and works for stores with up to roughly 50 bundles and 500 component SKUs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a BOM (Bill of Materials) for ecommerce product bundles?",
+        "acceptedAnswer": { "@type": "Answer",
+          "text": "A Bill of Materials for ecommerce is a recipe for each bundle SKU listing component SKUs and quantities. For example, a Morning Routine Set has a BOM of 1x cleanser, 1x moisturizer, 1x SPF. When a customer orders the bundle, the BOM tells you to deduct one from each component, not from the bundle SKU. The bundle SKU exists for order management and revenue tracking only. Component SKUs drive purchasing, warehouse picking, and inventory accuracy. Without a BOM, every bundle sale creates ghost inventory."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does bundle inventory management software cost?",
+        "acceptedAnswer": { "@type": "Answer",
+          "text": "Shopify Bundles app is free for up to 3 bundles, then approximately $29/month. WooCommerce bundle plugins range from $49 to $129/year. Full inventory systems like Cin7 or Skubana start at roughly $300/month for businesses over $2M revenue. Our free Google Sheets template costs $0 and handles up to 50 bundle SKUs for stores testing bundling or running a modest program. When bundle volume grows past daily manual entry, that is the signal to upgrade."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.jobsdonelabs.ai/"
+    },{
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.jobsdonelabs.ai/blog/"
+    },{
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Your Inventory Says 47 But the Shelf Has 9"
+    }]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Anton&display=swap" rel="stylesheet">
+  <style>
+    :root { --cream:#F4EFE3; --ink:#0B0D12; --accent:#1466FF; --muted:rgba(11,13,18,.45); --line:rgba(11,13,18,.1); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--cream); color:var(--ink); font-family:'Hanken Grotesk',system-ui,sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+    nav.top { display:flex; align-items:center; justify-content:space-between; padding:20px 24px; max-width:1100px; margin:0 auto; }
+    nav.top a.logo { font-family:'Anton',sans-serif; font-size:20px; color:var(--ink); text-decoration:none; letter-spacing:.01em; }
+    nav.top a.cta { background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:14px; padding:10px 18px; border-radius:50px; }
+    .kicker { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; padding:5px 11px; margin-bottom:18px; }
+    h1 { font-family:'Anton',sans-serif; font-size:clamp(2rem,5vw,3rem); line-height:1.1; letter-spacing:-0.01em; margin-bottom:18px; }
+    .byline { font-size:14px; color:var(--muted); margin-bottom:24px; }
+    .byline a { color:var(--muted); text-decoration:none; border-bottom:1px solid rgba(11,13,18,.25); }
+    .byline a:hover { color:var(--accent); border-color:var(--accent); }
+    h2 { font-family:'Anton',sans-serif; font-size:clamp(1.4rem,3vw,1.9rem); line-height:1.15; margin:44px 0 14px; }
+    h3 { font-size:1.1rem; font-weight:800; margin:28px 0 8px; }
+    p { margin-bottom:16px; font-size:17px; }
+    ul, ol { margin:0 0 16px 22px; }
+    li { margin-bottom:8px; font-size:17px; }
+    .takeaways { background:#fff; border-left:4px solid var(--accent); padding:20px 22px; margin:0 0 32px; }
+    .takeaways strong { display:block; font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
+    .callout { background:#fff; border-left:4px solid var(--accent); padding:20px 22px; margin:28px 0; }
+    .cta-box { background:var(--ink); color:var(--cream); padding:36px 32px; margin-top:56px; }
+    .cta-box h2 { color:var(--cream); margin-top:0; }
+    .cta-box a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; padding:14px 26px; border-radius:50px; margin-top:8px; }
+    .faq, .faq-section { margin-top:56px; }
+    .faq h3 { margin-top:24px; }
+    .related-reading { margin-top:48px; border-top:1px solid var(--line); padding-top:32px; }
+    .related-reading h2 { font-family:'Anton',sans-serif; font-size:1.3rem; margin:0 0 20px; }
+    a { color:var(--accent); }
+    .comparison table { width:100%; border-collapse:collapse; font-size:16px; margin:16px 0; }
+    .comparison th { text-align:left; font-weight:800; font-size:13px; letter-spacing:0.04em; text-transform:uppercase; padding:12px 10px 8px; border-bottom:2px solid var(--accent); }
+    .comparison td { padding:10px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    .comparison tr:last-child td { border-bottom:none; }
+    .checklist { background:#fff; padding:22px 24px; margin:28px 0; }
+    .checklist h3 { margin-top:0; }
+    .checklist li { margin-bottom:12px; }
+    footer { text-align:center; font-size:13px; color:rgba(11,13,18,.45); padding:24px; }
+    footer a { color:inherit; }
+  </style>
+  <script defer data-domain="jobsdonelabs.ai" src="https://plausible.io/js/script.js"></script>
+</head>
+<body>
+  <nav class="top">
+    <a class="logo" href="/">JOBS DONE LABS</a>
+    <a class="cta" href="/contact">Book a free audit</a>
+  </nav>
+  <main class="wrap">
+    <article>
+      <img src="https://images.unsplash.com/photo-1553729459-afe8e5be5a8e?w=1200&q=80" alt="Product bundle inventory spreadsheet showing component-level deduction tracking for an ecommerce store managing kits and bundles" class="post-hero" style="width:100%;max-height:400px;object-fit:cover;border-radius:8px;margin-bottom:2rem" loading="lazy" />
+
+      <span class="kicker">Retail &amp; E-Commerce</span>
+      <h1>Your Inventory Says 47 But the Shelf Has 9 — The Bundle Inventory System That Actually Deducts Components</h1>
+      <p class="byline">By <a href="/about/ryne-bandolik/">Ryne Bandolik</a> &middot; Jobs Done Labs &middot; January 1, 2027</p>
+
+      <div class="takeaways">
+        <strong>Key takeaways</strong>
+        <p style="margin:0">When your ecommerce store sells a bundle, most systems deduct from the bundle SKU only — not the components inside. After 38 bundle sales, inventory says 47 cleansers remain but only 9 are physically on the shelf. The rest are ghosts. This free Bill of Materials spreadsheet tracks component-level deductions so your inventory counts are always accurate, your purchasing orders the right quantities, and your warehouse never oversells a product that does not exist. Set it up in two hours, zero dollars.</p>
+      </div>
+
+      <h2>The Ghost Inventory Problem: When Bundle Sales Create Products That Do Not Exist</h2>
+
+      <p>A skincare brand sells a Morning Routine Set — cleanser plus moisturizer plus SPF — for sixty-five dollars. It is their number three seller. In the last three months they have sold four hundred and twelve of these sets. Their order management system shows BUNDLE-001 inventory down by four hundred twelve. But the component SKUs — CLEAN-001, MOIST-001, SPF-001 — have not changed at all.</p>
+
+      <p>The inventory dashboard says there are forty-seven cleansers on the shelf. The warehouse goes to pick a cleanser for a single-item order and finds nine — because thirty-eight of the units the system counted were sold inside bundles and nobody ever told the system.</p>
+
+      <p>This is ghost inventory. It happens to every ecommerce brand that sells bundles, kits, gift sets, subscription boxes, or any assembled product where one sale should deduct from multiple SKUs. The dashboard lies, purchasing orders the wrong quantities, the warehouse oversells, and customers get cancellation emails for products they already paid for.</p>
+
+      <div class="callout">
+        <p style="font-weight:700; margin-bottom:6px">The ghost inventory math, in one transaction:</p>
+        <p style="margin:0">Customer orders Morning Routine Set → system deducts 1 from BUNDLE-001 → system deducts 0 from CLEAN-001, MOIST-001, SPF-001 → cleanser inventory now overstated by 1 unit → repeat 38 times → inventory says 47, shelf has 9</p>
+      </div>
+
+      <h2>Why Most Ecommerce Platforms Do Not Handle Bundle Component Deduction</h2>
+
+      <p>Shopify, WooCommerce, Amazon, and most ecommerce platforms treat bundles in one of two ways — and neither one solves the component deduction problem:</p>
+
+      <div class="comparison">
+        <table>
+          <thead>
+            <tr><th>Platform Approach</th><th>What It Does</th><th>What It Does NOT Do</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bundle as a single product</strong></td>
+              <td>Creates one SKU for the bundle. Inventory tracks that single SKU. When the bundle sells, that SKU count goes down.</td>
+              <td>Does NOT deduct from the components inside the bundle. Your cleanser count stays the same whether you sell it alone or as part of forty bundles.</td>
+            </tr>
+            <tr>
+              <td><strong>Bundle as a virtual grouping</strong></td>
+              <td>Displays the bundle on the product page as a collection of products. The customer sees all three items. At checkout, the system adds all three SKUs to the order.</td>
+              <td>Components ARE deducted — but the bundle does not appear as a single line item in reporting, your bundle revenue is not tracked separately, and customers see three line items on the packing slip, which confuses warehouse pickers and creates returns.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Neither approach gives you what you actually need: one sale of BUNDLE-001 deducts from the bundle SKU for revenue tracking AND deducts from each component SKU for inventory accuracy. That is the BOM (Bill of Materials) approach — and it is what the free spreadsheet does.</p>
+
+      <h2>The Three Inventory Types: Not All SKUs Behave the Same Way</h2>
+
+      <p>Before you build a bundle tracking system, you need to classify every SKU in your catalog into one of three types. The deduction rules are different for each:</p>
+
+      <div class="comparison">
+        <table>
+          <thead>
+            <tr><th>Inventory Type</th><th>Definition</th><th>Deduction Rule</th><th>Example</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Standalone</strong></td>
+              <td>Sold individually and may also be sold inside bundles. Most of your SKUs are this type.</td>
+              <td>Deduct from this SKU when sold individually AND when a bundle containing it is sold.</td>
+              <td>CLEAN-001: sold as a single product for thirty dollars AND included in the Morning Routine Set</td>
+            </tr>
+            <tr>
+              <td><strong>Bundle-Only</strong></td>
+              <td>Never sold individually. Exists only as the bundle wrapper — the packaging, the insert card, the outer box.</td>
+              <td>Deduct from this SKU only when the bundle is sold. Not tracked as a component for any other bundle.</td>
+              <td>BUNDLE-BOX-001: the gift box that holds the Morning Routine Set components. Customers never buy just the box.</td>
+            </tr>
+            <tr>
+              <td><strong>Component-Only</strong></td>
+              <td>Sold individually, never inside a bundle. May be a raw material or an accessory that never gets bundled.</td>
+              <td>Deduct only when sold individually. Ignore for bundle component deductions.</td>
+              <td>GIFT-WRAP-001: an add-on gift wrap service sold at checkout, never bundled with products</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Your Product Master tab in the spreadsheet captures this classification. It is the foundation — if a SKU is tagged as Standalone but actually goes into three different bundles, the spreadsheet cannot deduct it correctly. Spend the time on this classification. It is the difference between a system that works and a system that creates new ghost inventory.</p>
+
+      <h2>Free Bundle and Kitting Inventory Tracker — How It Works</h2>
+
+      <p>This Google Sheets template handles component-level inventory deduction for stores with up to roughly fifty bundle SKUs and five hundred component SKUs. It has five tabs:</p>
+
+      <ul>
+        <li><strong>Product Master:</strong> One row per SKU. Columns: SKU code, product name, type (standalone/bundle/component-only/bundle-only), unit cost, selling price, current physical count. This is the source of truth for every product in your catalog.</li>
+        <li><strong>BOM Builder:</strong> For each bundle SKU, list every component SKU and quantity. Morning Routine Set → 1x CLEAN-001, 1x MOIST-001, 1x SPF-001. The BOM is the recipe. When a bundle sells, the spreadsheet reads this tab to know what to deduct.</li>
+        <li><strong>Bundle Sale Log:</strong> Record every bundle sale here. One row per order: date, order number, bundle SKU, quantity sold. Entering a sale triggers the component deduction — the sheet looks up the BOM, multiplies by quantity, and deducts from each component in the Product Master.</li>
+        <li><strong>Inventory Reconciliation:</strong> The true picture. Shows physical count minus allocated to bundles minus sold individually equals available to sell. A negative number means oversell risk — the spreadsheet flags it in red. This is the tab you check before running ads, launching a promotion, or restocking a channel.</li>
+        <li><strong>Oversell Alert:</strong> Auto-flags any SKU where available-to-sell drops below zero across channels. Shows which bundles consumed the inventory so you can trace the ghost back to its source.</li>
+      </ul>
+
+      <div class="checklist">
+        <h3>First-time setup — approximately two hours</h3>
+        <ol>
+          <li><strong>Export your product catalog</strong> from Shopify (Products → Export) or your platform. You need SKU, product name, and current inventory count for every item.</li>
+          <li><strong>Classify every SKU</strong> as standalone, bundle, component-only, or bundle-only. This takes the most time. Be thorough — a misclassified SKU creates the same ghost inventory problem the spreadsheet is designed to fix.</li>
+          <li><strong>Build your BOMs.</strong> For each bundle, open the product page or your assembly instructions and list every component. Include the exact quantity per bundle. If the Morning Routine Set includes a 2 oz cleanser but you also sell a 4 oz cleanser separately under a different SKU, make sure you are mapping the right SKU.</li>
+          <li><strong>Enter starting inventory counts.</strong> Do a physical count of every component SKU. Do not trust the system numbers — the whole point of this spreadsheet is that the system numbers are wrong. Start from physical reality.</li>
+          <li><strong>Set up your weekly ritual.</strong> Book thirty minutes every Friday to enter the week's bundle sales, spot-check three component SKUs against the physical shelf, and review the Oversell Alert tab. The spreadsheet is only accurate if it is maintained.</li>
+        </ol>
+      </div>
+
+      <h2>The Bundle Sale Deduction Workflow, Step by Step</h2>
+
+      <p>Here is exactly what happens when a customer orders a Morning Routine Set and you enter it into the spreadsheet:</p>
+
+      <ol>
+        <li><strong>Order placed:</strong> Customer orders one Morning Routine Set (BUNDLE-001) for sixty-five dollars through your Shopify store.</li>
+        <li><strong>Log the sale:</strong> You enter the Bundle Sale Log with the date, order number, BUNDLE-001, and quantity of one.</li>
+        <li><strong>BOM lookup:</strong> The spreadsheet looks up BUNDLE-001 in the BOM Builder and finds three components: CLEAN-001 (qty 1), MOIST-001 (qty 1), SPF-001 (qty 1).</li>
+        <li><strong>Component deduction:</strong> It deducts one unit from each component SKU in the Product Master. CLEAN-001 goes from forty-seven to forty-six. MOIST-001 goes from thirty-one to thirty. SPF-001 goes from twenty-two to twenty-one.</li>
+        <li><strong>Bundle deduction:</strong> BUNDLE-001 goes from fourteen to thirteen — tracked separately so you can report bundle revenue.</li>
+        <li><strong>Reconciliation update:</strong> The Inventory Reconciliation tab recalculates available-to-sell for every component. The cleanser number now matches physical reality.</li>
+      </ol>
+
+      <p>This entire workflow takes about thirty seconds per bundle order. For a store selling ten to twenty bundles per day, that is five to ten minutes of daily data entry in exchange for inventory counts that are actually correct.</p>
+
+      <div class="callout">
+        <p style="font-weight:700; margin-bottom:6px">The one-number rule:</p>
+        <p style="margin:0">The Inventory Reconciliation tab is the only inventory number you trust. Not your Shopify dashboard. Not your 3PL portal. Not your warehouse manager's estimate. The reconciliation tab is the source of truth because it accounts for every bundle sale and every component deduction. When other systems disagree with it, the reconciliation tab is right and the other system needs to be corrected.</p>
+      </div>
+
+      <h2>Shopify and WooCommerce Setup: Two Paths Depending on Your Volume</h2>
+
+      <p>Most ecommerce platforms do not support native component-level bundle deduction. But there are two practical paths — one free and one that costs a small amount — depending on your bundle volume:</p>
+
+      <h3>Path A: The Free Spreadsheet (under fifty bundles, under five hundred component SKUs)</h3>
+      <p>Use this spreadsheet as your inventory source of truth for components. Your ecommerce platform handles the bundle SKU and order management. The spreadsheet handles component deduction. Once a week, compare the spreadsheet's available-to-sell numbers against your platform. If they differ, the spreadsheet is correct — adjust the platform. This is the path for stores doing less than two million dollars in annual revenue who are not ready to pay for software.</p>
+
+      <h3>Path B: Shopify Bundles App (free for up to three bundles, then paid)</h3>
+      <p>Shopify's native Bundles app supports component-level inventory tracking. When a bundle sells, it deducts from each component's inventory. This is the correct long-term solution for Shopify stores — but the free tier is limited to three bundle products. Paid plans start at roughly twenty-nine dollars per month. If you have more than three bundles, the spreadsheet bridges the gap until the paid plan makes financial sense.</p>
+
+      <h3>Path C: Third-party bundle apps (WooCommerce Product Bundles, Bundler, etc.)</h3>
+      <p>For WooCommerce stores, plugins like Product Bundles and Bundler handle component deduction natively and cost roughly forty-nine to one hundred twenty-nine dollars per year. They are worth it if you run more than ten bundles because they eliminate the manual data entry entirely. But for a store with three to five bundles testing whether bundling even works as a strategy, start with the free spreadsheet — validate the concept before paying for software.</p>
+
+      <h2>The Purchasing Fix: Once Components Are Tracked, Reorder Points Finally Work</h2>
+
+      <p>Here is the second-order benefit of tracking component-level deductions: your reorder points become accurate.</p>
+
+      <p>Before the spreadsheet, you ordered cleansers based on the platform's inventory count — which was always wrong. You ordered three hundred units when you needed five hundred because the platform did not know those extra two hundred units had been sold inside bundles. The result: a stockout on your number two SKU during a promotion, and a week of lost revenue.</p>
+
+      <p>After the spreadsheet, the Inventory Reconciliation tab shows true consumption — individual sales plus bundle consumption. Your reorder point formula (average daily sales times lead time in days plus safety stock) now uses real numbers. You order the right quantity at the right time because the spreadsheet accounts for every unit that left the building, regardless of which SKU it was sold under.</p>
+
+      <div class="comparison">
+        <table>
+          <thead>
+            <tr><th>Before the Spreadsheet</th><th>After the Spreadsheet</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Platform says 47 cleansers → order based on 47 → receive 300 → still run out because 200 were ghosts</td>
+              <td>Reconciliation tab says 9 cleansers → order 500 → receive 500 → shelf matches system → no stockout</td>
+            </tr>
+            <tr>
+              <td>Purchasing orders bundle components by "feel" because system data is unreliable</td>
+              <td>Reorder points calculated from actual consumption data — every unit counted, every channel included</td>
+            </tr>
+            <tr>
+              <td>Supplier lead times applied to wrong inventory numbers → orders arrive late → stockout continues</td>
+              <td>Lead times applied to accurate consumption → orders arrive on time → shelf never hits zero</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>When to Graduate From the Spreadsheet</h2>
+
+      <p>The free spreadsheet works until one of three things happens:</p>
+
+      <ol>
+        <li><strong>You exceed fifty bundle SKUs.</strong> The BOM Builder tab and Bundle Sale Log become unwieldy. Manual data entry for fifty-plus bundles per day takes more than thirty minutes — the time cost exceeds the software cost.</li>
+        <li><strong>Your bundles are nested.</strong> Bundle A contains Bundle B as a component. Nested BOMs require multi-level explosion and the spreadsheet formula complexity becomes fragile. This is the signal to move to an inventory management system (IMS) or ERP that handles multi-level BOMs natively.</li>
+        <li><strong>You need real-time sync across channels.</strong> The spreadsheet is updated manually. If you sell bundles on Shopify, Amazon, and wholesale and need inventory to update across all channels in real time, you need software — ShipStation, Skubana, Cin7, or a custom integration. The spreadsheet tells you WHAT to buy; it does not sync channels automatically.</li>
+      </ol>
+
+      <p>Until you hit one of those three triggers, the spreadsheet is the right tool. It costs zero dollars, it takes ten minutes a day to maintain, and it solves the ghost inventory problem that paid platforms ignore.</p>
+
+      <section class="faq" id="faq">
+        <h2>Frequently asked questions</h2>
+
+        <h3>Why does my inventory show 47 units when only 9 are actually on the shelf?</h3>
+        <p>This happens because your order management system deducts from the bundle SKU when a bundle sells, but does not deduct from the individual component SKUs inside it. If a Starter Kit contains cleanser, moisturizer, and SPF and you sell thirty-eight kits, your system shows thirty-eight fewer kits but zero fewer cleansers, moisturizers, or SPF units. The cleanser count still says forty-seven because those thirty-eight sales were never subtracted from the component. The result is phantom inventory — your dashboard says you have stock that physically does not exist — and you oversell products you cannot fulfill. The fix is a Bill of Materials spreadsheet that deducts from components every time a bundle sells. Our free template handles this automatically.</p>
+
+        <h3>How do I track inventory for product bundles and kits without buying software?</h3>
+        <p>A free Google Sheets Bill of Materials tracker handles component-level inventory deduction without any paid software. You set up three things: a Product Master tab listing every SKU and its type (standalone, bundle, or component), a BOM Builder tab defining which components go into each bundle and in what quantities, and a Bundle Sale Log where you record each bundle order. When a bundle sells, the spreadsheet looks up the BOM and deducts from each component SKU — not just the bundle SKU. The Inventory Reconciliation tab then shows true available inventory (physical count minus allocated to bundles minus sold individually). This takes about two hours to set up and works for stores with up to roughly fifty bundles and five hundred component SKUs. For larger operations, Shopify Bundles app or a lightweight inventory management system is the next step. The spreadsheet costs zero dollars and eliminates the ghost inventory that causes oversells.</p>
+
+        <h3>What is a BOM (Bill of Materials) for ecommerce product bundles?</h3>
+        <p>A Bill of Materials for ecommerce is simply a recipe for each bundle SKU — a list of component SKUs and the quantity of each needed to make one unit of the bundle. For example, a Morning Routine Set (SKU BUNDLE-001) has a BOM of: one unit CLEAN-001 (cleanser), one unit MOIST-001 (moisturizer), one unit SPF-001 (sunscreen). When a customer orders BUNDLE-001, the BOM tells you to deduct one from each component, not from the bundle SKU. The bundle SKU exists for order management and revenue tracking only. Component SKUs drive purchasing, warehouse picking, and inventory accuracy. Without a BOM, every bundle sale creates ghost inventory — the components appear to still be in stock when they have already been sold inside bundles. Our free spreadsheet includes a BOM Builder tab that defines every bundle-and-component relationship.</p>
+
+        <h3>How much does bundle inventory management software cost?</h3>
+        <p>Shopify's native Bundles app is free for up to three bundle products, then approximately twenty-nine dollars per month. WooCommerce bundle plugins range from forty-nine to one hundred twenty-nine dollars per year. Full inventory management systems like Cin7, Skubana, or TradeGecko start at roughly three hundred dollars per month and are designed for businesses doing two million dollars or more in annual revenue. Our free Google Sheets template costs zero dollars and handles up to roughly fifty bundle SKUs — the right tool for stores that are testing bundling or running a modest bundle program and are not ready to pay for software. When bundle volume grows past daily manual entry feasibility, that is the signal to upgrade.</p>
+      </section>
+
+      <section class="related-reading">
+        <h2>Related reading</h2>
+        <p style="font-size:15px;color:rgba(11,13,18,.5);margin-bottom:16px">If you found this useful, you will want these too:</p>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li style="margin-bottom:10px;padding-left:0"><a href="/blog/multi-channel-inventory-reconciliation-spreadsheet-free/" style="font-weight:600;color:#1466FF;text-decoration:none">Shopify Says 47, Amazon Says 52, eBay Says 38 — Nobody Knows the Real Count. Free Multi-Channel Inventory Reconciliation Spreadsheet</a></li>
+          <li style="margin-bottom:10px;padding-left:0"><a href="/blog/stockout-prevention-reorder-point-spreadsheet-retail-free/" style="font-weight:600;color:#1466FF;text-decoration:none">Your #2 Bestseller Was Out of Stock for 11 Days and Nobody Noticed. Here Is the Stockout Prevention Tracker</a></li>
+          <li style="margin-bottom:10px;padding-left:0"><a href="/blog/sku-profitability-analysis-ecommerce-spreadsheet-free/" style="font-weight:600;color:#1466FF;text-decoration:none">Your Products Look Profitable. Your Bank Disagrees. Free SKU Profitability Calculator</a></li>
+        </ul>
+      </section>
+
+      <div class="cta-box">
+        <h2>Stop letting bundles create ghost inventory</h2>
+        <p>Download the free spreadsheet, classify your SKUs, build your BOMs, and know your true component inventory counts by the end of this week. If you want a system that syncs bundle deductions across Shopify, Amazon, and wholesale automatically — without daily data entry — we build that too.</p>
+        <a class="btn" href="/contact">Book your free audit &rarr;</a>
+      </div>
+
+    </article>
+  </main>
+  <footer>
+    &copy; 2027 Jobs Done Labs &middot; <a href="/">Home</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/contact">Contact</a>
+  </footer>
+</body>
+</html>
